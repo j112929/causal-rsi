@@ -1,0 +1,345 @@
+{
+  "experiment_id": "301901d9486f40a1bfdf258814f46dc1",
+  "design": "paired",
+  "estimates": [
+    {
+      "metric": "task_quality",
+      "estimand": "ATE",
+      "estimator": "paired_cluster_bootstrap",
+      "control_mean": 0.5505075019876847,
+      "treatment_mean": 0.7605075019876848,
+      "effect": 0.21000000000000008,
+      "standard_error": 5.07378514571379e-17,
+      "ci_lower": 0.21,
+      "ci_upper": 0.21000000000000005,
+      "sample_size": 150,
+      "assumptions": [
+        "Randomized assignment or controlled paired intervention",
+        "Consistency and no interference between isolated runs",
+        "Task clusters independent; sampled tasks define target population"
+      ],
+      "diagnostics": {
+        "n_control": 150,
+        "n_treatment": 150,
+        "task_clusters": 30,
+        "confidence": 0.95,
+        "bootstrap_samples": 2000,
+        "p_value_approx": 0.0,
+        "constant_effect": false,
+        "warnings": [],
+        "identification": "Requires experimental provenance; traces alone do not identify effects",
+        "holm_p_value_approx": 0.0
+      },
+      "role": "confirmatory"
+    },
+    {
+      "metric": "task_success",
+      "estimand": "ATE",
+      "estimator": "paired_cluster_bootstrap",
+      "control_mean": 0.6733333333333333,
+      "treatment_mean": 0.9933333333333333,
+      "effect": 0.31999999999999995,
+      "standard_error": 0.07049708889020326,
+      "ci_lower": 0.18666666666666668,
+      "ci_upper": 0.4666666666666667,
+      "sample_size": 150,
+      "assumptions": [
+        "Randomized assignment or controlled paired intervention",
+        "Consistency and no interference between isolated runs",
+        "Task clusters independent; sampled tasks define target population"
+      ],
+      "diagnostics": {
+        "n_control": 150,
+        "n_treatment": 150,
+        "task_clusters": 30,
+        "confidence": 0.95,
+        "bootstrap_samples": 2000,
+        "p_value_approx": 5.646952311599041e-06,
+        "constant_effect": false,
+        "warnings": [],
+        "identification": "Requires experimental provenance; traces alone do not identify effects"
+      },
+      "role": "exploratory"
+    },
+    {
+      "metric": "token_usage",
+      "estimand": "ATE",
+      "estimator": "paired_cluster_bootstrap",
+      "control_mean": 15.0,
+      "treatment_mean": 27.0,
+      "effect": 12.0,
+      "standard_error": 0.0,
+      "ci_lower": 12.0,
+      "ci_upper": 12.0,
+      "sample_size": 150,
+      "assumptions": [
+        "Randomized assignment or controlled paired intervention",
+        "Consistency and no interference between isolated runs",
+        "Task clusters independent; sampled tasks define target population"
+      ],
+      "diagnostics": {
+        "n_control": 150,
+        "n_treatment": 150,
+        "task_clusters": 30,
+        "confidence": 0.95,
+        "bootstrap_samples": 2000,
+        "p_value_approx": 0.0,
+        "constant_effect": true,
+        "warnings": [],
+        "identification": "Requires experimental provenance; traces alone do not identify effects"
+      },
+      "role": "exploratory"
+    }
+  ],
+  "manifest": {
+    "adapter": "mock-v1",
+    "snapshot_hashes": [
+      "ef1767519746d19ee72a14bad75515a3aa27b5695f86a00267a1f0287a20609b",
+      "45ba27b599eeff626c42fd14257788187a32099c3c81b538e52ab16f8555795a",
+      "e12749b6c685ac41606ace6269762faab19f6a44470f14abbee153e81f41095f",
+      "55f571b614f1ca0764ce45353600fc93e18fe57d65c215fc67ec64cdbf88c2c9",
+      "a2d5e8d7881d7b114f9129e65cf018e790804195f2a9ba1b922615db5159c130",
+      "f67439fb92df9e1a14bb6e4685892e796afb9ad43cc2cffc7a2336dc1953acdf",
+      "343bd1843f1f9d7e8635216514bcc16b77799309ab569be9d0d2dc859715624a",
+      "08f83f6c67e831207c56935ebd051b827bb59f703025092804273c3d8dc83d44",
+      "57cda4ad38949221e49b62bf7f3b569cbaad25f98efae187c2b8f6feb9b0b6c3",
+      "fdcc2b12f8ec753d6b6505c8ae880c2ed998e521ab396976ba47b518a11792ad",
+      "3a4d3b88cc3e9ee5c51a54ed15ee5c4124ebb64aeba2cb34f8fadd935697afb2",
+      "2b1e78dac3dc7aa6e97a9c73c72f94d8a9eb7ddb90be1ffe7e67900fb9188988",
+      "3491fb04638e64adfb9f0a7b3c16c0521270ed1a75c2ecfa6c37252610bed10e",
+      "f2847e2d906174c61711af040c03cb9ba017d449c53a9b38257e7ee97a349031",
+      "e2399e6d177d15cf17f6ab75040237add9df976df6fcef9b4a7be6b4fd39a882",
+      "4a37e39870acd402e6761d5390a1bd0cd89693c585f5708732e7d7bbc9e16698",
+      "c961bea3adf52ea2020e0ac91cf2727c7583fa04d7e2c418e5b835bc55587d82",
+      "dab802dd8de9bee2228a0a8e03aea32fdaddf8cf01a7c990b8681482fc2fa546",
+      "f722bbd902f6bb913402bf61df4be15896d97dc11ac4fdaff7460ad9296f3bc7",
+      "050545208b5a5b4768e5c20579401f3e383011904ae36a91e8da13ba19131202",
+      "ab80a93bc480d04caca87ee81027cd8e8fe81d44bfea40fc9c46ae222470f676",
+      "9e00a3fcc245360d7d7087fb92753f91384b164d13cb0cbe89604d6a263cad0d",
+      "70d822f5cee40cdd1b10611ea159307e4bafe10df20f1083de1f085bb88bf127",
+      "c67623fccb86d57412bccdb87bd9fb9dac24c7378920b7a812e44a2ce0d6003c",
+      "dd662abbf8047489bedb07d478b304b991a3d5100ae3894fdba47aafceb180d0",
+      "939b1d275fcb8981c6db73850f516692ea10c9f6659680ef058cd61a84aed5d4",
+      "085a4a451e43bea350e27e57c46545bad9a121960ef19250a9ccc26685407119",
+      "6f659bb3c4065b8192f5d9cf0fd7b0934cdc4aa936139e258176167d76e7c50f",
+      "994d3c246932be46c51ffed5fc44943556b344c12c86a1d6146e521c8a532f19",
+      "43d19dcd0ddac7111b14642bb60c933473b1ac1175e6c1e395e5a7410c46cae4"
+    ],
+    "control": {
+      "retrieval.top_k": 3
+    },
+    "treatment": {
+      "retrieval.top_k": 10
+    },
+    "repetitions": 5,
+    "metrics": [
+      "task_quality",
+      "task_success",
+      "token_usage"
+    ],
+    "confirmatory_metrics": [
+      "task_quality"
+    ],
+    "seed": 42,
+    "design": "paired",
+    "python": "3.12.14",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "git_commit": null,
+    "source_hash": "aec872165a7eaaaeb36f662e9ee4bfd6c80640f90335b3437a863c871623b8c4",
+    "dependencies": {
+      "websockets": "17.4",
+      "numpy-typing-compat": "20260602.2.5",
+      "urllib3": "2.8.0",
+      "types-PyYAML": "6.0.12.20261206",
+      "langgraph-prebuilt": "1.1.3",
+      "numpy": "2.5.5",
+      "optype": "0.19.0",
+      "httpx2": "2.18.1",
+      "httpcore": "1.0.9",
+      "sniffio": "1.3.1",
+      "ormsgpack": "1.13.1",
+      "pydantic_core": "2.50.5",
+      "requests": "2.34.2",
+      "opentelemetry-sdk": "1.46.1",
+      "langgraph-sdk": "0.4.14",
+      "scipy-stubs": "1.18.1.1",
+      "ruff": "0.17.6",
+      "orjson": "3.13.0",
+      "truststore": "0.10.5",
+      "mypy_extensions": "1.2.0",
+      "causal-eval": "0.1.0",
+      "pathspec": "1.1.1",
+      "langgraph-checkpoint": "4.3.2",
+      "langchain-core": "1.9.2",
+      "scipy": "1.18.1",
+      "idna": "3.21",
+      "pluggy": "1.7.0",
+      "langsmith": "0.16.9",
+      "jsonpatch": "1.48",
+      "librt": "0.17.0",
+      "opentelemetry-api": "1.46.1",
+      "tenacity": "9.2.1",
+      "langchain-protocol": "0.0.22",
+      "typing-inspection": "0.4.5",
+      "opentelemetry-semantic-conventions": "0.67b1",
+      "anyio": "4.16.0",
+      "jsonpointer": "3.12",
+      "uuid_utils": "0.20.0",
+      "pydantic": "2.14.4",
+      "typing_extensions": "4.16.0",
+      "PyYAML": "6.0.4",
+      "packaging": "26.4",
+      "pytest": "9.2.0",
+      "httpx": "0.29.0",
+      "iniconfig": "2.3.1",
+      "xxhash": "4.1.0",
+      "httpcore2": "2.18.1",
+      "requests-toolbelt": "1.0.0",
+      "zstandard": "0.26.0",
+      "annotated-types": "0.8.0",
+      "ast_serialize": "0.13.1",
+      "Pygments": "2.21.0",
+      "h11": "0.16.0",
+      "charset-normalizer": "3.5.3",
+      "certifi": "2026.11.20",
+      "langgraph": "1.2.25",
+      "distro": "1.9.0",
+      "mypy": "2.4.1"
+    },
+    "dataset_hash": "e56af1b2403c2b8593e557eee9ad816b0b16136eb12342c8f71aac1b2d213de8",
+    "model_versions": [
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      },
+      {
+        "provider": "offline",
+        "version": "1"
+      }
+    ],
+    "environment": {
+      "isolated": true,
+      "workers": 4
+    },
+    "assignment": "randomized arm order; shared seed within pairs",
+    "estimand": "run-weighted average effect across sampled task clusters",
+    "fingerprint": "a5400886e035ba3565323726edc2d81cec683105488eb85d0968c2254ae75f82"
+  },
+  "failures": 0,
+  "limitations": [
+    "Average effects do not reveal individual counterfactual outcomes",
+    "Intervals are pointwise; Holm correction uses approximate bootstrap-normal p-values"
+  ]
+}

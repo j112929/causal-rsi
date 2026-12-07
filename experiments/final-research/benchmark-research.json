@@ -1,0 +1,320 @@
+{
+  "runtime_overhead": {
+    "sqlite_otel_mean_seconds": 0.026785939149993963,
+    "schema_only_mean_seconds": 0.0005153418500071893,
+    "additional_seconds_per_run": 0.026270597299986775,
+    "trials_per_mode": 20,
+    "comparison": "SQLite + configured OpenTelemetry versus schema validation only"
+  },
+  "power_sample_size_sweep": {
+    "20": {
+      "positive": {
+        "ground_truth_ate": 0.21,
+        "bias": 0.0022060501426230173,
+        "rmse": 0.020127362115478255,
+        "coverage": 0.9666666666666667,
+        "rejection_rate": 1.0,
+        "power": 1.0,
+        "false_positive_rate": null,
+        "confounded_observational_contrast": 0.1204658109017894,
+        "simulations": 30,
+        "tasks": 20,
+        "repetitions_per_task": 2
+      },
+      "negative": {
+        "ground_truth_ate": -0.21,
+        "bias": -0.010071951508382351,
+        "rmse": 0.019129653930272134,
+        "coverage": 0.9666666666666667,
+        "rejection_rate": 1.0,
+        "power": 1.0,
+        "false_positive_rate": null,
+        "confounded_observational_contrast": -0.29352064673394546,
+        "simulations": 30,
+        "tasks": 20,
+        "repetitions_per_task": 2
+      },
+      "zero": {
+        "ground_truth_ate": 0.0,
+        "bias": -0.002327102419246659,
+        "rmse": 0.025778592711811942,
+        "coverage": 0.9,
+        "rejection_rate": 0.1,
+        "power": null,
+        "false_positive_rate": 0.1,
+        "confounded_observational_contrast": -0.06758375756708693,
+        "simulations": 30,
+        "tasks": 20,
+        "repetitions_per_task": 2
+      }
+    },
+    "60": {
+      "positive": {
+        "ground_truth_ate": 0.21,
+        "bias": -0.00459901749397373,
+        "rmse": 0.015122526561888849,
+        "coverage": 0.9,
+        "rejection_rate": 1.0,
+        "power": 1.0,
+        "false_positive_rate": null,
+        "confounded_observational_contrast": 0.12303992410895939,
+        "simulations": 30,
+        "tasks": 60,
+        "repetitions_per_task": 2
+      },
+      "negative": {
+        "ground_truth_ate": -0.21,
+        "bias": 0.004058349055583792,
+        "rmse": 0.01411790301967761,
+        "coverage": 0.9,
+        "rejection_rate": 1.0,
+        "power": 1.0,
+        "false_positive_rate": null,
+        "confounded_observational_contrast": -0.27892128149830786,
+        "simulations": 30,
+        "tasks": 60,
+        "repetitions_per_task": 2
+      },
+      "zero": {
+        "ground_truth_ate": 0.0,
+        "bias": -0.0029998799762910072,
+        "rmse": 0.013504453309977911,
+        "coverage": 0.9,
+        "rejection_rate": 0.1,
+        "power": null,
+        "false_positive_rate": 0.1,
+        "confounded_observational_contrast": -0.07591934984569507,
+        "simulations": 30,
+        "tasks": 60,
+        "repetitions_per_task": 2
+      }
+    },
+    "120": {
+      "positive": {
+        "ground_truth_ate": 0.21,
+        "bias": 0.003946992617135734,
+        "rmse": 0.010906807820271617,
+        "coverage": 0.9,
+        "rejection_rate": 1.0,
+        "power": 1.0,
+        "false_positive_rate": null,
+        "confounded_observational_contrast": 0.1365079567844169,
+        "simulations": 30,
+        "tasks": 120,
+        "repetitions_per_task": 2
+      },
+      "negative": {
+        "ground_truth_ate": -0.21,
+        "bias": 0.0010556410902704482,
+        "rmse": 0.008882387849702257,
+        "coverage": 0.9,
+        "rejection_rate": 1.0,
+        "power": 1.0,
+        "false_positive_rate": null,
+        "confounded_observational_contrast": -0.2794462333844574,
+        "simulations": 30,
+        "tasks": 120,
+        "repetitions_per_task": 2
+      },
+      "zero": {
+        "ground_truth_ate": 0.0,
+        "bias": -0.0022816294338501484,
+        "rmse": 0.009247718653114398,
+        "coverage": 0.9666666666666667,
+        "rejection_rate": 0.03333333333333333,
+        "power": null,
+        "false_positive_rate": 0.03333333333333333,
+        "confounded_observational_contrast": -0.08405599586419941,
+        "simulations": 30,
+        "tasks": 120,
+        "repetitions_per_task": 2
+      }
+    }
+  },
+  "seed": 42,
+  "tasks": 20,
+  "repetitions": 2,
+  "baselines": {
+    "end_to_end_evaluation": {
+      "mean_quality": 0.5495005576119046,
+      "effect": null,
+      "reason": "One arm does not identify a causal contrast",
+      "wall_seconds": 0.46953606899990064,
+      "executed_runs": 20
+    },
+    "full_run_ab": {
+      "estimate": {
+        "metric": "task_quality",
+        "estimand": "ATE",
+        "estimator": "paired_cluster_bootstrap",
+        "control_mean": 0.5432232608775303,
+        "treatment_mean": 0.7532232608775302,
+        "effect": 0.20999999999999996,
+        "standard_error": 2.848196126754352e-17,
+        "ci_lower": 0.20999999999999996,
+        "ci_upper": 0.21000000000000002,
+        "sample_size": 40,
+        "assumptions": [
+          "Randomized assignment or controlled paired intervention",
+          "Consistency and no interference between isolated runs",
+          "Task clusters independent; sampled tasks define target population"
+        ],
+        "diagnostics": {
+          "n_control": 40,
+          "n_treatment": 40,
+          "task_clusters": 20,
+          "confidence": 0.95,
+          "bootstrap_samples": 2000,
+          "p_value_approx": 0.0,
+          "constant_effect": false,
+          "warnings": [],
+          "identification": "Requires experimental provenance; traces alone do not identify effects"
+        }
+      },
+      "ground_truth": 0.21,
+      "absolute_error": 2.7755575615628914e-17,
+      "wall_seconds": 2.0550047560000166,
+      "executed_runs": 80,
+      "generated_token_usage": 1680.0,
+      "recorded_trace_events": 668,
+      "same_estimand": true,
+      "causally_valid": true
+    },
+    "naive_trace_replay": {
+      "estimate": {
+        "metric": "task_quality",
+        "estimand": "ATE",
+        "estimator": "paired_cluster_bootstrap",
+        "control_mean": 0.5432232608775303,
+        "treatment_mean": 0.5432232608775303,
+        "effect": 0.0,
+        "standard_error": 0.0,
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "sample_size": 40,
+        "assumptions": [
+          "Randomized assignment or controlled paired intervention",
+          "Consistency and no interference between isolated runs",
+          "Task clusters independent; sampled tasks define target population"
+        ],
+        "diagnostics": {
+          "n_control": 40,
+          "n_treatment": 40,
+          "task_clusters": 20,
+          "confidence": 0.95,
+          "bootstrap_samples": 2000,
+          "p_value_approx": 1.0,
+          "constant_effect": true,
+          "warnings": [],
+          "identification": "Requires experimental provenance; traces alone do not identify effects"
+        }
+      },
+      "ground_truth": 0.21,
+      "absolute_error": 0.21,
+      "wall_seconds": 2.1399606869999843,
+      "executed_runs": 40,
+      "generated_token_usage": 600.0,
+      "recorded_trace_events": 668,
+      "same_estimand": true,
+      "causally_valid": false
+    },
+    "one_component_ablation": {
+      "estimate": {
+        "metric": "task_quality",
+        "estimand": "ATE",
+        "estimator": "paired_cluster_bootstrap",
+        "control_mean": 0.5432232608775303,
+        "treatment_mean": 0.48322326087753026,
+        "effect": -0.06,
+        "standard_error": 1.4595963501995664e-17,
+        "ci_lower": -0.059999999999999984,
+        "ci_upper": -0.05999999999999994,
+        "sample_size": 40,
+        "assumptions": [
+          "Randomized assignment or controlled paired intervention",
+          "Consistency and no interference between isolated runs",
+          "Task clusters independent; sampled tasks define target population"
+        ],
+        "diagnostics": {
+          "n_control": 40,
+          "n_treatment": 40,
+          "task_clusters": 20,
+          "confidence": 0.95,
+          "bootstrap_samples": 2000,
+          "p_value_approx": 0.0,
+          "constant_effect": false,
+          "warnings": [],
+          "identification": "Requires experimental provenance; traces alone do not identify effects"
+        }
+      },
+      "ground_truth": -0.06,
+      "absolute_error": 0.0,
+      "wall_seconds": 2.2158063489999904,
+      "executed_runs": 80,
+      "generated_token_usage": 880.0,
+      "recorded_trace_events": 668,
+      "same_estimand": false,
+      "causally_valid": true
+    },
+    "snapshot_intervention": {
+      "estimate": {
+        "metric": "task_quality",
+        "estimand": "ATE",
+        "estimator": "paired_cluster_bootstrap",
+        "control_mean": 0.5432232608775303,
+        "treatment_mean": 0.7532232608775302,
+        "effect": 0.20999999999999996,
+        "standard_error": 2.848196126754352e-17,
+        "ci_lower": 0.20999999999999996,
+        "ci_upper": 0.21000000000000002,
+        "sample_size": 40,
+        "assumptions": [
+          "Randomized assignment or controlled paired intervention",
+          "Consistency and no interference between isolated runs",
+          "Task clusters independent; sampled tasks define target population"
+        ],
+        "diagnostics": {
+          "n_control": 40,
+          "n_treatment": 40,
+          "task_clusters": 20,
+          "confidence": 0.95,
+          "bootstrap_samples": 2000,
+          "p_value_approx": 0.0,
+          "constant_effect": false,
+          "warnings": [],
+          "identification": "Requires experimental provenance; traces alone do not identify effects"
+        }
+      },
+      "ground_truth": 0.21,
+      "absolute_error": 2.7755575615628914e-17,
+      "wall_seconds": 2.347196368000027,
+      "executed_runs": 80,
+      "generated_token_usage": 1680.0,
+      "recorded_trace_events": 668,
+      "same_estimand": true,
+      "causally_valid": true
+    }
+  },
+  "failure_attribution": {
+    "mechanism_effects": {
+      "retrieval": 0.20999999999999996,
+      "tool": 0.0,
+      "memory": 0.0
+    },
+    "selected": "retrieval",
+    "ground_truth": "retrieval",
+    "correct": true
+  },
+  "hypotheses": {
+    "H1": "No expected benefit: this mock has no expensive pre-checkpoint work",
+    "H2": "Compare invalid stale replay error with recomputed intervention error",
+    "H3": "Attribution checked only for the synthetic quality mechanism"
+  },
+  "limitations": [
+    "Full-run A/B uses paired seeds for a fair reproducibility comparison",
+    "Ablation changes a different estimand and is reported separately",
+    "Wall time includes instrumentation and SQLite overhead; no model-provider cost measured",
+    "Power and sample-size sweeps use 30 simulations per setting and have Monte Carlo error",
+    "Naive trace reuse is intentionally invalid and never used by the runtime experiment path"
+  ]
+}

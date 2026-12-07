@@ -1,0 +1,50 @@
+{
+  "seed": 42,
+  "scenarios": {
+    "positive": {
+      "ground_truth_ate": 0.21,
+      "bias": 0.0007399279738466786,
+      "rmse": 0.011920468874239918,
+      "coverage": 0.93,
+      "rejection_rate": 1.0,
+      "false_positive_rate": null,
+      "confounded_observational_contrast": 0.12130730398392835,
+      "simulations": 100,
+      "tasks": 60,
+      "repetitions_per_task": 3
+    },
+    "negative": {
+      "ground_truth_ate": -0.21,
+      "bias": -0.0007089826501022243,
+      "rmse": 0.011918642927899986,
+      "coverage": 0.92,
+      "rejection_rate": 1.0,
+      "false_positive_rate": null,
+      "confounded_observational_contrast": -0.28295769907005236,
+      "simulations": 100,
+      "tasks": 60,
+      "repetitions_per_task": 3
+    },
+    "zero": {
+      "ground_truth_ate": 0.0,
+      "bias": 0.0015241846339538122,
+      "rmse": 0.013153958577741107,
+      "coverage": 0.91,
+      "rejection_rate": 0.09,
+      "false_positive_rate": 0.09,
+      "confounded_observational_contrast": -0.07807876764081804,
+      "simulations": 100,
+      "tasks": 60,
+      "repetitions_per_task": 3
+    }
+  },
+  "assumptions": [
+    "Independent sampled task clusters",
+    "Randomized intervention; mediator evolves naturally",
+    "No interference"
+  ],
+  "limitations": [
+    "Finite Monte Carlo error; coverage is empirical, not guaranteed",
+    "Synthetic outcomes do not establish performance on real agents"
+  ]
+}

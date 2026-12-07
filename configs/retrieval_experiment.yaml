@@ -1,0 +1,41 @@
+adapter: synthetic
+checkpoint: before_retrieval
+seed: 42
+design: paired
+repetitions: 5
+workers: 4
+metrics: [task_quality, task_success, token_usage]
+confirmatory_metrics: [task_quality]
+control: {retrieval.top_k: 3}
+treatment: {retrieval.top_k: 10}
+tasks:
+  - {id: task-0, difficulty: 0.000000, noise: 0.05}
+  - {id: task-1, difficulty: 0.033333, noise: 0.05}
+  - {id: task-2, difficulty: 0.066667, noise: 0.05}
+  - {id: task-3, difficulty: 0.100000, noise: 0.05}
+  - {id: task-4, difficulty: 0.133333, noise: 0.05}
+  - {id: task-5, difficulty: 0.166667, noise: 0.05}
+  - {id: task-6, difficulty: 0.200000, noise: 0.05}
+  - {id: task-7, difficulty: 0.233333, noise: 0.05}
+  - {id: task-8, difficulty: 0.266667, noise: 0.05}
+  - {id: task-9, difficulty: 0.300000, noise: 0.05}
+  - {id: task-10, difficulty: 0.333333, noise: 0.05}
+  - {id: task-11, difficulty: 0.366667, noise: 0.05}
+  - {id: task-12, difficulty: 0.400000, noise: 0.05}
+  - {id: task-13, difficulty: 0.433333, noise: 0.05}
+  - {id: task-14, difficulty: 0.466667, noise: 0.05}
+  - {id: task-15, difficulty: 0.500000, noise: 0.05}
+  - {id: task-16, difficulty: 0.533333, noise: 0.05}
+  - {id: task-17, difficulty: 0.566667, noise: 0.05}
+  - {id: task-18, difficulty: 0.600000, noise: 0.05}
+  - {id: task-19, difficulty: 0.633333, noise: 0.05}
+  - {id: task-20, difficulty: 0.666667, noise: 0.05}
+  - {id: task-21, difficulty: 0.700000, noise: 0.05}
+  - {id: task-22, difficulty: 0.733333, noise: 0.05}
+  - {id: task-23, difficulty: 0.766667, noise: 0.05}
+  - {id: task-24, difficulty: 0.800000, noise: 0.05}
+  - {id: task-25, difficulty: 0.833333, noise: 0.05}
+  - {id: task-26, difficulty: 0.866667, noise: 0.05}
+  - {id: task-27, difficulty: 0.900000, noise: 0.05}
+  - {id: task-28, difficulty: 0.933333, noise: 0.05}
+  - {id: task-29, difficulty: 0.966667, noise: 0.05}

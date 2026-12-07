@@ -1,0 +1,13 @@
+adapter: langgraph
+checkpoint: before_retrieval
+seed: 42
+tasks:
+  - {id: rag-0, query_id: 0}
+  - {id: rag-1, query_id: 1}
+  - {id: rag-2, query_id: 2}
+  - {id: rag-3, query_id: 3}
+control: {retrieval.strategy: ranked}
+treatment: {retrieval.strategy: reverse}
+repetitions: 3
+metrics: [task_quality, token_usage]
+workers: 2
