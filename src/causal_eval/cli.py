@@ -1,5 +1,6 @@
 import argparse
 import json
+import sys
 from pathlib import Path
 
 import yaml
@@ -16,6 +17,11 @@ from causal_eval.trace.store import TraceStore
 
 
 def main() -> None:
+    if len(sys.argv) > 1 and sys.argv[1] == "pilot":
+        from causal_eval.pilot.cli import main as pilot_main
+
+        pilot_main(sys.argv[2:])
+        return
     parser = argparse.ArgumentParser(description="Offline causal agent evaluation")
     parser.add_argument("--data-dir", default=".causal-eval")
     sub = parser.add_subparsers(dest="command", required=True)

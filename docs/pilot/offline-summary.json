@@ -1,0 +1,655 @@
+{
+  "real_execution": "NOT AUTHORIZED / NOT RUN",
+  "backend": "offline-fixture",
+  "validation_passed": true,
+  "main_scheduled_records": 1350,
+  "main_full_runs": 300,
+  "main_common_prefixes": 150,
+  "main_branch_continuations": 900,
+  "main_model_fixture_calls": 2700,
+  "no_provider_requests": true,
+  "checkpoint_reach": {
+    "after_plan": {
+      "prefixes_scheduled": 150,
+      "prefixes_reached": 150,
+      "full_runs_reached": 300,
+      "reasons": [],
+      "prefix_reach_rate": 1.0,
+      "full_reach_rate": 1.0
+    },
+    "after_retrieval1": {
+      "prefixes_scheduled": 150,
+      "prefixes_reached": 150,
+      "full_runs_reached": 300,
+      "reasons": [],
+      "prefix_reach_rate": 1.0,
+      "full_reach_rate": 1.0
+    },
+    "after_read": {
+      "prefixes_scheduled": 150,
+      "prefixes_reached": 150,
+      "full_runs_reached": 300,
+      "reasons": [],
+      "prefix_reach_rate": 1.0,
+      "full_reach_rate": 1.0
+    }
+  },
+  "restoration": {
+    "by_checkpoint": {
+      "after_plan": {
+        "normal": {
+          "runs": 10,
+          "correct": 0,
+          "pending": 0,
+          "failures": 0,
+          "call_patterns": [
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ]
+          ],
+          "accuracy": 0.0,
+          "answer_frequencies": {
+            "offlineunknown": 10
+          }
+        },
+        "restored": {
+          "runs": 10,
+          "correct": 0,
+          "pending": 0,
+          "failures": 0,
+          "call_patterns": [
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval1",
+              "read",
+              "retrieval_final",
+              "answer"
+            ]
+          ],
+          "accuracy": 0.0,
+          "answer_frequencies": {
+            "offlineunknown": 10
+          }
+        },
+        "paired_input_state_matches": 10,
+        "accuracy_difference_restored_minus_normal": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "task_pairs": 10,
+          "interpretation": "descriptive pilot uncertainty; no distributional equivalence claim"
+        },
+        "snapshot_load_failure_rate": 0.0,
+        "snapshot_load_attempts": 10
+      },
+      "after_retrieval1": {
+        "normal": {
+          "runs": 10,
+          "correct": 0,
+          "pending": 0,
+          "failures": 0,
+          "call_patterns": [
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ]
+          ],
+          "accuracy": 0.0,
+          "answer_frequencies": {
+            "offlineunknown": 10
+          }
+        },
+        "restored": {
+          "runs": 10,
+          "correct": 0,
+          "pending": 0,
+          "failures": 0,
+          "call_patterns": [
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "read",
+              "retrieval_final",
+              "answer"
+            ]
+          ],
+          "accuracy": 0.0,
+          "answer_frequencies": {
+            "offlineunknown": 10
+          }
+        },
+        "paired_input_state_matches": 10,
+        "accuracy_difference_restored_minus_normal": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "task_pairs": 10,
+          "interpretation": "descriptive pilot uncertainty; no distributional equivalence claim"
+        },
+        "snapshot_load_failure_rate": 0.0,
+        "snapshot_load_attempts": 10
+      },
+      "after_read": {
+        "normal": {
+          "runs": 10,
+          "correct": 0,
+          "pending": 0,
+          "failures": 0,
+          "call_patterns": [
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ]
+          ],
+          "accuracy": 0.0,
+          "answer_frequencies": {
+            "offlineunknown": 10
+          }
+        },
+        "restored": {
+          "runs": 10,
+          "correct": 0,
+          "pending": 0,
+          "failures": 0,
+          "call_patterns": [
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ],
+            [
+              "retrieval_final",
+              "answer"
+            ]
+          ],
+          "accuracy": 0.0,
+          "answer_frequencies": {
+            "offlineunknown": 10
+          }
+        },
+        "paired_input_state_matches": 10,
+        "accuracy_difference_restored_minus_normal": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "task_pairs": 10,
+          "interpretation": "descriptive pilot uncertainty; no distributional equivalence claim"
+        },
+        "snapshot_load_failure_rate": 0.0,
+        "snapshot_load_attempts": 10
+      }
+    },
+    "gate": true,
+    "interpretation": "Real APIs may vary; correctness counts/call patterns describe 10 pairs, not distributional equivalence. No accessible remote RNG restoration is claimed."
+  },
+  "costs": {
+    "full": {
+      "usd": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cached_tokens": 0,
+      "unknown_billing_attempts": 0,
+      "model_calls": 900,
+      "retry_attempts": 0,
+      "failed_attempts": 0,
+      "model_seconds": 0.008977759001027152,
+      "retrieval_seconds": 0.7367739190012799,
+      "save_seconds": 0.0,
+      "restore_seconds": 0.0,
+      "snapshot_bytes": 0,
+      "retrieval_calls": 600,
+      "wall_seconds": 14.209435706003205
+    },
+    "common_prefix_once": {
+      "usd": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cached_tokens": 0,
+      "unknown_billing_attempts": 0,
+      "model_calls": 300,
+      "retry_attempts": 0,
+      "failed_attempts": 0,
+      "model_seconds": 0.0031064750005498354,
+      "retrieval_seconds": 0.17728787699797977,
+      "save_seconds": 0.37391919699257414,
+      "restore_seconds": 0.0,
+      "snapshot_bytes": 2706009,
+      "retrieval_calls": 150,
+      "wall_seconds": 4.468758586002878
+    },
+    "snapshot_first_campaign": {
+      "usd": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cached_tokens": 0,
+      "unknown_billing_attempts": 0,
+      "model_calls": 1800,
+      "retry_attempts": 0,
+      "failed_attempts": 0,
+      "model_seconds": 0.017566823001743614,
+      "retrieval_seconds": 1.7271431249978377,
+      "save_seconds": 0.37391919699257414,
+      "restore_seconds": 2.042931503003274,
+      "snapshot_bytes": 2706009,
+      "retrieval_calls": 1350,
+      "wall_seconds": 32.66372308399923
+    },
+    "by_checkpoint": {
+      "after_plan": {
+        "standalone_model_calls": 750,
+        "standalone_retrieval_calls": 600,
+        "standalone_input_tokens": 0,
+        "standalone_output_tokens": 0,
+        "standalone_cached_tokens": 0,
+        "standalone_model_seconds": 0.0076056349998907535,
+        "standalone_retrieval_seconds": 0.754065806995186,
+        "standalone_save_seconds": 0.11968420499761123,
+        "standalone_restore_seconds": 0.6580177640048532,
+        "restore_attempts": 300,
+        "restore_failures": 0,
+        "restore_failure_rate": 0.0,
+        "suffix": {
+          "usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cached_tokens": 0,
+          "unknown_billing_attempts": 0,
+          "model_calls": 600,
+          "retry_attempts": 0,
+          "failed_attempts": 0,
+          "model_seconds": 0.006113079001352162,
+          "retrieval_seconds": 0.754065806995186,
+          "save_seconds": 0.0,
+          "restore_seconds": 0.6580177640048532,
+          "snapshot_bytes": 0,
+          "retrieval_calls": 600,
+          "wall_seconds": 11.784979948
+        },
+        "shared_prefix_allocation_usd": 0.0,
+        "first_campaign_allocated_usd": 0.0,
+        "standalone_measured_component_usd": 0.0,
+        "standalone_prefix_model_calls": 0,
+        "standalone_snapshot_bytes": 595111,
+        "standalone_wall_seconds_projection": 12.598247164998156,
+        "additional_candidate_projection_usd": 0.0,
+        "projection_rule": "one new treatment continuation per existing prefix, existing A retained; use observed B cost as proxy; no prefix regeneration",
+        "candidate_projection_is_estimate": true
+      },
+      "after_retrieval1": {
+        "standalone_model_calls": 750,
+        "standalone_retrieval_calls": 450,
+        "standalone_input_tokens": 0,
+        "standalone_output_tokens": 0,
+        "standalone_cached_tokens": 0,
+        "standalone_model_seconds": 0.006618986001285521,
+        "standalone_retrieval_seconds": 0.5797225050055204,
+        "standalone_save_seconds": 0.1219330289991376,
+        "standalone_restore_seconds": 0.6901329730035286,
+        "restore_attempts": 300,
+        "restore_failures": 0,
+        "restore_failure_rate": 0.0,
+        "suffix": {
+          "usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cached_tokens": 0,
+          "unknown_billing_attempts": 0,
+          "model_calls": 600,
+          "retry_attempts": 0,
+          "failed_attempts": 0,
+          "model_seconds": 0.005126430002746929,
+          "retrieval_seconds": 0.4024346280075406,
+          "save_seconds": 0.0,
+          "restore_seconds": 0.6901329730035286,
+          "snapshot_bytes": 0,
+          "retrieval_calls": 300,
+          "wall_seconds": 9.414512787999229
+        },
+        "shared_prefix_allocation_usd": 0.0,
+        "first_campaign_allocated_usd": 0.0,
+        "standalone_measured_component_usd": 0.0,
+        "standalone_prefix_model_calls": 0,
+        "standalone_snapshot_bytes": 873952,
+        "standalone_wall_seconds_projection": 11.090966558996115,
+        "additional_candidate_projection_usd": 0.0,
+        "projection_rule": "one new treatment continuation per existing prefix, existing A retained; use observed B cost as proxy; no prefix regeneration",
+        "candidate_projection_is_estimate": true
+      },
+      "after_read": {
+        "standalone_model_calls": 600,
+        "standalone_retrieval_calls": 450,
+        "standalone_input_tokens": 0,
+        "standalone_output_tokens": 0,
+        "standalone_cached_tokens": 0,
+        "standalone_model_seconds": 0.006327313997644524,
+        "standalone_retrieval_seconds": 0.5706426899951111,
+        "standalone_save_seconds": 0.1323019629958253,
+        "standalone_restore_seconds": 0.6947807659948921,
+        "restore_attempts": 300,
+        "restore_failures": 0,
+        "restore_failure_rate": 0.0,
+        "suffix": {
+          "usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cached_tokens": 0,
+          "unknown_billing_attempts": 0,
+          "model_calls": 300,
+          "retry_attempts": 0,
+          "failed_attempts": 0,
+          "model_seconds": 0.0032208389970946882,
+          "retrieval_seconds": 0.3933548129971314,
+          "save_seconds": 0.0,
+          "restore_seconds": 0.6947807659948921,
+          "snapshot_bytes": 0,
+          "retrieval_calls": 300,
+          "wall_seconds": 6.995471761997123
+        },
+        "shared_prefix_allocation_usd": 0.0,
+        "first_campaign_allocated_usd": 0.0,
+        "standalone_measured_component_usd": 0.0,
+        "standalone_prefix_model_calls": 0,
+        "standalone_snapshot_bytes": 1236946,
+        "standalone_wall_seconds_projection": 9.463180587989427,
+        "additional_candidate_projection_usd": 0.0,
+        "projection_rule": "one new treatment continuation per existing prefix, existing A retained; use observed B cost as proxy; no prefix regeneration",
+        "candidate_projection_is_estimate": true
+      }
+    },
+    "all_stages_total": {
+      "usd": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cached_tokens": 0,
+      "unknown_billing_attempts": 0,
+      "model_calls": 2866,
+      "retry_attempts": 0,
+      "failed_attempts": 0,
+      "model_seconds": 0.028027417001794674,
+      "retrieval_seconds": 2.613854348998302,
+      "save_seconds": 0.40198673699205756,
+      "restore_seconds": 2.1814809000052264,
+      "snapshot_bytes": 2922804,
+      "retrieval_calls": 2074,
+      "wall_seconds": 49.77517270900353
+    },
+    "allocation": "actual combined campaign: charge every shared prefix once; allocate 1/3 to each checkpoint only for additive bookkeeping. Standalone costs truncate measured prefix stages and retain only selected checkpoint save.",
+    "token_totals": "Known usage only; missing usage is unknown, not zero. See unknown_billing_attempts and raw calls.",
+    "billing": "provider token usage \u00d7 fixed public price; estimates, not actual invoices. Unknown/failed requests conservatively retain full reservation. Cached tokens are a subset of input, not added again.",
+    "timing": "Standalone elapsed time is a component-based projection, not a measured separate campaign; end-to-end wall_seconds includes instrumentation."
+  },
+  "source_hash": "6de70ff08c735277762f5beb1f4ea72a08920f2254a33bb9d392bbdb1f1db252",
+  "protocol_hash": "71870215f014720e749c085c6075146914c60d7156a9e10fae96f96cd51b8c48"
+}

@@ -1,6 +1,6 @@
 # Causal Agent Evaluation Runtime — Phase 1
 
-A framework-agnostic Python runtime for tracing, verified snapshots, replay, controlled mechanism interventions, and clustered causal effect estimation. LangGraph is the first graph adapter. Everything runs offline; no API key is needed. No self-modification or recursive optimization is implemented.
+A framework-agnostic Python runtime for tracing, verified snapshots, replay, controlled mechanism interventions, and clustered causal effect estimation. LangGraph is the first graph adapter. Core demos run offline; no API key is needed. The separately gated real-agent pilot requires explicit paid approval. No self-modification or recursive optimization is implemented.
 
 ## Run
 
@@ -71,3 +71,15 @@ uv run causal-eval benchmark --suite research
 ```
 
 This reports measured errors, execution counts, generated tokens and wall time. The stale comparator is intentionally invalid. The mock has no expensive prefix, so this comparison does not establish snapshot cost savings.
+
+## Reproducible real-agent pilot
+
+The [pilot v1 guide](docs/pilot/README.md) implements a fixed 50-question HotpotQA experiment with one versioned real model, three intervention boundaries, restoration checks, full-run references, complete cost ledgers and joint question-cluster bootstrap analysis. [Prospective protocol](protocols/pilot-v1.md). Real calls are **not run** until explicitly authorized.
+
+```bash
+uv sync --locked --extra pilot
+uv run causal-eval pilot --output artifacts/pilot-offline validate
+uv run causal-eval pilot --output artifacts/pilot-budget budget
+```
+
+Real pilot completed: [results and limitations](docs/pilot/real-report.md). All 2856 actual model calls succeeded; total usage-priced estimate $1.189882. Checkpoint effect-difference intervals exceed the ±2 percentage point planning target, so this pilot does not establish statistical equivalence. Historical preflight budgets are retained with an explicit smoke-call-count erratum. Exact execution code is archived with the run artifacts; the current budget helper fixes the reporting arithmetic.

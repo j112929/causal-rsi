@@ -1,0 +1,20 @@
+{
+  "exploratory_posthoc": true,
+  "not_actual_bill": true,
+  "full_no_cache_normalized_usd": 0.37551400000000007,
+  "note": "Counterfactual price normalization only; cross-checkpoint/provider-cache carryover can affect measured component fees. Not an independently executed standalone campaign.",
+  "checkpoints": {
+    "after_plan": {
+      "no_cache_normalized_usd": 0.359456,
+      "relative_change": -0.04276271989859248
+    },
+    "after_retrieval1": {
+      "no_cache_normalized_usd": 0.3591472,
+      "relative_change": -0.04358505941189961
+    },
+    "after_read": {
+      "no_cache_normalized_usd": 0.30293040000000004,
+      "relative_change": -0.19329132868548182
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": {
+    "offline_smoke": true,
+    "offline_recovery_10_questions": true,
+    "after_plan_isolation": true,
+    "after_plan_repeated_restore": true,
+    "after_retrieval1_isolation": true,
+    "after_retrieval1_repeated_restore": true,
+    "after_read_isolation": true,
+    "after_read_repeated_restore": true,
+    "integrity_failure_detected": true
+  },
+  "backend": "offline-fixture",
+  "protocol_hash": "71870215f014720e749c085c6075146914c60d7156a9e10fae96f96cd51b8c48",
+  "dataset_manifest_hash": "d52ed8938a23b38c09970c7833d533e5fc3d5722278e3b49e105545ef0d71448",
+  "source_hash": "6de70ff08c735277762f5beb1f4ea72a08920f2254a33bb9d392bbdb1f1db252",
+  "dependency_hash": "7f0875d84cbc56ab54d4035ffc92064da808cf40ab4040f4a20beb9bac3110a5",
+  "scope": "State/order/isolation correctness only; no real answers, costs, or causal results",
+  "real_execution": "NOT RUN"
+}

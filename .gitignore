@@ -9,3 +9,6 @@ dist/
 experiments/**/snapshots/
 experiments/**/*.sqlite
 experiments/*_stdout.json
+
+artifacts/
+data/pilot-v1/source.parquet

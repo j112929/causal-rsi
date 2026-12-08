@@ -1,0 +1,12 @@
+{
+  "checked_date": "2026-12-07",
+  "source": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+  "page_sha256": "81c2bc769a2682d26db2e1db49d7eec7b733f8c2ff24c35fa2758c44e66c6fdb",
+  "observed_rates_per_million": {
+    "input": 0.4,
+    "cached_input": 0.1,
+    "output": 1.6
+  },
+  "observed_model_snapshot": true,
+  "billing_status": "Public documentation observed; charges remain estimates, not invoices"
+}

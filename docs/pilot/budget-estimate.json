@@ -1,0 +1,62 @@
+{
+  "model": "gpt-4.1-mini-2025-04-14",
+  "prices_per_million": {
+    "input": 0.4,
+    "cached_input": 0.1,
+    "output": 1.6
+  },
+  "price_source": "https://platform.openai.com/docs/pricing",
+  "price_status": "configured public rate; estimated, not invoice; verify before paid approval",
+  "stages": {
+    "smoke": {
+      "calls_without_retries": 30,
+      "calls_by_step": {
+        "plan": 4,
+        "read": 12,
+        "answer": 14
+      },
+      "planning_estimate_usd": 0.0399072,
+      "configured_token_cap_usd_no_retries": 0.0900224,
+      "conservative_with_attempts_usd": 0.1800448
+    },
+    "recovery": {
+      "calls_without_retries": 120,
+      "calls_by_step": {
+        "plan": 10,
+        "read": 50,
+        "answer": 60
+      },
+      "planning_estimate_usd": 0.166768,
+      "configured_token_cap_usd_no_retries": 0.35968,
+      "conservative_with_attempts_usd": 0.71936
+    },
+    "main": {
+      "calls_without_retries": 2700,
+      "calls_by_step": {
+        "plan": 450,
+        "read": 1050,
+        "answer": 1200
+      },
+      "planning_estimate_usd": 3.4845599999999997,
+      "configured_token_cap_usd_no_retries": 8.108160000000002,
+      "conservative_with_attempts_usd": 16.216320000000003
+    }
+  },
+  "total_calls_without_retries": 2850,
+  "planning_total_usd": 3.6912351999999995,
+  "conservative_total_usd": 17.115724800000002,
+  "budget_cap_usd": 20.0,
+  "assumptions": [
+    "Estimates, not invoices; zero guaranteed cache discount",
+    "Planning token averages are unmeasured assumptions, not mock usage",
+    "Conservative bound uses max input plus 512 framing tokens and all output caps on every attempt",
+    "Unknown HTTP/transport billing retains full reservation; budget stops before another call",
+    "Actual provider billing/rate changes can differ; cap is on recorded estimated/reserved spend"
+  ],
+  "standalone_main_calls": {
+    "after_plan": 750,
+    "after_retrieval1": 750,
+    "after_read": 600
+  },
+  "paid_execution_status": "NOT AUTHORIZED / NOT RUN"
+}
