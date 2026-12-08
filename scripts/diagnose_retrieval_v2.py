@@ -120,6 +120,7 @@ def main():
                     "backend",
                     "real_calls",
                     "progress",
+                    "analysis_path",
                 ]
             },
             ensure_ascii=False,

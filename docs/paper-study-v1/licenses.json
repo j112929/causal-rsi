@@ -1,0 +1,552 @@
+{
+  "project_code_license": "MISSING: no root LICENSE/COPYING or pyproject license; owner decision required before claiming open-source reuse permission",
+  "dataset_licenses": {
+    "HotpotQA": "CC-BY-SA-4.0; preserve source attribution and share-alike terms",
+    "GSM8K": "MIT; original license copied under data/paper-study-v1/GSM8K-LICENSE"
+  },
+  "tokenizer": "Bundled tiktoken assets have MIT LICENSE, unchanged",
+  "dependencies": [
+    {
+      "name": "websockets",
+      "version": "17.4",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "numpy-typing-compat",
+      "version": "20260602.2.5",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "types-PyYAML",
+      "version": "6.0.12.20261206",
+      "license_expression": "Apache-2.0",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "langgraph-prebuilt",
+      "version": "1.1.3",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5",
+      "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "optype",
+      "version": "0.19.0",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "httpx2",
+      "version": "2.18.1",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.11.2",
+      "license_expression": null,
+      "license_metadata": "License agreement for matplotlib versions 1.3.0 and later\n =========================================================\n\n 1. This LICENSE AGREEMENT is between the Matplotlib Development Team\n (\"MDT\"), and the Individual or Organization (\"Licensee\") accessing and\n otherwise using matplotlib software in source or binary form and its\n associated documentation.\n\n 2. Subject to the terms and conditions of this License Agreement, MDT\n hereby grants Licensee a nonexclusive, royalty-free, world-wide license\n to reproduce, analyze, test, perform and/or display publicly, prepare\n derivative works, distribute, and otherwise use matplotlib\n alone or in any derivative version, provided, however, that MDT's\n License Agreement and MDT's notice of copyright, i.e., \"Copyright (c)\n 2012- Matplotlib Development Team; All Rights Reserved\" are retained in\n matplotlib  alone or in any derivative version prepared by\n Licensee.\n\n 3. In the event Licensee prepares a derivative work that is based on or\n incorporat",
+      "license_classifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ]
+    },
+    {
+      "name": "sniffio",
+      "version": "1.3.1",
+      "license_expression": null,
+      "license_metadata": "MIT OR Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License",
+        "License :: OSI Approved :: Apache Software License"
+      ]
+    },
+    {
+      "name": "ormsgpack",
+      "version": "1.13.1",
+      "license_expression": "Apache-2.0 OR MIT",
+      "license_metadata": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License",
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "license_expression": null,
+      "license_metadata": "Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ]
+    },
+    {
+      "name": "contourpy",
+      "version": "1.4.0",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "opentelemetry-sdk",
+      "version": "1.46.1",
+      "license_expression": "Apache-2.0",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "langgraph-sdk",
+      "version": "0.4.14",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "fonttools",
+      "version": "4.69.1",
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": []
+    },
+    {
+      "name": "scipy-stubs",
+      "version": "1.18.1.1",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "ruff",
+      "version": "0.17.6",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "orjson",
+      "version": "3.13.0",
+      "license_expression": "MPL-2.0 AND (Apache-2.0 OR MIT)",
+      "license_metadata": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License",
+        "License :: OSI Approved :: MIT License",
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ]
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.5",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "mypy_extensions",
+      "version": "1.2.0",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "license_expression": null,
+      "license_metadata": "=========================\n The Kiwi licensing terms\n=========================\nKiwi is licensed under the terms of the Modified BSD License (also known as\nNew or Revised BSD), as follows:\n\nCopyright (c) 2013-2026, Nucleic Development Team\n\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\nRedistributions of source code must retain the above copyright notice, this\nlist of conditions and the following disclaimer.\n\nRedistributions in binary form must reproduce the above copyright notice, this\nlist of conditions and the following disclaimer in the documentation and/or\nother materials provided with the distribution.\n\nNeither the name of the Nucleic Development Team nor the names of its\ncontributors may be used to endorse or promote products derived from this\nsoftware without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS ",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "causal-eval",
+      "version": "0.1.0",
+      "license_expression": null,
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "pathspec",
+      "version": "1.1.1",
+      "license_expression": null,
+      "license_metadata": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ]
+    },
+    {
+      "name": "langgraph-checkpoint",
+      "version": "4.3.2",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "langchain-core",
+      "version": "1.9.2",
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "scipy",
+      "version": "1.18.1",
+      "license_expression": null,
+      "license_metadata": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permitted provided that the following conditions\n are met:\n\n 1. Redistributions of source code must retain the above copyright\n    notice, this list of conditions and the following disclaimer.\n\n 2. Redistributions in binary form must reproduce the above\n    copyright notice, this list of conditions and the following\n    disclaimer in the documentation and/or other materials provided\n    with the distribution.\n\n 3. Neither the name of the copyright holder nor the names of its\n    contributors may be used to endorse or promote products derived\n    from this software without specific prior written permission.\n\n THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\n LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR\n A P",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "3.21",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0",
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "pyarrow",
+      "version": "23.0.1",
+      "license_expression": "Apache-2.0",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "langsmith",
+      "version": "0.16.9",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "jsonpatch",
+      "version": "1.48",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "librt",
+      "version": "0.17.0",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.46.1",
+      "license_expression": "Apache-2.0",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "tenacity",
+      "version": "9.2.1",
+      "license_expression": "Apache-2.0",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "license_expression": null,
+      "license_metadata": "Apache-2.0",
+      "license_classifiers": []
+    },
+    {
+      "name": "langchain-protocol",
+      "version": "0.0.22",
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "opentelemetry-semantic-conventions",
+      "version": "0.67b1",
+      "license_expression": "Apache-2.0",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "jsonpointer",
+      "version": "3.12",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "uuid_utils",
+      "version": "0.20.0",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "license_expression": "MIT-CMU",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "license_expression": "PSF-2.0",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "tiktoken",
+      "version": "0.14.0",
+      "license_expression": null,
+      "license_metadata": "MIT License\n\nCopyright (c) 2022 OpenAI, Shantanu Jain\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR ",
+      "license_classifiers": []
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.4",
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "license_expression": "Apache-2.0 OR BSD-2-Clause",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "pytest",
+      "version": "9.2.0",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "httpx",
+      "version": "0.29.0",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "xxhash",
+      "version": "4.1.0",
+      "license_expression": null,
+      "license_metadata": "BSD-2-Clause",
+      "license_classifiers": []
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.18.1",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "requests-toolbelt",
+      "version": "1.0.0",
+      "license_expression": null,
+      "license_metadata": "Apache 2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ]
+    },
+    {
+      "name": "zstandard",
+      "version": "0.26.0",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "ast_serialize",
+      "version": "0.13.1",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1",
+      "license_expression": null,
+      "license_metadata": "Copyright (c) 2015, matplotlib project\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notice, this\n  list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright notice,\n  this list of conditions and the following disclaimer in the documentation\n  and/or other materials provided with the distribution.\n\n* Neither the name of the matplotlib project nor the names of its\n  contributors may be used to endorse or promote products derived from\n  this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0",
+      "license_expression": "BSD-2-Clause",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": []
+    },
+    {
+      "name": "regex",
+      "version": "2026.12.6",
+      "license_expression": "Apache-2.0 AND CNRI-Python",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "license_expression": null,
+      "license_metadata": "MPL-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ]
+    },
+    {
+      "name": "langgraph",
+      "version": "1.2.25",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "distro",
+      "version": "1.9.0",
+      "license_expression": null,
+      "license_metadata": "Apache License, Version 2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ]
+    },
+    {
+      "name": "mypy",
+      "version": "2.4.1",
+      "license_expression": "MIT",
+      "license_metadata": "",
+      "license_classifiers": []
+    }
+  ],
+  "audit_scope": "Metadata inventory only, not legal clearance; unknown or non-SPDX entries require manual review",
+  "uv_lock_sha256": "9300e050f98df071ef7f401b211c86599d20bed8ab4d03f3ea796a24e55b3004"
+}

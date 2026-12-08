@@ -1,0 +1,144 @@
+{
+  "status": "PROPOSAL ONLY; no new paid authorization",
+  "identity": {
+    "config": {
+      "version": "paper-study-v1",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "methods": [
+        "full",
+        "ordinary",
+        "framework"
+      ],
+      "qa_checkpoints": [
+        "after_plan",
+        "after_read"
+      ],
+      "numeric_checkpoints": [
+        "after_plan",
+        "after_expression"
+      ],
+      "candidate_counts": [
+        2,
+        4
+      ],
+      "prefix_repetitions": [
+        1,
+        3
+      ],
+      "qa_candidates": {
+        "2": [
+          3,
+          8
+        ],
+        "4": [
+          1,
+          3,
+          5,
+          8
+        ]
+      },
+      "numeric_candidates": {
+        "2": [
+          2,
+          8
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          8
+        ]
+      },
+      "qa_design_questions": 40,
+      "numeric_design_questions": 20,
+      "smoke_questions": 2,
+      "confirmation_frozen": false,
+      "statistical_qualification": "BLOCKED: v2/v3 gates failed; v4 precision failed",
+      "precision_target_pp": 2,
+      "confirmation_N": null,
+      "primary_efficiency": "cost/time required to meet a prespecified effect-difference precision target",
+      "secondary_efficiency": "error/uncertainty at prespecified fixed budgets; no exact oracle on real tasks"
+    },
+    "runtime_source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c",
+    "scripts": {
+      "scripts/paper_research/__init__.py": "2bd376597dcbae60b68238fae405c805b2b8be0543b817f8033e3416b9b22541",
+      "scripts/paper_research/data.py": "059101ace9b4a3fbd57d189227d3b8baf31c12ffb2174f4da6d546800efc8205",
+      "scripts/paper_research/numeric.py": "571c6ab9380cd4ee6c60114b46253515f2d31a88a77d22362d4e950df217dec7",
+      "scripts/paper_research/planning.py": "2e2f31de2c6465418a12a3ee4663fe6b80c1aac3794da104fcadc6f848b92e08",
+      "scripts/paper_research/runner.py": "fea8ae39234c56fbb489f2eb55fc056d617da7ec714a0451cc65e42d0bc0e25d",
+      "scripts/paper_study.py": "7fb07cde7ecdde00a813b73c91194dd660634171b3503dfc1b0d76ff486d5c5a"
+    },
+    "data_manifest": "52ad93520e7ea7488358251333ec5b26f97f06ccd716a392a88e08a0155aed42",
+    "lock": "9300e050f98df071ef7f401b211c86599d20bed8ab4d03f3ea796a24e55b3004"
+  },
+  "projection_basis": "Old pilot per-stage usage price means, NOT guarantees for new corpus/workflow. Full ceiling includes every attempt. No precision claim.",
+  "historical_sunk_total_usd": 1.1898816,
+  "scenarios": {
+    "qa_smoke": {
+      "questions": 2,
+      "model_calls_without_retries": 28,
+      "stage_calls": {
+        "plan": 8,
+        "read": 8,
+        "answer": 12
+      },
+      "prior_usage_price_projection_usd": 0.010672561734017367,
+      "two_times_total_usage_price_sensitivity_usd": 0.021345123468034733,
+      "one_attempt_reservation_ceiling_usd": 0.083584,
+      "additional_retry_reservation_usd": 0.083584,
+      "all_attempt_ceiling_usd": 0.167168,
+      "grid": "one late-boundary, 2-candidate, 1-prefix reliability cell; no accuracy-based continuation"
+    },
+    "qa_design": {
+      "questions": 40,
+      "model_calls_without_retries": 17280,
+      "stage_calls": {
+        "plan": 3840,
+        "read": 5760,
+        "answer": 7680
+      },
+      "prior_usage_price_projection_usd": 6.924982454331566,
+      "two_times_total_usage_price_sensitivity_usd": 13.849964908663132,
+      "one_attempt_reservation_ceiling_usd": 51.695616,
+      "additional_retry_reservation_usd": 51.695616,
+      "all_attempt_ceiling_usd": 103.391232,
+      "grid": "8 independent cold cells (2 boundaries x2 candidate counts x2 repetition allocations); C2 cells also directly measure adding two new interventions to existing prefixes"
+    },
+    "numeric_smoke": {
+      "questions": 2,
+      "model_calls_without_retries": 28,
+      "stage_calls": {
+        "plan": 8,
+        "read": 8,
+        "answer": 12
+      },
+      "prior_usage_price_projection_usd": 0.010672561734017367,
+      "two_times_total_usage_price_sensitivity_usd": 0.021345123468034733,
+      "one_attempt_reservation_ceiling_usd": 0.083584,
+      "additional_retry_reservation_usd": 0.083584,
+      "all_attempt_ceiling_usd": 0.167168,
+      "grid": "one late-boundary, 2-candidate, 1-prefix reliability cell; no accuracy-based continuation"
+    },
+    "numeric_design": {
+      "questions": 20,
+      "model_calls_without_retries": 8640,
+      "stage_calls": {
+        "plan": 1920,
+        "read": 2880,
+        "answer": 3840
+      },
+      "prior_usage_price_projection_usd": 3.462491227165783,
+      "two_times_total_usage_price_sensitivity_usd": 6.924982454331566,
+      "one_attempt_reservation_ceiling_usd": 25.847808,
+      "additional_retry_reservation_usd": 25.847808,
+      "all_attempt_ceiling_usd": 51.695616,
+      "grid": "8 independent cold cells (2 boundaries x2 candidate counts x2 repetition allocations); C2 cells also directly measure adding two new interventions to existing prefixes"
+    }
+  },
+  "confirmation": {
+    "status": "BLOCKED_PENDING_EXPLORATION_AND_STATISTICAL_QUALIFICATION",
+    "N": null,
+    "precision_or_equivalence_power_guarantee": false,
+    "budget": null
+  }
+}

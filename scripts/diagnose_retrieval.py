@@ -124,6 +124,7 @@ def main():
                     "status",
                     "all_rows",
                     "after_read_transitions",
+                    "analysis_path",
                 }
             },
             ensure_ascii=False,

@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "workspace_tests": 106,
+  "clean_environment_passed": true,
+  "new_real_model_calls": 0,
+  "workflow_smokes": {
+    "qa": {
+      "fixture_llm_events": 28,
+      "calls": 0,
+      "failed": 0,
+      "blocked": 0
+    },
+    "numeric": {
+      "fixture_llm_events": 28,
+      "calls": 0,
+      "failed": 0,
+      "blocked": 0
+    }
+  },
+  "all_prior_nonpatched_assets_unchanged": 235,
+  "confirmation_status": "BLOCKED; not finally frozen",
+  "code_license": "OWNER DECISION PENDING",
+  "time_accounting": "Per-invocation history, cumulative active time and pure dedup overhead are distinct"
+}

@@ -1,5 +1,6 @@
 import json
 from copy import deepcopy
+from pathlib import Path
 
 import pytest
 from retrieval_diagnostics.evidence import without_read_notes
@@ -206,3 +207,31 @@ def test_v2_phase_pair_counts_and_visible_error_denominators(archive, tmp_path, 
     )
     visible = a["groups"]["oracle_no_notes"]["visible_support_errors"]["final"]
     assert visible["wrong_completed_answers"] == visible["completed_answer_denominator"] == 3
+
+
+def test_phase_backend_run_analysis_isolation_and_rebuild(archive, tmp_path):
+    plan, _rows, c = plan_for(archive, tmp_path, True)
+    shared = tmp_path / "analysis"
+    outputs = []
+    for phase in ["oracle", "rerank"]:
+        out = tmp_path / phase
+        run(archive, plan, out, limit_questions=1, study=c, phase=phase)
+        a = analyze(out / "raw", shared)
+        outputs.append(Path(a["analysis_path"]))
+        assert a["analysis_identity"]["phase"] == phase
+        assert a["analysis_identity"]["backend"] == "offline"
+        assert a["analysis_identity"]["experiment_version"] == "retrieval-diagnostics-v2"
+        assert analyze(out / "raw", shared)["analysis_path"] == a["analysis_path"]
+    assert outputs[0] != outputs[1] and all(p.exists() for p in outputs)
+    oracle_bytes = outputs[0].read_bytes()
+    # Another physical run with identical design still gets a distinct source namespace.
+    import shutil
+
+    shutil.copytree(tmp_path / "oracle/raw", tmp_path / "copy/raw")
+    clone = analyze(tmp_path / "copy/raw", shared)
+    assert Path(clone["analysis_path"]) not in outputs
+    assert outputs[0].read_bytes() == oracle_bytes
+    # Never overwrite an old flat result in the requested parent.
+    (shared / "analysis.json").write_text("legacy asset")
+    analyze(tmp_path / "rerank/raw", shared)
+    assert (shared / "analysis.json").read_text() == "legacy asset"

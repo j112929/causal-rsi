@@ -1,0 +1,66 @@
+[
+  {
+    "id": "langgraph",
+    "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+    "resolved_url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+    "title": "Persistence - Docs by LangChain",
+    "sha256": "44e4c9fd8b35fb024bdf5f9ad6890c7d0e37fd1a73407076a80ac362a84bcee1",
+    "status": "verified_public_source"
+  },
+  {
+    "id": "otel",
+    "url": "https://opentelemetry.io/docs/concepts/signals/traces/",
+    "resolved_url": "https://opentelemetry.io/docs/concepts/signals/traces/",
+    "title": "Traces | OpenTelemetry",
+    "sha256": "403e027a37ea8bd152eb1ac7f93f346f56973034cf021e3b608a39b04aff2986",
+    "status": "verified_public_source"
+  },
+  {
+    "id": "bootstrap",
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html",
+    "resolved_url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html",
+    "title": "bootstrap &#8212; SciPy v1.18.0 Manual",
+    "sha256": "681a10622e6fa1520fea015ed884e53272ca26d8be1029ab536059d926a52477",
+    "status": "verified_public_source"
+  },
+  {
+    "id": "delta",
+    "url": "https://www.debuggingbook.org/html/DeltaDebugger.html",
+    "resolved_url": "https://www.debuggingbook.org/html/DeltaDebugger.html",
+    "title": "Reducing Failure-Inducing Inputs - The Debugging Book",
+    "sha256": "e0657160065a2c22319428f1a36b4bc01bcea6e82f5cba431d615c10bd77e21f",
+    "status": "verified_public_source"
+  },
+  {
+    "id": "dmtcp",
+    "url": "https://dmtcp.sourceforge.io/",
+    "resolved_url": "https://dmtcp.sourceforge.io/",
+    "title": "DMTCP : Distributed MultiThreaded Checkpointing",
+    "sha256": "7b25fd0f146dfbc18709285ff582ab8312cee97244abcc3ab6da214f1504518a",
+    "status": "verified_public_source"
+  },
+  {
+    "id": "react",
+    "url": "https://arxiv.org/abs/2210.03629",
+    "resolved_url": "https://arxiv.org/abs/2210.03629",
+    "title": "[2210.03629] ReAct: Synergizing Reasoning and Acting in Language Models",
+    "sha256": "66a324b6bf6075b6534db3df10867474023791818c05099d5d6e7e776a624d87",
+    "status": "verified_public_source"
+  },
+  {
+    "id": "rome",
+    "url": "https://arxiv.org/abs/2202.05262",
+    "resolved_url": "https://arxiv.org/abs/2202.05262",
+    "title": "[2202.05262] Locating and Editing Factual Associations in GPT",
+    "sha256": "4f3eb69b64ff41a69099f0614d9ab40d8690af874d97695d036ac9eab367446d",
+    "status": "verified_public_source"
+  },
+  {
+    "id": "paired",
+    "url": "https://api.crossref.org/works/10.1214/08-STS274",
+    "doi": "10.1214/08-STS274",
+    "title": "The Essential Role of Pair Matching in Cluster-Randomized Experiments, with Application to the Mexican Universal Health Insurance Evaluation",
+    "sha256": "699109b11e92306c5015024e9d974c1a272ee9a214ea5066d725e20469bab0a2",
+    "status": "verified_crossref_metadata; not a full-text review"
+  }
+]

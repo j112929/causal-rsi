@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "workspace": "/tmp/causal-paper-clean-oujcv27b",
+  "copied_files": 255,
+  "credentials_removed": true,
+  "uv_offline": true,
+  "independent_site_packages": true,
+  "checks": [
+    {
+      "command": [
+        "uv",
+        "sync",
+        "--locked",
+        "--extra",
+        "pilot",
+        "--python",
+        "/workspace/causal-rsi/.venv/bin/python"
+      ],
+      "returncode": 0,
+      "log": "/tmp/causal-paper-clean-oujcv27b/check-0.log"
+    },
+    {
+      "command": [
+        "/tmp/causal-paper-clean-oujcv27b/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "returncode": 0,
+      "log": "/tmp/causal-paper-clean-oujcv27b/check-1.log"
+    },
+    {
+      "command": [
+        "/tmp/causal-paper-clean-oujcv27b/.venv/bin/python",
+        "scripts/paper_study.py",
+        "--output",
+        "artifacts/clean-workflows",
+        "validate"
+      ],
+      "returncode": 0,
+      "log": "/tmp/causal-paper-clean-oujcv27b/check-2.log"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "rebuild_seconds": 9.366957275000459,
+  "documents": 66635,
+  "identical_index": true,
+  "model_calls": 0,
+  "allocation": "One observed joint-campaign index rebuild; additive allocation 1/3 per method. Standalone first-study estimates include the full setup once, explicitly reconstructed, not three observed rebuilds. Prefix/model/save/restore costs separately observed in each method.",
+  "historical_assets": "Corpus source/download are shared fixed data; prior prefix/API spending remains sunk."
+}

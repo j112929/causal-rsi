@@ -1,7 +1,9 @@
 """Backward-compatible diagnostic analysis, including budget-paused panels."""
 
 import json
+import re
 from collections import Counter, defaultdict
+from hashlib import sha256
 from pathlib import Path
 
 from retrieval_diagnostics.baseline import grade, labels, summarize
@@ -71,8 +73,33 @@ def costs(calls):
 def analyze(raw, out):
     raw = Path(raw)
     out = Path(out)
-    out.mkdir(parents=True, exist_ok=True)
     manifest = json.loads((raw / "manifest.json").read_text())
+    # Stable source identity: resume/rebuild this source, never overwrite another run/phase.
+    version = manifest.get("config", {}).get("version", manifest.get("schema", "legacy"))
+    backend = manifest.get("backend", "legacy-unknown")
+    phase = manifest.get("phase", "legacy-all")
+    source = {
+        "experiment_version": version,
+        "backend": backend,
+        "phase": phase,
+        "source_manifest_sha256": sha256(json.dumps(manifest, sort_keys=True).encode()).hexdigest(),
+        "source_origin": str(raw.resolve()),
+    }
+    run_identity = sha256(json.dumps(source, sort_keys=True).encode()).hexdigest()
+    source["run_identity"] = run_identity
+
+    def slug(value):
+        text = re.sub(r"[^a-zA-Z0-9_.-]", "_", str(value))
+        return text if text not in {"", ".", ".."} else "unknown"
+
+    out = out / slug(version) / slug(backend) / slug(phase) / run_identity
+    out.mkdir(parents=True, exist_ok=True)
+    guard = out / "source.json"
+    if guard.exists() and json.loads(guard.read_text()) != source:
+        raise FileExistsError("Analysis destination belongs to a different source")
+    if (out / "analysis.json").exists() and not guard.exists():
+        raise FileExistsError("Unidentified analysis asset exists; refusing overwrite")
+    guard.write_text(json.dumps(source, indent=2))
     jobs = [json.loads(x) for x in (raw / "runs.jsonl").read_text().splitlines()]
     calls = [json.loads(x) for x in (raw / "calls.jsonl").read_text().splitlines()]
     if len({j["run_id"] for j in jobs}) != len(jobs):
@@ -291,5 +318,11 @@ def analyze(raw, out):
                 "per_prefix": per_prefix,
                 "interpretation": "Failed/blocked terminal branches score zero; transitions with them do not establish an answer reasoning mechanism.",
             }
+    result["analysis_identity"] = source
+    result["analysis_path"] = str((out / "analysis.json").resolve())
+    result["raw_revision"] = {
+        p.name: sha256(p.read_bytes()).hexdigest()
+        for p in [raw / "runs.jsonl", raw / "calls.jsonl"]
+    }
     (out / "analysis.json").write_text(json.dumps(result, ensure_ascii=False, indent=2))
     return result
