@@ -1,0 +1,4096 @@
+{
+  "tier": "validation",
+  "repetitions_per_cell": 2000,
+  "cells": 17,
+  "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+  "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c",
+  "primary_method": "question_bootstrap_t",
+  "passed": false,
+  "real_calls": 0,
+  "coverage_interpretation": "Empirical validation over declared SCMs; conservative fallback may overcover; no universal coverage guarantee",
+  "failed_cells": [
+    "null_n50",
+    "null_n200",
+    "high_prefix_correlation",
+    "unequal_prefix_counts",
+    "one_repetition",
+    "five_repetitions",
+    "rare_binary",
+    "borderline_sparse",
+    "pre_boundary_failure",
+    "differential_runtime_failure"
+  ],
+  "confirmation_inference_status": "BLOCKED_REQUIRES_SEPARATE_PROTOCOL_REVIEW",
+  "results": [
+    {
+      "spec": {
+        "scenario": {
+          "name": "null_n50",
+          "n": 50,
+          "repetitions": 3,
+          "effect": 0.0,
+          "heterogeneity": 0.0,
+          "correlation": 0.6,
+          "variable_prefixes": false,
+          "probability": null,
+          "prefix_amplitude": 0.08,
+          "pre_failure": false,
+          "differential_failure": false,
+          "method_bias": 0.0,
+          "cost_ratio": 0.75
+        },
+        "repetitions": 2000,
+        "seed": 18261208,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.953,
+            "coverage_mc_ci95": [
+              0.9428245575283536,
+              0.9614385976348312
+            ],
+            "coverage_mc_se": 0.004732388403332932,
+            "bias": 0.0007933333333333332,
+            "bias_mc_se": 0.0012267907713572157,
+            "bias_mc_ci95": [
+              -0.0016111765785268093,
+              0.0031978432451934755
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.054855770485479065,
+            "mean_width": 0.2221318982116881,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.047,
+            "false_positive_mc_ci95": [
+              0.03856140236516878,
+              0.057175442471646284
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.94,
+            "coverage_mc_ci95": [
+              0.9287241955068142,
+              0.9495888028856831
+            ],
+            "coverage_mc_se": 0.005310367218940704,
+            "bias": 0.00010999999999999965,
+            "bias_mc_se": 0.0007702463752775491,
+            "bias_mc_ci95": [
+              -0.0013996828955439966,
+              0.0016196828955439958
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.034438028076209264,
+            "mean_width": 0.13799638041201184,
+            "fallback_rate": 0.0005,
+            "false_positive_rate": 0.06,
+            "false_positive_mc_ci95": [
+              0.050411197114316755,
+              0.07127580449318574
+            ],
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9435,
+            "coverage_mc_ci95": [
+              0.9325050206793216,
+              0.9527945583822072
+            ],
+            "coverage_mc_se": 0.005162739098579358,
+            "bias": -0.0006833333333333331,
+            "bias_mc_se": 0.00146828320383781,
+            "bias_mc_ci95": [
+              -0.0035611684128554408,
+              0.0021945017461887746
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.06565075949463359,
+            "mean_width": 0.2611454247978735,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0565,
+            "false_positive_mc_ci95": [
+              0.04720544161779287,
+              0.0674949793206784
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9505,
+            "coverage_mc_ci95": [
+              0.9400999950103996,
+              0.9591727453891916
+            ],
+            "coverage_mc_se": 0.004850244839180801,
+            "bias": 9.985905490020501e-05,
+            "bias_mc_se": 0.00020150234897582423,
+            "bias_mc_ci95": [
+              -0.0002950855490924105,
+              0.0004948036588928204
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.009009759259811134,
+            "mean_width": 0.036120007025298266,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.961,
+            "coverage_mc_ci95": [
+              0.9515939149560819,
+              0.9686385674506028
+            ],
+            "coverage_mc_se": 0.004328914413568374,
+            "bias": -1.0681723665925901e-05,
+            "bias_mc_se": 8.913366102600813e-05,
+            "bias_mc_ci95": [
+              -0.00018538369927690183,
+              0.00016402025194505005
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.003985196148935609,
+            "mean_width": 0.016229632642872416,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9515,
+            "coverage_mc_ci95": [
+              0.941188999747906,
+              0.9600799065571227
+            ],
+            "coverage_mc_se": 0.004803527349771207,
+            "bias": 0.0007933333333333332,
+            "bias_mc_se": 0.0012267907713572157,
+            "bias_mc_ci95": [
+              -0.0016111765785268093,
+              0.0031978432451934755
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.054855770485479065,
+            "mean_width": 0.21374,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.053,
+            "false_positive_mc_ci95": [
+              0.0440104572057973,
+              0.06370338306364273
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9485,
+            "coverage_mc_ci95": [
+              0.9379251286390553,
+              0.957355279949661
+            ],
+            "coverage_mc_se": 0.004942051699446293,
+            "bias": 0.00010999999999999988,
+            "bias_mc_se": 0.0007702463752775491,
+            "bias_mc_ci95": [
+              -0.0013996828955439963,
+              0.001619682895543996
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.03443802807620927,
+            "mean_width": 0.1324305,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0515,
+            "false_positive_mc_ci95": [
+              0.04264472005033904,
+              0.06207487136094474
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.939,
+            "coverage_mc_ci95": [
+              0.9276458135951828,
+              0.948671018891877
+            ],
+            "coverage_mc_se": 0.005351588549206677,
+            "bias": -0.0006833333333333333,
+            "bias_mc_se": 0.00146828320383781,
+            "bias_mc_ci95": [
+              -0.0035611684128554408,
+              0.0021945017461887746
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.06565075949463359,
+            "mean_width": 0.2513688333333334,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0645,
+            "false_positive_mc_ci95": [
+              0.054547327176289274,
+              0.07612242100568195
+            ],
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": false
+    },
+    {
+      "spec": {
+        "scenario": {
+          "name": "positive_n50",
+          "n": 50,
+          "repetitions": 3,
+          "effect": 0.15,
+          "heterogeneity": 0.0,
+          "correlation": 0.6,
+          "variable_prefixes": false,
+          "probability": null,
+          "prefix_amplitude": 0.08,
+          "pre_failure": false,
+          "differential_failure": false,
+          "method_bias": 0.0,
+          "cost_ratio": 0.75
+        },
+        "repetitions": 2000,
+        "seed": 18361211,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.949,
+            "coverage_mc_ci95": [
+              0.9384684614587506,
+              0.9578100300826842
+            ],
+            "coverage_mc_se": 0.004919298730510276,
+            "bias": 0.00018666666666667409,
+            "bias_mc_se": 0.0012305038186050373,
+            "bias_mc_ci95": [
+              -0.002225120817799199,
+              0.002598454151132547
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.05501636120282766,
+            "mean_width": 0.21832053467181034,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9455,
+            "coverage_mc_ci95": [
+              0.9346702670259672,
+              0.9546216438464366
+            ],
+            "coverage_mc_se": 0.005075911248239078,
+            "bias": 0.00020666666666666343,
+            "bias_mc_se": 0.0009172055080968238,
+            "bias_mc_ci95": [
+              -0.001591056129203111,
+              0.002004389462536438
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.04100894211429177,
+            "mean_width": 0.1628108581191238,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.949,
+            "coverage_mc_ci95": [
+              0.9384684614587506,
+              0.9578100300826842
+            ],
+            "coverage_mc_se": 0.004919298730510276,
+            "bias": 1.999999999998947e-05,
+            "bias_mc_se": 0.0015422531011054866,
+            "bias_mc_ci95": [
+              -0.003002816078166764,
+              0.0030428160781667433
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0689544132823354,
+            "mean_width": 0.27289149909144217,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.051,
+            "false_positive_mc_ci95": [
+              0.04218996991731571,
+              0.06153153854124933
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.952,
+            "coverage_mc_ci95": [
+              0.9417339082484886,
+              0.9605330810092587
+            ],
+            "coverage_mc_se": 0.004779958158812692,
+            "bias": 0.00028096606563149043,
+            "bias_mc_se": 0.00020370151148842836,
+            "bias_mc_ci95": [
+              -0.00011828889688582914,
+              0.0006802210281488101
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.009111863650735474,
+            "mean_width": 0.03604913844480241,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9565,
+            "coverage_mc_ci95": [
+              0.9466510236907605,
+              0.9645987121414558
+            ],
+            "coverage_mc_se": 0.004561126505590477,
+            "bias": 0.000148035786867516,
+            "bias_mc_se": 9.090148087211127e-05,
+            "bias_mc_ci95": [
+              -3.01311156418221e-05,
+              0.0003262026893768541
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.004066916518008989,
+            "mean_width": 0.016231438236296226,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.941,
+            "coverage_mc_ci95": [
+              0.9298033851481022,
+              0.9505057791498326
+            ],
+            "coverage_mc_se": 0.005268728499363013,
+            "bias": 0.00018666666666667409,
+            "bias_mc_se": 0.0012305038186050373,
+            "bias_mc_ci95": [
+              -0.002225120817799199,
+              0.002598454151132547
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.05501636120282766,
+            "mean_width": 0.21010283333333338,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9415,
+            "coverage_mc_ci95": [
+              0.9303432888168627,
+              0.9509639584337911
+            ],
+            "coverage_mc_se": 0.0052477495176503994,
+            "bias": 0.00020666666666667365,
+            "bias_mc_se": 0.0009172055080968238,
+            "bias_mc_ci95": [
+              -0.0015910561292031009,
+              0.002004389462536448
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.04100894211429177,
+            "mean_width": 0.156586,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.945,
+            "coverage_mc_ci95": [
+              0.9341286162883302,
+              0.9541652116313546
+            ],
+            "coverage_mc_se": 0.005097793640389931,
+            "bias": 1.999999999999935e-05,
+            "bias_mc_se": 0.0015422531011054866,
+            "bias_mc_ci95": [
+              -0.0030028160781667545,
+              0.003042816078166753
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0689544132823354,
+            "mean_width": 0.2625885,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0565,
+            "false_positive_mc_ci95": [
+              0.04720544161779287,
+              0.0674949793206784
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": true
+    },
+    {
+      "spec": {
+        "scenario": {
+          "name": "negative_n50",
+          "n": 50,
+          "repetitions": 3,
+          "effect": -0.15,
+          "heterogeneity": 0.0,
+          "correlation": 0.6,
+          "variable_prefixes": false,
+          "probability": null,
+          "prefix_amplitude": 0.08,
+          "pre_failure": false,
+          "differential_failure": false,
+          "method_bias": 0.0,
+          "cost_ratio": 0.75
+        },
+        "repetitions": 2000,
+        "seed": 18461214,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.945,
+            "coverage_mc_ci95": [
+              0.9341286162883302,
+              0.9541652116313546
+            ],
+            "coverage_mc_se": 0.005097793640389931,
+            "bias": -0.0010000000000000022,
+            "bias_mc_se": 0.00119346878443689,
+            "bias_mc_ci95": [
+              -0.0033391988174963066,
+              0.0013391988174963022
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.05336957102236359,
+            "mean_width": 0.21522827810752088,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.947,
+            "coverage_mc_ci95": [
+              0.9362966169363571,
+              0.9559895427942027
+            ],
+            "coverage_mc_se": 0.005009540897128201,
+            "bias": -0.0006599999999999975,
+            "bias_mc_se": 0.000925856795299738,
+            "bias_mc_ci95": [
+              -0.002474679318787484,
+              0.001154679318787489
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.041400483088968904,
+            "mean_width": 0.16042628109846632,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.95,
+            "coverage_mc_ci95": [
+              0.9395558910656043,
+              0.958718766381268
+            ],
+            "coverage_mc_se": 0.004873397172404485,
+            "bias": 0.00034000000000000555,
+            "bias_mc_se": 0.0015074299450343488,
+            "bias_mc_ci95": [
+              -0.0026145626922673177,
+              0.003294562692267329
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.06739831847556238,
+            "mean_width": 0.2679406475033836,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.05,
+            "false_positive_mc_ci95": [
+              0.04128123361873197,
+              0.060444108934395585
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9585,
+            "coverage_mc_ci95": [
+              0.9488444508284485,
+              0.9663976168146428
+            ],
+            "coverage_mc_se": 0.004459694496263168,
+            "bias": 0.00019041493300570405,
+            "bias_mc_se": 0.00020136644313050028,
+            "bias_mc_ci95": [
+              -0.0002042632955300765,
+              0.0005850931615414846
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.009005142877286876,
+            "mean_width": 0.03614628309610654,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9545,
+            "coverage_mc_ci95": [
+              0.9444626753715428,
+              0.9627947286497984
+            ],
+            "coverage_mc_se": 0.004659922209651143,
+            "bias": 9.443880003796018e-05,
+            "bias_mc_se": 9.178467865179874e-05,
+            "bias_mc_ci95": [
+              -8.545917011956536e-05,
+              0.0002743367701954857
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.004104795820762016,
+            "mean_width": 0.01630621901096469,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9405,
+            "coverage_mc_ci95": [
+              0.9292636881836288,
+              0.9500473931615875
+            ],
+            "coverage_mc_se": 0.005289600646551685,
+            "bias": -0.0010000000000000022,
+            "bias_mc_se": 0.00119346878443689,
+            "bias_mc_ci95": [
+              -0.0033391988174963066,
+              0.0013391988174963022
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.05336957102236359,
+            "mean_width": 0.20712766666666668,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9395,
+            "coverage_mc_ci95": [
+              0.9281849047504189,
+              0.9491300106893599
+            ],
+            "coverage_mc_se": 0.005331029450303197,
+            "bias": -0.0006600000000000068,
+            "bias_mc_se": 0.000925856795299738,
+            "bias_mc_ci95": [
+              -0.0024746793187874934,
+              0.0011546793187874795
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.041400483088968904,
+            "mean_width": 0.15416133333333334,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9385,
+            "coverage_mc_ci95": [
+              0.9271069197684702,
+              0.9482118297658712
+            ],
+            "coverage_mc_se": 0.005372045699731156,
+            "bias": 0.00033999999999999596,
+            "bias_mc_se": 0.0015074299450343488,
+            "bias_mc_ci95": [
+              -0.002614562692267327,
+              0.0032945626922673194
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.06739831847556238,
+            "mean_width": 0.25798883333333333,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0635,
+            "false_positive_mc_ci95": [
+              0.05362685613058335,
+              0.07504672614595037
+            ],
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": true
+    },
+    {
+      "spec": {
+        "scenario": {
+          "name": "null_n200",
+          "n": 200,
+          "repetitions": 3,
+          "effect": 0.0,
+          "heterogeneity": 0.0,
+          "correlation": 0.6,
+          "variable_prefixes": false,
+          "probability": null,
+          "prefix_amplitude": 0.08,
+          "pre_failure": false,
+          "differential_failure": false,
+          "method_bias": 0.0,
+          "cost_ratio": 0.75
+        },
+        "repetitions": 2000,
+        "seed": 18561217,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.941,
+            "coverage_mc_ci95": [
+              0.9298033851481022,
+              0.9505057791498326
+            ],
+            "coverage_mc_se": 0.005268728499363013,
+            "bias": -0.0015216666666666662,
+            "bias_mc_se": 0.000631619446921587,
+            "bias_mc_ci95": [
+              -0.0027596407826329765,
+              -0.00028369255070035564
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.02828078460329165,
+            "mean_width": 0.10897052779864849,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.059,
+            "false_positive_mc_ci95": [
+              0.049494220850167324,
+              0.07019661485189768
+            ],
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.942,
+            "coverage_mc_ci95": [
+              0.9308834016573865,
+              0.9514219285459858
+            ],
+            "coverage_mc_se": 0.005226662414964259,
+            "bias": -0.0002216666666666666,
+            "bias_mc_se": 0.00039046481844434705,
+            "bias_mc_ci95": [
+              -0.0009869777108175869,
+              0.0005436443774842536
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.017459158691707406,
+            "mean_width": 0.06788415104883744,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.058,
+            "false_positive_mc_ci95": [
+              0.04857807145401407,
+              0.06911659834261345
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.946,
+            "coverage_mc_ci95": [
+              0.9352121487009428,
+              0.9550778451241795
+            ],
+            "coverage_mc_se": 0.005053909377897473,
+            "bias": 0.0012999999999999997,
+            "bias_mc_se": 0.00074318050953048,
+            "bias_mc_ci95": [
+              -0.00015663379867974104,
+              0.0027566337986797405
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.033253153568078654,
+            "mean_width": 0.1286328512042975,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.054,
+            "false_positive_mc_ci95": [
+              0.044922154875820436,
+              0.06478785129905709
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9465,
+            "coverage_mc_ci95": [
+              0.9357542643143575,
+              0.9555338124634838
+            ],
+            "coverage_mc_se": 0.005031786462082825,
+            "bias": -0.00020236316989410302,
+            "bias_mc_se": 0.0001011622914608273,
+            "bias_mc_ci95": [
+              -0.00040064126115732453,
+              -4.085078630881509e-06
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.00452750874880731,
+            "mean_width": 0.01769676591218094,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.952,
+            "coverage_mc_ci95": [
+              0.9417339082484886,
+              0.9605330810092587
+            ],
+            "coverage_mc_se": 0.004779958158812692,
+            "bias": 1.0895971555274775e-07,
+            "bias_mc_se": 4.510042728597362e-05,
+            "bias_mc_ci95": [
+              -8.828787776495555e-05,
+              8.850579719606104e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0020164481263066575,
+            "mean_width": 0.007956148952777107,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9375,
+            "coverage_mc_ci95": [
+              0.9260297152353921,
+              0.9472928683935117
+            ],
+            "coverage_mc_se": 0.005412658773652742,
+            "bias": -0.0015216666666666662,
+            "bias_mc_se": 0.000631619446921587,
+            "bias_mc_ci95": [
+              -0.0027596407826329765,
+              -0.00028369255070035564
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.02828078460329165,
+            "mean_width": 0.10797512500000002,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.063,
+            "false_positive_mc_ci95": [
+              0.053166899529155084,
+              0.07450859979465989
+            ],
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9455,
+            "coverage_mc_ci95": [
+              0.9346702670259672,
+              0.9546216438464366
+            ],
+            "coverage_mc_se": 0.005075911248239078,
+            "bias": -0.00022166666666666662,
+            "bias_mc_se": 0.00039046481844434705,
+            "bias_mc_ci95": [
+              -0.0009869777108175869,
+              0.0005436443774842535
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.017459158691707406,
+            "mean_width": 0.0673155,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0545,
+            "false_positive_mc_ci95": [
+              0.04537835615356343,
+              0.06532973297403286
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.947,
+            "coverage_mc_ci95": [
+              0.9362966169363571,
+              0.9559895427942027
+            ],
+            "coverage_mc_se": 0.005009540897128201,
+            "bias": 0.0013,
+            "bias_mc_se": 0.0007431805095304802,
+            "bias_mc_ci95": [
+              -0.00015663379867974126,
+              0.002756633798679741
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.033253153568078654,
+            "mean_width": 0.12753633333333333,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.055,
+            "false_positive_mc_ci95": [
+              0.04583478836864528,
+              0.06587138371166974
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": false
+    },
+    {
+      "spec": {
+        "scenario": {
+          "name": "positive_n500",
+          "n": 500,
+          "repetitions": 3,
+          "effect": 0.1,
+          "heterogeneity": 0.0,
+          "correlation": 0.6,
+          "variable_prefixes": false,
+          "probability": null,
+          "prefix_amplitude": 0.08,
+          "pre_failure": false,
+          "differential_failure": false,
+          "method_bias": 0.0,
+          "cost_ratio": 0.75
+        },
+        "repetitions": 2000,
+        "seed": 18661220,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.949,
+            "coverage_mc_ci95": [
+              0.9384684614587506,
+              0.9578100300826842
+            ],
+            "coverage_mc_se": 0.004919298730510276,
+            "bias": -8.266666666667093e-05,
+            "bias_mc_se": 0.0003929130467815565,
+            "bias_mc_ci95": [
+              -0.0008527762383585217,
+              0.0006874429050251797
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.01756740668903005,
+            "mean_width": 0.06824240778937578,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9535,
+            "coverage_mc_ci95": [
+              0.9433703066271122,
+              0.9618909314887916
+            ],
+            "coverage_mc_se": 0.004708383480558906,
+            "bias": -0.0003306666666666774,
+            "bias_mc_se": 0.00027464308104618043,
+            "bias_mc_ci95": [
+              -0.0008689671055171911,
+              0.00020763377218383628
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.012283792393050103,
+            "mean_width": 0.048643754208251636,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.949,
+            "coverage_mc_ci95": [
+              0.9384684614587506,
+              0.9578100300826842
+            ],
+            "coverage_mc_se": 0.004919298730510276,
+            "bias": -0.00024800000000000624,
+            "bias_mc_se": 0.00047595712228917797,
+            "bias_mc_ci95": [
+              -0.001180875959686795,
+              0.0006848759596867826
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.02128157262359465,
+            "mean_width": 0.08368947412783043,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.051,
+            "false_positive_mc_ci95": [
+              0.04218996991731571,
+              0.06153153854124933
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.945,
+            "coverage_mc_ci95": [
+              0.9341286162883302,
+              0.9541652116313546
+            ],
+            "coverage_mc_se": 0.005097793640389931,
+            "bias": 2.0602258738490198e-05,
+            "bias_mc_se": 6.45925886506886e-05,
+            "bias_mc_ci95": [
+              -0.00010599921501685945,
+              0.00014720373249383985
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0028880196100010583,
+            "mean_width": 0.011173441932624201,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.961,
+            "coverage_mc_ci95": [
+              0.9515939149560819,
+              0.9686385674506028
+            ],
+            "coverage_mc_se": 0.004328914413568374,
+            "bias": -2.945390584841323e-05,
+            "bias_mc_se": 2.798889618980045e-05,
+            "bias_mc_ci95": [
+              -8.431214238042211e-05,
+              2.540433068359565e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.001251735105406354,
+            "mean_width": 0.005031793438547782,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.955,
+            "coverage_mc_ci95": [
+              0.9450093040187734,
+              0.9632461829552864
+            ],
+            "coverage_mc_se": 0.004635461142108735,
+            "bias": -8.266666666667093e-05,
+            "bias_mc_se": 0.0003929130467815565,
+            "bias_mc_ci95": [
+              -0.0008527762383585217,
+              0.0006874429050251797
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.01756740668903005,
+            "mean_width": 0.06800490000000002,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9485,
+            "coverage_mc_ci95": [
+              0.9379251286390553,
+              0.957355279949661
+            ],
+            "coverage_mc_se": 0.004942051699446293,
+            "bias": -0.0003306666666666722,
+            "bias_mc_se": 0.00027464308104618043,
+            "bias_mc_ci95": [
+              -0.0008689671055171859,
+              0.00020763377218384148
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.012283792393050103,
+            "mean_width": 0.048448566666666665,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.95,
+            "coverage_mc_ci95": [
+              0.9395558910656043,
+              0.958718766381268
+            ],
+            "coverage_mc_se": 0.004873397172404485,
+            "bias": -0.00024800000000000126,
+            "bias_mc_se": 0.000475957122289178,
+            "bias_mc_ci95": [
+              -0.0011808759596867902,
+              0.0006848759596867877
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.021281572623594654,
+            "mean_width": 0.08339938333333333,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.05,
+            "false_positive_mc_ci95": [
+              0.04128123361873197,
+              0.060444108934395585
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": true
+    },
+    {
+      "spec": {
+        "scenario": {
+          "name": "heterogeneous",
+          "n": 200,
+          "repetitions": 3,
+          "effect": 0.1,
+          "heterogeneity": 0.18,
+          "correlation": 0.8,
+          "variable_prefixes": false,
+          "probability": null,
+          "prefix_amplitude": 0.08,
+          "pre_failure": false,
+          "differential_failure": false,
+          "method_bias": 0.0,
+          "cost_ratio": 0.75
+        },
+        "repetitions": 2000,
+        "seed": 18761223,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9475,
+            "coverage_mc_ci95": [
+              0.9368392097083903,
+              0.9564450329748885
+            ],
+            "coverage_mc_se": 0.004987171041783106,
+            "bias": 0.0006050000000000078,
+            "bias_mc_se": 0.0006294197635807599,
+            "bias_mc_ci95": [
+              -0.0006286627366182816,
+              0.0018386627366182972
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.02814797209983933,
+            "mean_width": 0.11093666095939494,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.947,
+            "coverage_mc_ci95": [
+              0.9362966169363571,
+              0.9559895427942027
+            ],
+            "coverage_mc_se": 0.005009540897128201,
+            "bias": 0.0004541666666666569,
+            "bias_mc_se": 0.00048037068428100684,
+            "bias_mc_ci95": [
+              -0.0004873598745241165,
+              0.0013956932078574304
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.021482260123180708,
+            "mean_width": 0.08461279239366803,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9455,
+            "coverage_mc_ci95": [
+              0.9346702670259672,
+              0.9546216438464366
+            ],
+            "coverage_mc_se": 0.005075911248239078,
+            "bias": -0.00015083333333335006,
+            "bias_mc_se": 0.0006868700693151948,
+            "bias_mc_ci95": [
+              -0.0014970986691911319,
+              0.0011954320025244318
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.03071045334156506,
+            "mean_width": 0.12040940917861181,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0545,
+            "false_positive_mc_ci95": [
+              0.04537835615356343,
+              0.06532973297403286
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9505,
+            "coverage_mc_ci95": [
+              0.9400999950103996,
+              0.9591727453891916
+            ],
+            "coverage_mc_se": 0.004850244839180801,
+            "bias": 6.783700793244902e-05,
+            "bias_mc_se": 0.0001007281003514435,
+            "bias_mc_ci95": [
+              -0.00012959006875638027,
+              0.0002652640846212783
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.004504082160692205,
+            "mean_width": 0.017671112704721128,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9515,
+            "coverage_mc_ci95": [
+              0.941188999747906,
+              0.9600799065571227
+            ],
+            "coverage_mc_se": 0.004803527349771207,
+            "bias": 7.350582001705863e-05,
+            "bias_mc_se": 4.550504277454575e-05,
+            "bias_mc_ci95": [
+              -1.5684063821051045e-05,
+              0.0001626957038551683
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0020358659662376953,
+            "mean_width": 0.007987817622686572,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9445,
+            "coverage_mc_ci95": [
+              0.9335871935538155,
+              0.9537085514131508
+            ],
+            "coverage_mc_se": 0.005119558086397692,
+            "bias": 0.0006050000000000078,
+            "bias_mc_se": 0.0006294197635807599,
+            "bias_mc_ci95": [
+              -0.0006286627366182816,
+              0.0018386627366182972
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.02814797209983933,
+            "mean_width": 0.10995416666666669,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9465,
+            "coverage_mc_ci95": [
+              0.9357542643143575,
+              0.9555338124634838
+            ],
+            "coverage_mc_se": 0.005031786462082825,
+            "bias": 0.00045416666666666126,
+            "bias_mc_se": 0.00048037068428100684,
+            "bias_mc_ci95": [
+              -0.0004873598745241122,
+              0.0013956932078574348
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.021482260123180708,
+            "mean_width": 0.08379762500000001,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.944,
+            "coverage_mc_ci95": [
+              0.9330459959530122,
+              0.9532516660612351
+            ],
+            "coverage_mc_se": 0.005141206084179083,
+            "bias": -0.0001508333333333463,
+            "bias_mc_se": 0.0006868700693151948,
+            "bias_mc_ci95": [
+              -0.0014970986691911282,
+              0.0011954320025244355
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.03071045334156506,
+            "mean_width": 0.11929920833333335,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.057,
+            "false_positive_mc_ci95": [
+              0.047662768878229816,
+              0.0680357350129602
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": true
+    },
+    {
+      "spec": {
+        "scenario": {
+          "name": "high_prefix_correlation",
+          "n": 50,
+          "repetitions": 3,
+          "effect": 0.0,
+          "heterogeneity": 0.0,
+          "correlation": 0.95,
+          "variable_prefixes": false,
+          "probability": null,
+          "prefix_amplitude": 0.15,
+          "pre_failure": false,
+          "differential_failure": false,
+          "method_bias": 0.0,
+          "cost_ratio": 0.75
+        },
+        "repetitions": 2000,
+        "seed": 18861226,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.945,
+            "coverage_mc_ci95": [
+              0.9341286162883302,
+              0.9541652116313546
+            ],
+            "coverage_mc_se": 0.005097793640389931,
+            "bias": 0.0017199999999999995,
+            "bias_mc_se": 0.0013016532886968482,
+            "bias_mc_ci95": [
+              -0.0008312404458458227,
+              0.004271240445845822
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.05822256149180201,
+            "mean_width": 0.22220113934424296,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.055,
+            "false_positive_mc_ci95": [
+              0.04583478836864528,
+              0.06587138371166974
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 1.0,
+            "coverage_mc_ci95": [
+              0.9980829527187471,
+              1.0
+            ],
+            "coverage_mc_se": 0.0,
+            "bias": -0.00017333333333333334,
+            "bias_mc_se": 0.00026816006708206086,
+            "bias_mc_ci95": [
+              -0.0006989270648141727,
+              0.000352260398147506
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.011990737165736632,
+            "mean_width": 0.7669044254044447,
+            "fallback_rate": 0.998,
+            "false_positive_rate": 0.0,
+            "false_positive_mc_ci95": [
+              -1.0842021724855044e-19,
+              0.001917047281252829
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.938,
+            "coverage_mc_ci95": [
+              0.9265682210429609,
+              0.9477524455386614
+            ],
+            "coverage_mc_se": 0.005392402062161169,
+            "bias": -0.001893333333333333,
+            "bias_mc_se": 0.0013411671153448059,
+            "bias_mc_ci95": [
+              -0.004522020879409152,
+              0.0007353542127424863
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.059993703373307804,
+            "mean_width": 0.22758207469720781,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.062,
+            "false_positive_mc_ci95": [
+              0.05224755446133848,
+              0.07343177895703899
+            ],
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.945,
+            "coverage_mc_ci95": [
+              0.9341286162883302,
+              0.9541652116313546
+            ],
+            "coverage_mc_se": 0.005097793640389931,
+            "bias": 7.219177015828368e-05,
+            "bias_mc_se": 0.00020943386335209644,
+            "bias_mc_ci95": [
+              -0.0003382986020118254,
+              0.0004826821423283927
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.00936410355270216,
+            "mean_width": 0.0360975173500982,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9505,
+            "coverage_mc_ci95": [
+              0.9400999950103996,
+              0.9591727453891916
+            ],
+            "coverage_mc_se": 0.004850244839180801,
+            "bias": 7.706773284281709e-07,
+            "bias_mc_se": 9.254136100051909e-05,
+            "bias_mc_ci95": [
+              -0.00018061039023258926,
+              0.0001821517448894456
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.004137540777092657,
+            "mean_width": 0.016254327598497605,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.931,
+            "coverage_mc_ci95": [
+              0.9190457750413562,
+              0.9413017302022039
+            ],
+            "coverage_mc_se": 0.0056674068144081545,
+            "bias": 0.0017199999999999995,
+            "bias_mc_se": 0.0013016532886968482,
+            "bias_mc_ci95": [
+              -0.0008312404458458227,
+              0.004271240445845822
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.05822256149180201,
+            "mean_width": 0.21396116666666667,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0755,
+            "false_positive_mc_ci95": [
+              0.06471759454279093,
+              0.08790997859899273
+            ],
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9635,
+            "coverage_mc_ci95": [
+              0.9543526494507537,
+              0.970870247719525
+            ],
+            "coverage_mc_se": 0.004193313129257102,
+            "bias": -0.0001733333333333333,
+            "bias_mc_se": 0.00026816006708206086,
+            "bias_mc_ci95": [
+              -0.0006989270648141726,
+              0.00035226039814750603
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.011990737165736632,
+            "mean_width": 0.04281466666666667,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0365,
+            "false_positive_mc_ci95": [
+              0.02912975228047498,
+              0.045647350549246395
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.932,
+            "coverage_mc_ci95": [
+              0.920118300175707,
+              0.9422253709732906
+            ],
+            "coverage_mc_se": 0.005629209535982825,
+            "bias": -0.001893333333333333,
+            "bias_mc_se": 0.0013411671153448059,
+            "bias_mc_ci95": [
+              -0.004522020879409152,
+              0.0007353542127424863
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.059993703373307804,
+            "mean_width": 0.2191121666666667,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0715,
+            "false_positive_mc_ci95": [
+              0.06101025484273366,
+              0.08363265467730001
+            ],
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": false
+    },
+    {
+      "spec": {
+        "scenario": {
+          "name": "unequal_prefix_counts",
+          "n": 200,
+          "repetitions": 3,
+          "effect": 0.1,
+          "heterogeneity": 0.0,
+          "correlation": 0.6,
+          "variable_prefixes": true,
+          "probability": null,
+          "prefix_amplitude": 0.08,
+          "pre_failure": false,
+          "differential_failure": false,
+          "method_bias": 0.0,
+          "cost_ratio": 0.75
+        },
+        "repetitions": 2000,
+        "seed": 18961229,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9575,
+            "coverage_mc_ci95": [
+              0.9477470814477519,
+              0.9654988202899019
+            ],
+            "coverage_mc_se": 0.004510751046111944,
+            "bias": 0.0011174999999999959,
+            "bias_mc_se": 0.00060821700234956,
+            "bias_mc_ci95": [
+              -7.460532460514175e-05,
+              0.0023096053246051337
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.027216442130120946,
+            "mean_width": 0.10837693180651273,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9375,
+            "coverage_mc_ci95": [
+              0.9260297152353921,
+              0.9472928683935117
+            ],
+            "coverage_mc_se": 0.005412658773652742,
+            "bias": 0.00014295833333332586,
+            "bias_mc_se": 0.0005257883295740058,
+            "bias_mc_ci95": [
+              -0.0008875867926317255,
+              0.0011735034592983773
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.023508524384784343,
+            "mean_width": 0.09041885727113663,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9545,
+            "coverage_mc_ci95": [
+              0.9444626753715428,
+              0.9627947286497984
+            ],
+            "coverage_mc_se": 0.004659922209651143,
+            "bias": -0.0009745416666666686,
+            "bias_mc_se": 0.000772054294151052,
+            "bias_mc_ci95": [
+              -0.0024877680832027307,
+              0.0005386847498693935
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.03453243880557976,
+            "mean_width": 0.14118013406927696,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0455,
+            "false_positive_mc_ci95": [
+              0.037205271350201664,
+              0.05553732462845717
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9475,
+            "coverage_mc_ci95": [
+              0.9368392097083903,
+              0.9564450329748885
+            ],
+            "coverage_mc_se": 0.004987171041783106,
+            "bias": 0.00011141228375492934,
+            "bias_mc_se": 0.00010154112393860928,
+            "bias_mc_ci95": [
+              -8.760831916474484e-05,
+              0.0003104328866746035
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0045412885614716,
+            "mean_width": 0.017725245716358726,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.955,
+            "coverage_mc_ci95": [
+              0.9450093040187734,
+              0.9632461829552864
+            ],
+            "coverage_mc_se": 0.004635461142108735,
+            "bias": -3.564765360046662e-05,
+            "bias_mc_se": 4.414207898836044e-05,
+            "bias_mc_ci95": [
+              -0.00012216612841765308,
+              5.087082121671984e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.001973922112672917,
+            "mean_width": 0.007973044374311294,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.952,
+            "coverage_mc_ci95": [
+              0.9417339082484886,
+              0.9605330810092587
+            ],
+            "coverage_mc_se": 0.004779958158812692,
+            "bias": 0.0011174999999999959,
+            "bias_mc_se": 0.00060821700234956,
+            "bias_mc_ci95": [
+              -7.460532460514175e-05,
+              0.0023096053246051337
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.027216442130120946,
+            "mean_width": 0.10735383333333334,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9315,
+            "coverage_mc_ci95": [
+              0.9195819535860577,
+              0.9417636346102212
+            ],
+            "coverage_mc_se": 0.0056483515294287415,
+            "bias": -8.467319120374367e-05,
+            "bias_mc_se": 0.00045124352613707606,
+            "bias_mc_ci95": [
+              -0.0009691105024324128,
+              0.0007997641200249254
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.02017535597184526,
+            "mean_width": 0.07652078569964985,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9495,
+            "coverage_mc_ci95": [
+              0.9390120477558319,
+              0.9582645267383219
+            ],
+            "coverage_mc_se": 0.0048964145045124596,
+            "bias": -0.0012021731912037396,
+            "bias_mc_se": 0.0007324366852082833,
+            "bias_mc_ci95": [
+              -0.002637749094211975,
+              0.0002334027118044955
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.03276943320476578,
+            "mean_width": 0.13178237480054375,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0505,
+            "false_positive_mc_ci95": [
+              0.04173547326167823,
+              0.06098795224416807
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": false
+    },
+    {
+      "spec": {
+        "scenario": {
+          "name": "one_repetition",
+          "n": 50,
+          "repetitions": 1,
+          "effect": 0.1,
+          "heterogeneity": 0.0,
+          "correlation": 0.6,
+          "variable_prefixes": false,
+          "probability": null,
+          "prefix_amplitude": 0.08,
+          "pre_failure": false,
+          "differential_failure": false,
+          "method_bias": 0.0,
+          "cost_ratio": 0.75
+        },
+        "repetitions": 2000,
+        "seed": 19061232,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9535,
+            "coverage_mc_ci95": [
+              0.9433703066271122,
+              0.9618909314887916
+            ],
+            "coverage_mc_se": 0.004708383480558906,
+            "bias": 0.002689999999999996,
+            "bias_mc_se": 0.0021686017077101414,
+            "bias_mc_ci95": [
+              -0.001560459347111881,
+              0.0069404593471118735
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.09699587620100146,
+            "mean_width": 0.3811499606181376,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 1996,
+            "coverage_unconditional": 0.954,
+            "coverage_mc_ci95": [
+              0.9439163444279337,
+              0.9623429766406886
+            ],
+            "coverage_mc_se": 0.0046842288586276416,
+            "bias": 0.0017134268537074117,
+            "bias_mc_se": 0.001520601357058959,
+            "bias_mc_ci95": [
+              -0.0012669518061281478,
+              0.004693805513542971
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.06793991215277405,
+            "mean_width": 0.36863971799953194,
+            "fallback_rate": 0.1755,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.953,
+            "coverage_mc_ci95": [
+              0.9428245575283536,
+              0.9614385976348312
+            ],
+            "coverage_mc_se": 0.004732388403332932,
+            "bias": -0.0009799999999999987,
+            "bias_mc_se": 0.0026317642165372113,
+            "bias_mc_ci95": [
+              -0.006138257864412933,
+              0.004178257864412935
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.11767072703098252,
+            "mean_width": 0.4687249656263533,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.047,
+            "false_positive_mc_ci95": [
+              0.03856140236516878,
+              0.057175442471646284
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9535,
+            "coverage_mc_ci95": [
+              0.9433703066271122,
+              0.9618909314887916
+            ],
+            "coverage_mc_se": 0.004708383480558906,
+            "bias": 0.00020564463380399578,
+            "bias_mc_se": 0.00019346480934835796,
+            "bias_mc_ci95": [
+              -0.00017354639251878582,
+              0.0005848356601267774
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.00865229021677782,
+            "mean_width": 0.036094083955151686,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.958,
+            "coverage_mc_ci95": [
+              0.9482955994324272,
+              0.965948385257945
+            ],
+            "coverage_mc_se": 0.00448530935387962,
+            "bias": 0.00014096503575931007,
+            "bias_mc_se": 8.903050796130113e-05,
+            "bias_mc_ci95": [
+              -3.3534759844840146e-05,
+              0.0003154648313634603
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.003983065076753503,
+            "mean_width": 0.016246351511146853,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9445,
+            "coverage_mc_ci95": [
+              0.9335871935538155,
+              0.9537085514131508
+            ],
+            "coverage_mc_se": 0.005119558086397692,
+            "bias": 0.002689999999999996,
+            "bias_mc_se": 0.0021686017077101414,
+            "bias_mc_ci95": [
+              -0.001560459347111881,
+              0.0069404593471118735
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.09699587620100146,
+            "mean_width": 0.36648850000000005,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9605,
+            "coverage_mc_ci95": [
+              0.9510433073255734,
+              0.9681910921283928
+            ],
+            "coverage_mc_se": 0.004355441998236229,
+            "bias": 0.0017099999999999971,
+            "bias_mc_se": 0.0015180217867581927,
+            "bias_mc_ci95": [
+              -0.0012653227020460603,
+              0.0046853227020460545
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.06789256218467528,
+            "mean_width": 0.26171800000000006,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.949,
+            "coverage_mc_ci95": [
+              0.9384684614587506,
+              0.9578100300826842
+            ],
+            "coverage_mc_se": 0.004919298730510276,
+            "bias": -0.0009799999999999993,
+            "bias_mc_se": 0.0026317642165372113,
+            "bias_mc_ci95": [
+              -0.006138257864412933,
+              0.004178257864412935
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.11767072703098252,
+            "mean_width": 0.45061550000000006,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.051,
+            "false_positive_mc_ci95": [
+              0.04218996991731571,
+              0.06153153854124933
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": false
+    },
+    {
+      "spec": {
+        "scenario": {
+          "name": "five_repetitions",
+          "n": 200,
+          "repetitions": 5,
+          "effect": 0.1,
+          "heterogeneity": 0.0,
+          "correlation": 0.6,
+          "variable_prefixes": false,
+          "probability": null,
+          "prefix_amplitude": 0.08,
+          "pre_failure": false,
+          "differential_failure": false,
+          "method_bias": 0.0,
+          "cost_ratio": 0.75
+        },
+        "repetitions": 2000,
+        "seed": 19161235,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.948,
+            "coverage_mc_ci95": [
+              0.9373820458455555,
+              0.9569002797904418
+            ],
+            "coverage_mc_se": 0.0049646752159632785,
+            "bias": -0.00025350000000000296,
+            "bias_mc_se": 0.0004787977051910839,
+            "bias_mc_ci95": [
+              -0.0011919435021745274,
+              0.0006849435021745215
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.02140863143687611,
+            "mean_width": 0.08387541699217387,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9465,
+            "coverage_mc_ci95": [
+              0.9357542643143575,
+              0.9555338124634838
+            ],
+            "coverage_mc_se": 0.005031786462082825,
+            "bias": -0.0002860000000000029,
+            "bias_mc_se": 0.0003390679659637155,
+            "bias_mc_ci95": [
+              -0.0009505732132888852,
+              0.00037857321328887945
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.01516248660345657,
+            "mean_width": 0.059661146029413456,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9515,
+            "coverage_mc_ci95": [
+              0.941188999747906,
+              0.9600799065571227
+            ],
+            "coverage_mc_se": 0.004803527349771207,
+            "bias": -3.2499999999999116e-05,
+            "bias_mc_se": 0.0005904240189356019,
+            "bias_mc_ci95": [
+              -0.0011897310771137788,
+              0.0011247310771137805
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.026397982877485168,
+            "mean_width": 0.10289336773256542,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0485,
+            "false_positive_mc_ci95": [
+              0.039920093442877294,
+              0.058811000252094014
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9395,
+            "coverage_mc_ci95": [
+              0.9281849047504189,
+              0.9491300106893599
+            ],
+            "coverage_mc_se": 0.005331029450303197,
+            "bias": 0.00011583754685939227,
+            "bias_mc_se": 0.00010298379263633195,
+            "bias_mc_ci95": [
+              -8.601068670781836e-05,
+              0.0003176857804266029
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0046058805637188074,
+            "mean_width": 0.017698629246854516,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.942,
+            "coverage_mc_ci95": [
+              0.9308834016573865,
+              0.9514219285459858
+            ],
+            "coverage_mc_se": 0.005226662414964259,
+            "bias": 3.2320537945752236e-05,
+            "bias_mc_se": 4.659435655983526e-05,
+            "bias_mc_ci95": [
+              -5.900440091152488e-05,
+              0.00012364547680302935
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0020834926708678397,
+            "mean_width": 0.00798517464805867,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9455,
+            "coverage_mc_ci95": [
+              0.9346702670259672,
+              0.9546216438464366
+            ],
+            "coverage_mc_se": 0.005075911248239078,
+            "bias": -0.00025350000000000296,
+            "bias_mc_se": 0.0004787977051910839,
+            "bias_mc_ci95": [
+              -0.0011919435021745274,
+              0.0006849435021745215
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.02140863143687611,
+            "mean_width": 0.083157375,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.945,
+            "coverage_mc_ci95": [
+              0.9341286162883302,
+              0.9541652116313546
+            ],
+            "coverage_mc_se": 0.005097793640389931,
+            "bias": -0.0002860000000000055,
+            "bias_mc_se": 0.00033906796596371556,
+            "bias_mc_ci95": [
+              -0.000950573213288888,
+              0.00037857321328887695
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.015162486603456572,
+            "mean_width": 0.059136100000000004,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9455,
+            "coverage_mc_ci95": [
+              0.9346702670259672,
+              0.9546216438464366
+            ],
+            "coverage_mc_se": 0.005075911248239078,
+            "bias": -3.250000000000267e-05,
+            "bias_mc_se": 0.0005904240189356019,
+            "bias_mc_ci95": [
+              -0.0011897310771137822,
+              0.001124731077113777
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.026397982877485168,
+            "mean_width": 0.10193130000000002,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.055,
+            "false_positive_mc_ci95": [
+              0.04583478836864528,
+              0.06587138371166974
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": false
+    },
+    {
+      "spec": {
+        "scenario": {
+          "name": "rare_binary",
+          "n": 200,
+          "repetitions": 3,
+          "effect": 0.002,
+          "heterogeneity": 0.0,
+          "correlation": 0.6,
+          "variable_prefixes": false,
+          "probability": 0.004,
+          "prefix_amplitude": 0,
+          "pre_failure": false,
+          "differential_failure": false,
+          "method_bias": 0.0,
+          "cost_ratio": 0.75
+        },
+        "repetitions": 2000,
+        "seed": 19261238,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.992,
+            "coverage_mc_ci95": [
+              0.9870439223284632,
+              0.995069703146784
+            ],
+            "coverage_mc_se": 0.001991983935678198,
+            "bias": -4.250000000000015e-05,
+            "bias_mc_se": 9.29019556995304e-05,
+            "bias_mc_ci95": [
+              -0.00022458783317107976,
+              0.00013958783317107943
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.00415388038130881,
+            "mean_width": 0.3518756168377072,
+            "fallback_rate": 0.911,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 1.0,
+            "coverage_mc_ci95": [
+              0.9980829527187471,
+              1.0
+            ],
+            "coverage_mc_se": 0.0,
+            "bias": -5.4166666666666766e-05,
+            "bias_mc_se": 6.507440436101094e-05,
+            "bias_mc_ci95": [
+              -0.0001817124992142482,
+              7.337916588091465e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.002909992363487498,
+            "mean_width": 0.3839486631387024,
+            "fallback_rate": 0.9995,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 1997,
+            "coverage_unconditional": 0.97,
+            "coverage_mc_ci95": [
+              0.9615758302685606,
+              0.9766221452870616
+            ],
+            "coverage_mc_se": 0.003814446224552132,
+            "bias": -1.3353363378400924e-05,
+            "bias_mc_se": 0.00011033779679529336,
+            "bias_mc_ci95": [
+              -0.0002296154450971759,
+              0.00020290871834037404
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.004929537442599038,
+            "mean_width": 0.4718172581180397,
+            "fallback_rate": 0.6015,
+            "false_positive_rate": 0.028542814221331998,
+            "false_positive_mc_ci95": [
+              0.022095755161347083,
+              0.036800194990620615
+            ],
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9545,
+            "coverage_mc_ci95": [
+              0.9444626753715428,
+              0.9627947286497984
+            ],
+            "coverage_mc_se": 0.004659922209651143,
+            "bias": -4.378491985496552e-05,
+            "bias_mc_se": 9.991663597062005e-05,
+            "bias_mc_ci95": [
+              -0.0002396215263573808,
+              0.00015205168664744975
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.004467505128417182,
+            "mean_width": 0.017686741648172532,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9485,
+            "coverage_mc_ci95": [
+              0.9379251286390553,
+              0.957355279949661
+            ],
+            "coverage_mc_se": 0.004942051699446293,
+            "bias": -3.4752738094034285e-05,
+            "bias_mc_se": 4.56456658714284e-05,
+            "bias_mc_ci95": [
+              -0.00012421824320203395,
+              5.471276701396537e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.002041121714078892,
+            "mean_width": 0.007951097910711441,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9115,
+            "coverage_mc_ci95": [
+              0.8982505492332393,
+              0.9231717208542896
+            ],
+            "coverage_mc_se": 0.006350895606133045,
+            "bias": -4.250000000000015e-05,
+            "bias_mc_se": 9.29019556995304e-05,
+            "bias_mc_ci95": [
+              -0.00022458783317107976,
+              0.00013958783317107943
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.00415388038130881,
+            "mean_width": 0.015437250000000001,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.8775,
+            "coverage_mc_ci95": [
+              0.8624029252920612,
+              0.8911497040105928
+            ],
+            "coverage_mc_se": 0.007331226022978695,
+            "bias": -5.416666666666664e-05,
+            "bias_mc_se": 6.507440436101094e-05,
+            "bias_mc_ci95": [
+              -0.00018171249921424806,
+              7.337916588091479e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0029099923634874985,
+            "mean_width": 0.010519750000000001,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9565,
+            "coverage_mc_ci95": [
+              0.9466510236907605,
+              0.9645987121414558
+            ],
+            "coverage_mc_se": 0.004561126505590477,
+            "bias": -1.1666666666666505e-05,
+            "bias_mc_se": 0.00011021647992625594,
+            "bias_mc_ci95": [
+              -0.00022769096732212814,
+              0.00020435763398879515
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0049278122258598015,
+            "mean_width": 0.019189374999999998,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0525,
+            "false_positive_mc_ci95": [
+              0.04355496702511151,
+              0.06316079029160977
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": false
+    },
+    {
+      "spec": {
+        "scenario": {
+          "name": "borderline_sparse",
+          "n": 200,
+          "repetitions": 3,
+          "effect": 0.01,
+          "heterogeneity": 0.0,
+          "correlation": 0.6,
+          "variable_prefixes": false,
+          "probability": 0.02,
+          "prefix_amplitude": 0,
+          "pre_failure": false,
+          "differential_failure": false,
+          "method_bias": 0.0,
+          "cost_ratio": 0.75
+        },
+        "repetitions": 2000,
+        "seed": 19361241,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9395,
+            "coverage_mc_ci95": [
+              0.9281849047504189,
+              0.9491300106893599
+            ],
+            "coverage_mc_se": 0.005331029450303197,
+            "bias": -2.083333333333223e-05,
+            "bias_mc_se": 0.0002005818884584157,
+            "bias_mc_ci95": [
+              -0.000413973834711827,
+              0.00037230716804516253
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.008968076097407341,
+            "mean_width": 0.03509320148670705,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 1994,
+            "coverage_unconditional": 0.9385,
+            "coverage_mc_ci95": [
+              0.9271069197684702,
+              0.9482118297658712
+            ],
+            "coverage_mc_se": 0.005372045699731156,
+            "bias": -0.00018973587428953417,
+            "bias_mc_se": 0.0001471286404880521,
+            "bias_mc_ci95": [
+              -0.0004781080096461163,
+              9.863626106704795e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.006571007955234445,
+            "mean_width": 0.04984693907849911,
+            "fallback_rate": 0.067,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9395,
+            "coverage_mc_ci95": [
+              0.9281849047504189,
+              0.9491300106893599
+            ],
+            "coverage_mc_se": 0.005331029450303197,
+            "bias": -0.00017166666666666657,
+            "bias_mc_se": 0.00024795699885481144,
+            "bias_mc_ci95": [
+              -0.000657662384422097,
+              0.0003143290510887639
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.01108753053359193,
+            "mean_width": 0.04311609315642262,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0605,
+            "false_positive_mc_ci95": [
+              0.050869989310640164,
+              0.07181509524958107
+            ],
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9495,
+            "coverage_mc_ci95": [
+              0.9390120477558319,
+              0.9582645267383219
+            ],
+            "coverage_mc_se": 0.0048964145045124596,
+            "bias": -2.0208146857742804e-06,
+            "bias_mc_se": 0.00010087752217886309,
+            "bias_mc_ci95": [
+              -0.00019974075815634593,
+              0.00019569912878479736
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.004510252406584921,
+            "mean_width": 0.017662930118526887,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.96,
+            "coverage_mc_ci95": [
+              0.9504930634412286,
+              0.9677432530600186
+            ],
+            "coverage_mc_se": 0.004381780460041331,
+            "bias": -7.320088247547796e-05,
+            "bias_mc_se": 4.4240481457828226e-05,
+            "bias_mc_ci95": [
+              -0.0001599122261328213,
+              1.3510461181865359e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.001979353820881061,
+            "mean_width": 0.007976909160349087,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9515,
+            "coverage_mc_ci95": [
+              0.941188999747906,
+              0.9600799065571227
+            ],
+            "coverage_mc_se": 0.004803527349771207,
+            "bias": -2.083333333333223e-05,
+            "bias_mc_se": 0.0002005818884584157,
+            "bias_mc_ci95": [
+              -0.000413973834711827,
+              0.00037230716804516253
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.008968076097407341,
+            "mean_width": 0.034730583333333336,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9495,
+            "coverage_mc_ci95": [
+              0.9390120477558319,
+              0.9582645267383219
+            ],
+            "coverage_mc_se": 0.0048964145045124596,
+            "bias": -0.00019249999999999823,
+            "bias_mc_se": 0.0001467041036683285,
+            "bias_mc_ci95": [
+              -0.00048004004318992206,
+              9.50400431899256e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.006561990720979588,
+            "mean_width": 0.024745083333333334,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9475,
+            "coverage_mc_ci95": [
+              0.9368392097083903,
+              0.9564450329748885
+            ],
+            "coverage_mc_se": 0.004987171041783106,
+            "bias": -0.00017166666666666608,
+            "bias_mc_se": 0.00024795699885481144,
+            "bias_mc_ci95": [
+              -0.0006576623844220965,
+              0.0003143290510887643
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.01108753053359193,
+            "mean_width": 0.04273804166666668,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0565,
+            "false_positive_mc_ci95": [
+              0.04720544161779287,
+              0.0674949793206784
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": false
+    },
+    {
+      "spec": {
+        "scenario": {
+          "name": "near_zero_variance",
+          "n": 50,
+          "repetitions": 3,
+          "effect": 0.0,
+          "heterogeneity": 0.0,
+          "correlation": 0.6,
+          "variable_prefixes": false,
+          "probability": 0.0001,
+          "prefix_amplitude": 0,
+          "pre_failure": false,
+          "differential_failure": false,
+          "method_bias": 0.0,
+          "cost_ratio": 0.75
+        },
+        "repetitions": 2000,
+        "seed": 19461244,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 1.0,
+            "coverage_mc_ci95": [
+              0.9980829527187471,
+              1.0
+            ],
+            "coverage_mc_se": 0.0,
+            "bias": -8.673617379884036e-22,
+            "bias_mc_se": 2.450102344954262e-05,
+            "bias_mc_ci95": [
+              -4.8022005961103534e-05,
+              4.8022005961103534e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.001095445115010332,
+            "mean_width": 0.7682582330559365,
+            "fallback_rate": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positive_mc_ci95": [
+              -1.0842021724855044e-19,
+              0.001917047281252829
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 1.0,
+            "coverage_mc_ci95": [
+              0.9980829527187471,
+              1.0
+            ],
+            "coverage_mc_se": 0.0,
+            "bias": 2.9999999999999997e-05,
+            "bias_mc_se": 1.731184132104273e-05,
+            "bias_mc_ci95": [
+              -3.931208989243751e-06,
+              6.393120898924375e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0007745966692414833,
+            "mean_width": 0.7682582330559365,
+            "fallback_rate": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positive_mc_ci95": [
+              -1.0842021724855044e-19,
+              0.001917047281252829
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 1.0,
+            "coverage_mc_ci95": [
+              0.9980829527187471,
+              1.0
+            ],
+            "coverage_mc_se": 0.0,
+            "bias": 2.9999999999999997e-05,
+            "bias_mc_se": 3e-05,
+            "bias_mc_ci95": [
+              -2.8800000000000002e-05,
+              8.879999999999999e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0013416407864998738,
+            "mean_width": 1.536516466111873,
+            "fallback_rate": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positive_mc_ci95": [
+              -1.0842021724855044e-19,
+              0.001917047281252829
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9455,
+            "coverage_mc_ci95": [
+              0.9346702670259672,
+              0.9546216438464366
+            ],
+            "coverage_mc_se": 0.005075911248239078,
+            "bias": -0.00010629815167402695,
+            "bias_mc_se": 0.0002061216425427981,
+            "bias_mc_ci95": [
+              -0.0005102965710579112,
+              0.0002977002677098573
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.009216348312352721,
+            "mean_width": 0.036016114855259,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.95,
+            "coverage_mc_ci95": [
+              0.9395558910656043,
+              0.958718766381268
+            ],
+            "coverage_mc_se": 0.004873397172404485,
+            "bias": -0.00012679587566024708,
+            "bias_mc_se": 9.36313880002654e-05,
+            "bias_mc_ci95": [
+              -0.00031031339614076727,
+              5.6721644820273106e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.004188195792340431,
+            "mean_width": 0.016231252459506892,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 1.0,
+            "coverage_mc_ci95": [
+              0.9980829527187471,
+              1.0
+            ],
+            "coverage_mc_se": 0.0,
+            "bias": -8.673617379884036e-22,
+            "bias_mc_se": 2.450102344954262e-05,
+            "bias_mc_ci95": [
+              -4.8022005961103534e-05,
+              4.8022005961103534e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.001095445115010332,
+            "mean_width": 0.0005485,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "false_positive_mc_ci95": [
+              -1.0842021724855044e-19,
+              0.001917047281252829
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 1.0,
+            "coverage_mc_ci95": [
+              0.9980829527187471,
+              1.0
+            ],
+            "coverage_mc_se": 0.0,
+            "bias": 2.9999999999999997e-05,
+            "bias_mc_se": 1.7311841321042734e-05,
+            "bias_mc_ci95": [
+              -3.9312089892437575e-06,
+              6.393120898924375e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0007745966692414834,
+            "mean_width": 0.00027366666666666674,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "false_positive_mc_ci95": [
+              -1.0842021724855044e-19,
+              0.001917047281252829
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 1.0,
+            "coverage_mc_ci95": [
+              0.9980829527187471,
+              1.0
+            ],
+            "coverage_mc_se": 0.0,
+            "bias": 2.9999999999999997e-05,
+            "bias_mc_se": 3e-05,
+            "bias_mc_ci95": [
+              -2.8800000000000002e-05,
+              8.879999999999999e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0013416407864998738,
+            "mean_width": 0.0008221666666666667,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "false_positive_mc_ci95": [
+              -1.0842021724855044e-19,
+              0.001917047281252829
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": true
+    },
+    {
+      "spec": {
+        "scenario": {
+          "name": "pre_boundary_failure",
+          "n": 200,
+          "repetitions": 3,
+          "effect": 0.1,
+          "heterogeneity": 0.1,
+          "correlation": 0.6,
+          "variable_prefixes": false,
+          "probability": null,
+          "prefix_amplitude": 0.08,
+          "pre_failure": true,
+          "differential_failure": false,
+          "method_bias": 0.0,
+          "cost_ratio": 0.75
+        },
+        "repetitions": 2000,
+        "seed": 19561247,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9475,
+            "coverage_mc_ci95": [
+              0.9368392097083903,
+              0.9564450329748885
+            ],
+            "coverage_mc_se": 0.004987171041783106,
+            "bias": 0.0003658333333333489,
+            "bias_mc_se": 0.0006296030757569505,
+            "bias_mc_ci95": [
+              -0.0008681886951502741,
+              0.0015998553618169719
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.028152042554670877,
+            "mean_width": 0.10954700788223513,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.949,
+            "coverage_mc_ci95": [
+              0.9384684614587506,
+              0.9578100300826842
+            ],
+            "coverage_mc_se": 0.004919298730510276,
+            "bias": -0.0004858203623987829,
+            "bias_mc_se": 0.0005384397410585604,
+            "bias_mc_ci95": [
+              -0.0015411622548735613,
+              0.0005695215300759954
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.02407863811705698,
+            "mean_width": 0.09621895899671876,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": false,
+            "reason": "All comparisons correctly withheld for pre-boundary population mismatch"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.949,
+            "coverage_mc_ci95": [
+              0.9384684614587506,
+              0.9578100300826842
+            ],
+            "coverage_mc_se": 0.004919298730510276,
+            "bias": 3.1443955617283584e-05,
+            "bias_mc_se": 0.00010109945096707209,
+            "bias_mc_ci95": [
+              -0.00016671096827817772,
+              0.00022959887951274488
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.004520283795852407,
+            "mean_width": 0.01774113607348832,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.941,
+            "coverage_mc_ci95": [
+              0.9298033851481022,
+              0.9505057791498326
+            ],
+            "coverage_mc_se": 0.005268728499363013,
+            "bias": 2.3704676480656494e-05,
+            "bias_mc_se": 4.6772369481117196e-05,
+            "bias_mc_ci95": [
+              -6.796916770233322e-05,
+              0.0001153785206636462
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.002091335303316152,
+            "mean_width": 0.007983142783849732,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.942,
+            "coverage_mc_ci95": [
+              0.9308834016573865,
+              0.9514219285459858
+            ],
+            "coverage_mc_se": 0.005226662414964259,
+            "bias": 0.0003658333333333489,
+            "bias_mc_se": 0.0006296030757569505,
+            "bias_mc_ci95": [
+              -0.0008681886951502741,
+              0.0015998553618169719
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.028152042554670877,
+            "mean_width": 0.10857391666666669,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9505,
+            "coverage_mc_ci95": [
+              0.9400999950103996,
+              0.9591727453891916
+            ],
+            "coverage_mc_se": 0.004850244839180801,
+            "bias": -0.0003859481370913332,
+            "bias_mc_se": 0.0004898582995607357,
+            "bias_mc_ci95": [
+              -0.0013460704042303753,
+              0.0005741741300477088
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.02190505197683737,
+            "mean_width": 0.08581470420234115,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": false,
+            "reason": "All comparisons correctly withheld for pre-boundary population mismatch"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": false
+    },
+    {
+      "spec": {
+        "scenario": {
+          "name": "differential_runtime_failure",
+          "n": 200,
+          "repetitions": 3,
+          "effect": 0.1,
+          "heterogeneity": 0.0,
+          "correlation": 0.6,
+          "variable_prefixes": false,
+          "probability": null,
+          "prefix_amplitude": 0.08,
+          "pre_failure": false,
+          "differential_failure": true,
+          "method_bias": 0.0,
+          "cost_ratio": 0.75
+        },
+        "repetitions": 2000,
+        "seed": 19661250,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.944,
+            "coverage_mc_ci95": [
+              0.9330459959530122,
+              0.9532516660612351
+            ],
+            "coverage_mc_se": 0.005141206084179083,
+            "bias": -0.0005608333333333896,
+            "bias_mc_se": 0.0006343899628503437,
+            "bias_mc_ci95": [
+              -0.0018042376605200633,
+              0.000682570993853284
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.028369232159741888,
+            "mean_width": 0.10921944417372513,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9525,
+            "coverage_mc_ci95": [
+              0.9422790928066448,
+              0.9609859794038215
+            ],
+            "coverage_mc_se": 0.00475624589355933,
+            "bias": 5.333333333329521e-05,
+            "bias_mc_se": 0.0004130210296864548,
+            "bias_mc_ci95": [
+              -0.0007561878848521561,
+              0.0008628545515187466
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.01846632069471339,
+            "mean_width": 0.07250888920885717,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.94,
+            "coverage_mc_ci95": [
+              0.9287241955068142,
+              0.9495888028856831
+            ],
+            "coverage_mc_se": 0.005310367218940704,
+            "bias": 0.0006141666666666845,
+            "bias_mc_se": 0.0007558153803730731,
+            "bias_mc_ci95": [
+              -0.0008672314788645387,
+              0.0020955648121979077
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.033798220696099106,
+            "mean_width": 0.13115923286854234,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9505,
+            "coverage_mc_ci95": [
+              0.9400999950103996,
+              0.9591727453891916
+            ],
+            "coverage_mc_se": 0.004850244839180801,
+            "bias": 8.503770809258201e-05,
+            "bias_mc_se": 0.0001008168867704905,
+            "bias_mc_ci95": [
+              -0.00011256338997757935,
+              0.00028263880616274337
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0045083430086149566,
+            "mean_width": 0.01773405136063032,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.941,
+            "coverage_mc_ci95": [
+              0.9298033851481022,
+              0.9505057791498326
+            ],
+            "coverage_mc_se": 0.005268728499363013,
+            "bias": 3.622477981223937e-05,
+            "bias_mc_se": 4.618852026149374e-05,
+            "bias_mc_ci95": [
+              -5.430471990028836e-05,
+              0.0001267542795247671
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0020654146467867745,
+            "mean_width": 0.007981124325766054,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.944,
+            "coverage_mc_ci95": [
+              0.9330459959530122,
+              0.9532516660612351
+            ],
+            "coverage_mc_se": 0.005141206084179083,
+            "bias": -0.0005608333333333896,
+            "bias_mc_se": 0.0006343899628503437,
+            "bias_mc_ci95": [
+              -0.0018042376605200633,
+              0.000682570993853284
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.028369232159741888,
+            "mean_width": 0.10821391666666667,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9445,
+            "coverage_mc_ci95": [
+              0.9335871935538155,
+              0.9537085514131508
+            ],
+            "coverage_mc_se": 0.005119558086397692,
+            "bias": 5.333333333329776e-05,
+            "bias_mc_se": 0.00041302102968645486,
+            "bias_mc_ci95": [
+              -0.0007561878848521537,
+              0.0008628545515187492
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.01846632069471339,
+            "mean_width": 0.07187770833333335,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9385,
+            "coverage_mc_ci95": [
+              0.9271069197684702,
+              0.9482118297658712
+            ],
+            "coverage_mc_se": 0.005372045699731156,
+            "bias": 0.0006141666666666875,
+            "bias_mc_se": 0.0007558153803730731,
+            "bias_mc_ci95": [
+              -0.0008672314788645357,
+              0.0020955648121979108
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.033798220696099106,
+            "mean_width": 0.1300285416666667,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": false
+    },
+    {
+      "spec": {
+        "scenario": {
+          "name": "known_method_difference",
+          "n": 500,
+          "repetitions": 3,
+          "effect": 0.1,
+          "heterogeneity": 0.0,
+          "correlation": 0.6,
+          "variable_prefixes": false,
+          "probability": null,
+          "prefix_amplitude": 0.08,
+          "pre_failure": false,
+          "differential_failure": false,
+          "method_bias": 0.03,
+          "cost_ratio": 0.75
+        },
+        "repetitions": 2000,
+        "seed": 19761253,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9475,
+            "coverage_mc_ci95": [
+              0.9368392097083903,
+              0.9564450329748885
+            ],
+            "coverage_mc_se": 0.004987171041783106,
+            "bias": -0.00020466666666667073,
+            "bias_mc_se": 0.00038728491596807835,
+            "bias_mc_ci95": [
+              -0.0009637451019641043,
+              0.0005544117686307629
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0173167869742372,
+            "mean_width": 0.06837626357158902,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9485,
+            "coverage_mc_ci95": [
+              0.9379251286390553,
+              0.957355279949661
+            ],
+            "coverage_mc_se": 0.004942051699446293,
+            "bias": 4.266666666662901e-05,
+            "bias_mc_se": 0.00028504920563988435,
+            "bias_mc_ci95": [
+              -0.0005160297763875443,
+              0.0006013631097208024
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.012744672089413154,
+            "mean_width": 0.04969564238686536,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9455,
+            "coverage_mc_ci95": [
+              0.9346702670259672,
+              0.9546216438464366
+            ],
+            "coverage_mc_se": 0.005075911248239078,
+            "bias": 0.00024733333333329876,
+            "bias_mc_se": 0.00048437479786394357,
+            "bias_mc_ci95": [
+              -0.0007020412704800307,
+              0.001196707937146628
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.021657895660577103,
+            "mean_width": 0.08455578342174756,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.95,
+            "coverage_mc_ci95": [
+              0.9395558910656043,
+              0.958718766381268
+            ],
+            "coverage_mc_se": 0.004873397172404485,
+            "bias": 2.710527162905195e-05,
+            "bias_mc_se": 6.279311512166156e-05,
+            "bias_mc_ci95": [
+              -9.59692340094047e-05,
+              0.0001501797772675086
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.00280762218501847,
+            "mean_width": 0.0111619767172837,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.943,
+            "coverage_mc_ci95": [
+              0.9319642649870397,
+              0.9523372311217702
+            ],
+            "coverage_mc_se": 0.005184158562389852,
+            "bias": 2.91566655372984e-05,
+            "bias_mc_se": 2.9217109760425997e-05,
+            "bias_mc_ci95": [
+              -2.8108869593136556e-05,
+              8.642220066773336e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0013066275204311523,
+            "mean_width": 0.005021207114882367,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9475,
+            "coverage_mc_ci95": [
+              0.9368392097083903,
+              0.9564450329748885
+            ],
+            "coverage_mc_se": 0.004987171041783106,
+            "bias": -0.00020466666666667073,
+            "bias_mc_se": 0.00038728491596807835,
+            "bias_mc_ci95": [
+              -0.0009637451019641043,
+              0.0005544117686307629
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0173167869742372,
+            "mean_width": 0.06815151666666668,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.946,
+            "coverage_mc_ci95": [
+              0.9352121487009428,
+              0.9550778451241795
+            ],
+            "coverage_mc_se": 0.005053909377897473,
+            "bias": 4.266666666663413e-05,
+            "bias_mc_se": 0.00028504920563988435,
+            "bias_mc_ci95": [
+              -0.0005160297763875392,
+              0.0006013631097208075
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.012744672089413154,
+            "mean_width": 0.049523966666666676,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.951,
+            "coverage_mc_ci95": [
+              0.9406443633026174,
+              0.9596264600496924
+            ],
+            "coverage_mc_se": 0.004826955562256609,
+            "bias": 0.0002473333333333049,
+            "bias_mc_se": 0.00048437479786394357,
+            "bias_mc_ci95": [
+              -0.0007020412704800245,
+              0.0011967079371466344
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.021657895660577103,
+            "mean_width": 0.08425656666666667,
+            "fallback_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_mc_ci95": null,
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": true
+    },
+    {
+      "spec": {
+        "scenario": {
+          "name": "cost_null",
+          "n": 200,
+          "repetitions": 3,
+          "effect": 0.0,
+          "heterogeneity": 0.0,
+          "correlation": 0.6,
+          "variable_prefixes": false,
+          "probability": null,
+          "prefix_amplitude": 0.08,
+          "pre_failure": false,
+          "differential_failure": false,
+          "method_bias": 0.0,
+          "cost_ratio": 1.0
+        },
+        "repetitions": 2000,
+        "seed": 19861256,
+        "bootstrap_samples": 499,
+        "tier": "validation",
+        "protocol_hash": "9cacd36a89c786471227bf04a16e3eb95c235c35c05ca43bf915499a284f8a69",
+        "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+      },
+      "results": {
+        "primary": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9415,
+            "coverage_mc_ci95": [
+              0.9303432888168627,
+              0.9509639584337911
+            ],
+            "coverage_mc_se": 0.0052477495176503994,
+            "bias": 0.00017000000000000007,
+            "bias_mc_se": 0.0006185504264753394,
+            "bias_mc_ci95": [
+              -0.001042358835891665,
+              0.0013823588358916651
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.027656022048652543,
+            "mean_width": 0.10909219084518944,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0585,
+            "false_positive_mc_ci95": [
+              0.049036041566208964,
+              0.0696567111831373
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.955,
+            "coverage_mc_ci95": [
+              0.9450093040187734,
+              0.9632461829552864
+            ],
+            "coverage_mc_se": 0.004635461142108735,
+            "bias": -0.000265,
+            "bias_mc_se": 0.00037919227430216083,
+            "bias_mc_ci95": [
+              -0.0010082168576322351,
+              0.0004782168576322352
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.01695582495781317,
+            "mean_width": 0.06776758657039186,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.045,
+            "false_positive_mc_ci95": [
+              0.03675381704471348,
+              0.054990695981226606
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9485,
+            "coverage_mc_ci95": [
+              0.9379251286390553,
+              0.957355279949661
+            ],
+            "coverage_mc_se": 0.004942051699446293,
+            "bias": -0.00043499999999999995,
+            "bias_mc_se": 0.0007364555985951419,
+            "bias_mc_ci95": [
+              -0.0018784529732464778,
+              0.0010084529732464782
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.03292993403509268,
+            "mean_width": 0.12862575277516838,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0515,
+            "false_positive_mc_ci95": [
+              0.04264472005033904,
+              0.06207487136094474
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.954,
+            "coverage_mc_ci95": [
+              0.9439163444279337,
+              0.9623429766406886
+            ],
+            "coverage_mc_se": 0.0046842288586276416,
+            "bias": -0.00010373320093379912,
+            "bias_mc_se": 4.4993214806054245e-05,
+            "bias_mc_ci95": [
+              -0.00019191990195366543,
+              -1.5546499913932804e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0020143274174683886,
+            "mean_width": 0.007971344311841717,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.046,
+            "false_positive_mc_ci95": [
+              0.037657023359311315,
+              0.056083655572066266
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "cost_ratio": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.955,
+            "coverage_mc_ci95": [
+              0.9450093040187734,
+              0.9632461829552864
+            ],
+            "coverage_mc_se": 0.004635461142108735,
+            "bias": -0.0001054626732638681,
+            "bias_mc_se": 4.499942755693312e-05,
+            "bias_mc_ci95": [
+              -0.000193661551275457,
+              -1.726379525227919e-05
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.0020146946140482073,
+            "mean_width": 0.007971802546798348,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.045,
+            "false_positive_mc_ci95": [
+              0.03675381704471348,
+              0.054990695981226606
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        },
+        "legacy": {
+          "full_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9415,
+            "coverage_mc_ci95": [
+              0.9303432888168627,
+              0.9509639584337911
+            ],
+            "coverage_mc_se": 0.0052477495176503994,
+            "bias": 0.00017000000000000007,
+            "bias_mc_se": 0.0006185504264753394,
+            "bias_mc_ci95": [
+              -0.001042358835891665,
+              0.0013823588358916651
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.027656022048652543,
+            "mean_width": 0.10805312500000001,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.061,
+            "false_positive_mc_ci95": [
+              0.051328981108122874,
+              0.07235418640481713
+            ],
+            "gate_passed": false,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "snapshot_ate": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9555,
+            "coverage_mc_ci95": [
+              0.9455562350551857,
+              0.963697334871593
+            ],
+            "coverage_mc_se": 0.004610843198374891,
+            "bias": -0.000265,
+            "bias_mc_se": 0.00037919227430216083,
+            "bias_mc_ci95": [
+              -0.0010082168576322351,
+              0.0004782168576322352
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.01695582495781317,
+            "mean_width": 0.06720629166666668,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.0445,
+            "false_positive_mc_ci95": [
+              0.03630266512840703,
+              0.0544437649448143
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          },
+          "effect_difference": {
+            "applicable": true,
+            "replicates": 2000,
+            "available": 2000,
+            "coverage_unconditional": 0.9505,
+            "coverage_mc_ci95": [
+              0.9400999950103996,
+              0.9591727453891916
+            ],
+            "coverage_mc_se": 0.004850244839180801,
+            "bias": -0.000435,
+            "bias_mc_se": 0.0007364555985951419,
+            "bias_mc_ci95": [
+              -0.001878452973246478,
+              0.001008452973246478
+            ],
+            "bias_gate_passed": true,
+            "rmse": 0.03292993403509268,
+            "mean_width": 0.1274171666666667,
+            "fallback_rate": 0.0,
+            "false_positive_rate": 0.052,
+            "false_positive_mc_ci95": [
+              0.04309972020955815,
+              0.06261795415444439
+            ],
+            "gate_passed": true,
+            "note": "Unavailable eligible intervals count as uncovered; conditional oracle is never substituted for population truth"
+          }
+        }
+      },
+      "population_guard_passed": true,
+      "gate_passed": true
+    }
+  ],
+  "production_eligible": false
+}

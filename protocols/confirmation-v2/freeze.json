@@ -1,0 +1,28 @@
+{
+  "baseline_commit": "3852ef65ebd5a02a69e35356e610b56b0aad4430",
+  "files": {
+    "data/pilot-v1/ATTRIBUTION.md": "ef87f27bed1f465b40f56f4ca6703ac6175b825a8e89319bc0f43aabd49f0f8e",
+    "data/pilot-v1/corpus.json": "7770d6804422e137e835e9ddac463bddb0bb38cd08759c4f4d3d710c6176225a",
+    "data/pilot-v1/index.json": "4cb16b6bc97c0325deadf4ce8c2b1ea88cc9f963dd26e8cb486fd7494d21caea",
+    "data/pilot-v1/manifest.json": "b9ab1de0437f449df7218db0afdcc3a12a46f87e26dd18b7400d4eacf01b7dfb",
+    "data/pilot-v1/questions.json": "579dcf09c1b973d8dd730be758cfc0c21de4735c1e3633bc98030fc57ba77e81",
+    "docs/pilot/README.md": "8e26fa4e7f766cb89ec3ecdb418fac4be573f39544a5ac2741bd6caab1a6aec2",
+    "docs/pilot/budget-estimate-corrected.json": "39c9b9cf1291517746ec42d23e3a9e2aed962f28124218eaf2b73a7177545cd3",
+    "docs/pilot/budget-estimate.json": "163f3166f0cc9f6ebe40f16537ddd1440d61ff1e4b79d06be769f154b76f576e",
+    "docs/pilot/cache-sensitivity.json": "62209768effafab3b59d4b5af7cfb9d60e7d020df5980f8e95b657d7f2a62d5c",
+    "docs/pilot/figures/real-budget_precision.png": "f66fbe41a6be7174276770fed3a1ef9a58d4664c2f68c6b32201459699d57eb0",
+    "docs/pilot/figures/real-costs.png": "f6aa8682345683aa393061239f369883c09ef4b00c3b90900a345f651f300276",
+    "docs/pilot/figures/real-effect_differences.png": "b8c149469d381920d91a778b5dc0d590f89b5c1c50aed7b3749f356628a2efe9",
+    "docs/pilot/gaps.md": "81ed7ed85fc410f4183cf135b8c3885f54539d7b61ab445d4e00f7c0b759f625",
+    "docs/pilot/offline-summary.json": "e50553f5a1463e2595775dce2e82dc969ccb38fdd2be8a3d7c2ae16e6b99bc48",
+    "docs/pilot/offline-validation.json": "686dc0e0f37751fe195f494992aab2c66b431d76da1c23b914d27128b3324877",
+    "docs/pilot/preflight-report.md": "908581e4b40be792c95e852ef1e547eab2ce7266d534217fa7e1b8155fcccd03",
+    "docs/pilot/price-check.json": "a9ec7123a6ce58ed3caf79d755da1d376cc2170696318851d927205bb9737973",
+    "docs/pilot/real-report.md": "357df7bc19dc4e12f8869299fe7ff5e760dfa2e0a8e5f14ef465f46cc695909e",
+    "docs/pilot/real-summary.json": "cc0242713066acfd21f912e4eeef9eb95d89960c70e374f5fa11d0a1337b9cf8",
+    "experiments/pilot-v1/real-evidence.zip": "02ec0c8f2c663f6631bf1a612e0dedf6a6c9636e8f4b30c2b819b85f98e44f76",
+    "protocols/pilot-v1.json": "b62c9fba57ed4ee2af29938f5cb84b11b3664296ec7db812d68a6c989fe95732",
+    "protocols/pilot-v1.md": "66a3d35427513b01ab1b9ca6d6dd6c04c6556cf9c8e6f80efe6bfab132740488"
+  },
+  "note": "Old source is preserved in its frozen archive; implementation may evolve without rewriting evidence."
+}

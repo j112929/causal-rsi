@@ -83,3 +83,11 @@ uv run causal-eval pilot --output artifacts/pilot-budget budget
 ```
 
 Real pilot completed: [results and limitations](docs/pilot/real-report.md). All 2856 actual model calls succeeded; total usage-priced estimate $1.189882. Checkpoint effect-difference intervals exceed the ±2 percentage point planning target, so this pilot does not establish statistical equivalence. Historical preflight budgets are retained with an explicit smoke-call-count erratum. Exact execution code is archived with the run artifacts; the current budget helper fixes the reporting arithmetic.
+
+## Independent late-checkpoint validation
+
+[Confirmation v2](docs/confirmation-v2/README.md) locks after_read, excludes the original50 IDs, independently executes full/snapshot schemes and interleaves method order. [Preflight results](docs/confirmation-v2/preflight-report.md):34000 known-oracle validation simulations completed;14/17 cells passed,3 failed the prespecified gates. New paid runs are **NOT RUN** and confirmation/cost inference is blocked. No reliable coverage or equivalence claim is made.
+
+Offline interval-method revision: [calibration-v3](docs/calibration-v3/README.md) freezes and independently assesses a bootstrap-t candidate without changing the v2 execution estimator. Its 34,000 simulations did not pass the fixed gate; it is not enabled for real experiments.
+
+The [v4 bounded-outcome baseline](docs/calibration-v4/README.md) completed 95,000 offline simulations: coverage/availability passed, but the separately frozen 600-question precision gate failed. It remains offline only; costs are not qualified by this bound.

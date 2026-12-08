@@ -85,6 +85,9 @@ class OpenAIModel:
             "response_format": {"type": "json_object"},
             "seed": seed,
         }
+        cache_key = getattr(cfg, "prompt_cache_key", None)
+        if cache_key:
+            body["prompt_cache_key"] = cache_key
         prices = cfg.prices_per_million
         reserve = (
             (cfg.max_input_tokens + 512) * prices["input"]
@@ -111,6 +114,9 @@ class OpenAIModel:
                 "billing": "estimate, not invoice",
                 "local_input_tokens": local_tokens,
             }
+            if cache_key:
+                payload["prompt_cache_key"] = cache_key
+                payload["cache_policy"] = "routing namespace only; cache not claimed disabled"
             ledger.reserve(call_id, job_id, reserve, payload)
             begin = perf_counter()
             try:

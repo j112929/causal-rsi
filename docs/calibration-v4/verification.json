@@ -1,0 +1,10 @@
+{
+  "simulations": 95000,
+  "unique_seeds_and_disjoint_from_v2_v3_and_debug": true,
+  "source_and_old_assets_unchanged": true,
+  "coverage_gate": true,
+  "precision_gate": false,
+  "real_calls": 0,
+  "tests_passed": 81,
+  "cost_inference": "NOT VALIDATED"
+}

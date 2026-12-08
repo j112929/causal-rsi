@@ -1,0 +1,53 @@
+{
+  "posthoc": true,
+  "changes_gate": false,
+  "assumes_iid_replicates": true,
+  "family_size": 84,
+  "caveat": "Coverage-only calculations omit bias and availability gates; union bound needs no cross-metric independence. Not a new protocol or estimator guarantee.",
+  "rows": [
+    {
+      "simulations_per_metric": 2000,
+      "required_covered": 1883,
+      "coverage_only_failure_probability": {
+        "0.93": 0.9778575568724157,
+        "0.94": 0.5879525212602312,
+        "0.95": 0.038854386059185515,
+        "0.96": 2.842710783311796e-05
+      },
+      "family84_union_bound_at_exact95": 1.0
+    },
+    {
+      "simulations_per_metric": 5000,
+      "required_covered": 4686,
+      "coverage_only_failure_probability": {
+        "0.93": 0.976799599819248,
+        "0.94": 0.1933165412484075,
+        "0.95": 2.667640317290843e-05,
+        "0.96": 9.486814443459605e-15
+      },
+      "family84_union_bound_at_exact95": 0.002240817866524308
+    },
+    {
+      "simulations_per_metric": 10000,
+      "required_covered": 9351,
+      "coverage_only_failure_probability": {
+        "0.93": 0.9770473130387726,
+        "0.94": 0.01948624328632562,
+        "0.95": 2.393107764418145e-11,
+        "0.96": 4.971245595316457e-32
+      },
+      "family84_union_bound_at_exact95": 2.0102105221112417e-09
+    },
+    {
+      "simulations_per_metric": 20000,
+      "required_covered": 18671,
+      "coverage_only_failure_probability": {
+        "0.93": 0.975310343460347,
+        "0.94": 7.294321124172673e-05,
+        "0.95": 9.461434878156052e-25,
+        "0.96": 6.181956102991979e-69
+      },
+      "family84_union_bound_at_exact95": 7.947605297651084e-23
+    }
+  ]
+}

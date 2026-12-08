@@ -1,0 +1,6 @@
+version: confirmation-v2
+seed: 20261208
+budget_usd: 20
+calibration_repetitions: 2000
+calibration_bootstrap: 499
+interval_method: hybrid_cluster_t

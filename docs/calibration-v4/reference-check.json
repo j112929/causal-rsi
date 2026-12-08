@@ -1,0 +1,6 @@
+{
+  "source": "https://arxiv.org/pdf/0907.3740",
+  "sha256": "2edbfd8e9a97e60dacd6cf9286fc951bd3f710e27e07e0b03ca92822b4d03e41",
+  "verified": "Theorem4 has sqrt(2 Vn log(2/delta)/n)+7log(2/delta)/(3(n-1)); Vn is unbiased sample variance. Apply to normalized X and 1-X at delta=alpha/2 each.",
+  "limitation": "iid bounded variables; not arbitrary adaptive or dependent clusters"
+}

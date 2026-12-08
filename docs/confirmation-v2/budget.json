@@ -1,0 +1,65 @@
+{
+  "model": "gpt-4.1-mini-2025-04-14",
+  "prices": {
+    "input": 0.4,
+    "cached_input": 0.1,
+    "output": 1.6
+  },
+  "phases": {
+    "smoke": {
+      "questions": 2,
+      "jobs": 30,
+      "full_runs": 12,
+      "prefixes": 6,
+      "suffixes": 12,
+      "calls_no_retries": 60,
+      "old_workload_price_projection_usd": 0.022422256,
+      "no_cache_normalization_projection_usd": 0.027137776000000002,
+      "max_token_all_attempts_bound_usd": 0.35927040000000005
+    },
+    "cost": {
+      "questions": 40,
+      "jobs": 600,
+      "full_runs": 240,
+      "prefixes": 120,
+      "suffixes": 240,
+      "calls_no_retries": 1200,
+      "old_workload_price_projection_usd": 0.44844512000000003,
+      "no_cache_normalization_projection_usd": 0.54275552,
+      "max_token_all_attempts_bound_usd": 7.185408000000001
+    },
+    "confirmation": {
+      "questions": 600,
+      "jobs": 9000,
+      "full_runs": 3600,
+      "prefixes": 1800,
+      "suffixes": 3600,
+      "calls_no_retries": 18000,
+      "old_workload_price_projection_usd": 6.726676800000001,
+      "no_cache_normalization_projection_usd": 8.1413328,
+      "max_token_all_attempts_bound_usd": 107.78112000000002
+    }
+  },
+  "total_calls_no_retries": 19260,
+  "old_workload_projection_usd": 7.197544176,
+  "no_cache_normalization_projection_usd": 8.711226096,
+  "max_token_all_attempts_bound_usd": 115.32579840000001,
+  "requested_estimated_ledger_cap_usd": 20.0,
+  "cap_may_pause_before_completion": true,
+  "runtime_projection_hours": 5.391146020809929,
+  "precision_planning": {
+    "objective": "pointwise 95% interval half-width .02, not equivalence power",
+    "old_pilot_sd": 0.19967464234669266,
+    "old_normal_approximation_n": 383,
+    "fixed_confirmation_questions": 600,
+    "adaptive_increase_allowed": false
+  },
+  "status": "NEW PAID CALLS NOT AUTHORIZED / NOT RUN",
+  "limitations": [
+    "Larger corpus changes difficulty, variance and token/cache usage; old costs are not a guarantee",
+    "Provider cache namespace is not cache disabling; actual billed invoice unavailable",
+    "Conservative bound is over every input/output cap and every permitted attempt",
+    "A separate approval is required; the completed pilot authorization is not reused",
+    "No equivalence alpha/power claim: a half-width target is not containment within the equivalence band"
+  ]
+}

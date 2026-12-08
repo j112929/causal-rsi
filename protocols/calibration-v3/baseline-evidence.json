@@ -1,0 +1,22 @@
+{
+  "docs/confirmation-v2/README.md": "d3ad3f6f505c45c3416179ee67b8f9ecc6e9288bf49cc8df02769b2129b76138",
+  "docs/confirmation-v2/analytic-sanity.json": "9913da989ee4de313c4dc05e064918f67dce4753e749af63459c42a0a49369da",
+  "docs/confirmation-v2/audit.md": "e9caf84f82c0ac0b2fbd64f1f12ec1beaa2b86bafc1f3ad293796f5b8a5d666e",
+  "docs/confirmation-v2/budget.json": "1106e5db1a1d1546785027d140ff3a74aa1d59e63a8b089489d0a0636f138a69",
+  "docs/confirmation-v2/cache-policy-evidence.json": "62dc456bf8980083e847be2b3eb0b4f0477257c6a7cc18efef9ec84a802f3fdc",
+  "docs/confirmation-v2/calibration-report.md": "581862ce1bf9a0bb5dcb79c116dee5d4eed65fc378fe4885116ab0cc4fba84fa",
+  "docs/confirmation-v2/calibration-summary.json": "e82feee2b8782492bfbd375e31aafc6af1c0568b86e59bf49e5b62648221137b",
+  "docs/confirmation-v2/confirmation-report.md": "5f5ad33c5243d400a25a4d82029efdbf2df890ec8a6678c177fadbbb7a39f87c",
+  "docs/confirmation-v2/cost-report.md": "bdaea6e59954ae7fdf2ef5878f93f0d86a5bab5c14283869169f1b6000624461",
+  "docs/confirmation-v2/environment.json": "98101504f81667fbb3139a4b679a4eeebbc6525f23c78a1701ad6b59a3d0415d",
+  "docs/confirmation-v2/figures/coverage.png": "7d0be61577039555ecb680ca1900ceed916c4023aa2b097db9e2534b40018c9b",
+  "docs/confirmation-v2/figures/error.png": "d4e442a430cfd71b23c582b122e3f67771a0b47735ae46736a1fa6ebee2241c1",
+  "docs/confirmation-v2/figures/standard-errors.png": "2b947b193349b2fb747c6fc6ae09b5daa1cc58dedc5dfd36106b024c2df9923b",
+  "docs/confirmation-v2/offline-validation.json": "aaef268a2324254a02432901c7ed30444c0f14bb9e4229e5890a843a9bd3b782",
+  "docs/confirmation-v2/preflight-report.md": "9b93b07124991be2b96f67c3763b191c79b8e088a60e5cfd308b5198ee89e7db",
+  "docs/confirmation-v2/se-diagnostics.json": "bcde43c16f4c261449d73de44ffee6375769bd6464e80b40949251fe4eda0ef4",
+  "experiments/confirmation-v2/offline-evidence.zip": "206dbd3236d8ceda8d1a8df09a5c53cbcaa00759595a30f3612db2825adf89ca",
+  "protocols/confirmation-v2/freeze.json": "0cc7fd63deb581dd4aa10cd26d59e48b2dea242b05e397120379a0bc8e79ccc5",
+  "protocols/confirmation-v2/protocol.json": "84e0564c30748193d2d45ea4da52e76f1f852dff945a58828f7b25d1c06b4a70",
+  "protocols/confirmation-v2/protocol.md": "2c626bbc594c123e944a248f80a27afc390815603d71644ae63d135b90f9fe8b"
+}

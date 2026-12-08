@@ -1,0 +1,1351 @@
+{
+  "real_calls": 0,
+  "diagnostics": [
+    {
+      "scenario": "null_n50",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.05564649814019317,
+      "mean_reported_se": 0.05574517276514807,
+      "mean_se_to_empirical_sd": 1.001773240513829,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "null_n50",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.03570316858504851,
+      "mean_reported_se": 0.03451523093969257,
+      "mean_se_to_empirical_sd": 0.9667273888443219,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "null_n50",
+      "method": "primary",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.06643515446062752,
+      "mean_reported_se": 0.06557450674407005,
+      "mean_se_to_empirical_sd": 0.9870452966724488,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "null_n50",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.00922454609314709,
+      "mean_reported_se": 0.009028435780310165,
+      "mean_se_to_empirical_sd": 0.978740383444708,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "null_n50",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.004073979916635751,
+      "mean_reported_se": 0.004078815494942392,
+      "mean_se_to_empirical_sd": 1.0011869421071262,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "null_n50",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.05564649814019317,
+      "mean_reported_se": 0.05520149969621046,
+      "mean_se_to_empirical_sd": 0.9920031186353973,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "null_n50",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.03570316858504852,
+      "mean_reported_se": 0.03411855906867399,
+      "mean_se_to_empirical_sd": 0.9556171180549472,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "null_n50",
+      "method": "legacy",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.06643515446062752,
+      "mean_reported_se": 0.06494074074484432,
+      "mean_se_to_empirical_sd": 0.9775056786137397,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "positive_n50",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.05535462060719809,
+      "mean_reported_se": 0.05470927818866364,
+      "mean_se_to_empirical_sd": 0.9883416702805379,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "positive_n50",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.040793834251034736,
+      "mean_reported_se": 0.04085047837893215,
+      "mean_se_to_empirical_sd": 1.0013885463069945,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "positive_n50",
+      "method": "primary",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0690099534540254,
+      "mean_reported_se": 0.06828467724936005,
+      "mean_se_to_empirical_sd": 0.989490266717126,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "positive_n50",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.009059323689691949,
+      "mean_reported_se": 0.009026429245751567,
+      "mean_se_to_empirical_sd": 0.9963689956262618,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "positive_n50",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.004056497899196299,
+      "mean_reported_se": 0.004074136888757129,
+      "mean_se_to_empirical_sd": 1.0043483295194915,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "positive_n50",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.05535462060719809,
+      "mean_reported_se": 0.05417737198471195,
+      "mean_se_to_empirical_sd": 0.978732604260085,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "positive_n50",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.040793834251034736,
+      "mean_reported_se": 0.04040314595443819,
+      "mean_se_to_empirical_sd": 0.9904228591460084,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "positive_n50",
+      "method": "legacy",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0690099534540254,
+      "mean_reported_se": 0.06765631238441722,
+      "mean_se_to_empirical_sd": 0.9803848430283324,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "negative_n50",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.05562676665584916,
+      "mean_reported_se": 0.05376126790042862,
+      "mean_se_to_empirical_sd": 0.9664640088293829,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "negative_n50",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.04032879692584814,
+      "mean_reported_se": 0.040383179944391674,
+      "mean_se_to_empirical_sd": 1.0013484909714396,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "negative_n50",
+      "method": "primary",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.06888163999973734,
+      "mean_reported_se": 0.06733214159561823,
+      "mean_se_to_empirical_sd": 0.9775049141668953,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "negative_n50",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.009118571163306017,
+      "mean_reported_se": 0.009034449299947678,
+      "mean_se_to_empirical_sd": 0.9907746661344429,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "negative_n50",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.004087185799174115,
+      "mean_reported_se": 0.0040796553217735,
+      "mean_se_to_empirical_sd": 0.9981575397423487,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "negative_n50",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.05562676665584916,
+      "mean_reported_se": 0.05322648078727717,
+      "mean_se_to_empirical_sd": 0.9568501638173211,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "negative_n50",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.04032879692584814,
+      "mean_reported_se": 0.039980935884442216,
+      "mean_se_to_empirical_sd": 0.9913743759317807,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "negative_n50",
+      "method": "legacy",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.06888163999973734,
+      "mean_reported_se": 0.06664596787846147,
+      "mean_se_to_empirical_sd": 0.9675432797290483,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "null_n200",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.028615102174426935,
+      "mean_reported_se": 0.027854833534676757,
+      "mean_se_to_empirical_sd": 0.9734312100262349,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "null_n200",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.017475902539125145,
+      "mean_reported_se": 0.017346145350668536,
+      "mean_se_to_empirical_sd": 0.9925750794177235,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "null_n200",
+      "method": "primary",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.03441596458328588,
+      "mean_reported_se": 0.03278747297778693,
+      "mean_se_to_empirical_sd": 0.9526820873621592,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "null_n200",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.004623157722411818,
+      "mean_reported_se": 0.004532968088852664,
+      "mean_se_to_empirical_sd": 0.9804917679702038,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "null_n200",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.002048978060855063,
+      "mean_reported_se": 0.002041118624748585,
+      "mean_se_to_empirical_sd": 0.9961642165640378,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "null_n200",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.028615102174426935,
+      "mean_reported_se": 0.027725759049255384,
+      "mean_se_to_empirical_sd": 0.9689204980031016,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "null_n200",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.01747590253912515,
+      "mean_reported_se": 0.01728376926620551,
+      "mean_se_to_empirical_sd": 0.98900581686757,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "null_n200",
+      "method": "legacy",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.03441596458328588,
+      "mean_reported_se": 0.03265435530962787,
+      "mean_se_to_empirical_sd": 0.9488141827495505,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "positive_n500",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.01767368972320137,
+      "mean_reported_se": 0.017549913304033334,
+      "mean_se_to_empirical_sd": 0.992996571677642,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "positive_n500",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.012489642781546137,
+      "mean_reported_se": 0.01246127931231467,
+      "mean_se_to_empirical_sd": 0.9977290407958364,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "positive_n500",
+      "method": "primary",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.02160510396572523,
+      "mean_reported_se": 0.021535583152737174,
+      "mean_se_to_empirical_sd": 0.9967822041912714,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "positive_n500",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0028587080723723765,
+      "mean_reported_se": 0.0028665410497938984,
+      "mean_se_to_empirical_sd": 1.0027400410336482,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "positive_n500",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0012913650721491352,
+      "mean_reported_se": 0.0012906003275248885,
+      "mean_se_to_empirical_sd": 0.9994078013717888,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "positive_n500",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.01767368972320137,
+      "mean_reported_se": 0.017524144424091285,
+      "mean_se_to_empirical_sd": 0.9915385354471983,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "positive_n500",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.012489642781546137,
+      "mean_reported_se": 0.012444095475761332,
+      "mean_se_to_empirical_sd": 0.9963531938758006,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "positive_n500",
+      "method": "legacy",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.02160510396572523,
+      "mean_reported_se": 0.021508275500223613,
+      "mean_se_to_empirical_sd": 0.9955182596827478,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "heterogeneous",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.028373031647659832,
+      "mean_reported_se": 0.028360546593935995,
+      "mean_se_to_empirical_sd": 0.9995599675819321,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "heterogeneous",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.02156026862096506,
+      "mean_reported_se": 0.021607898198366733,
+      "mean_se_to_empirical_sd": 1.0022091365482968,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "heterogeneous",
+      "method": "primary",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.030669468845592136,
+      "mean_reported_se": 0.030780315679159544,
+      "mean_se_to_empirical_sd": 1.0036142404071449,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "heterogeneous",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.004444522363329586,
+      "mean_reported_se": 0.0045362337218498115,
+      "mean_se_to_empirical_sd": 1.0206346939047732,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "heterogeneous",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0019963964472988222,
+      "mean_reported_se": 0.0020417826248356023,
+      "mean_se_to_empirical_sd": 1.022734050442831,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "heterogeneous",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.028373031647659832,
+      "mean_reported_se": 0.028294199142913336,
+      "mean_se_to_empirical_sd": 0.9972215692096126,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "heterogeneous",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.021560268620965065,
+      "mean_reported_se": 0.021530753394012142,
+      "mean_se_to_empirical_sd": 0.9986310362142602,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "heterogeneous",
+      "method": "legacy",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.030669468845592136,
+      "mean_reported_se": 0.03066897098823666,
+      "mean_se_to_empirical_sd": 0.9999837670043136,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "high_prefix_correlation",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0558626582339146,
+      "mean_reported_se": 0.05541964439409782,
+      "mean_se_to_empirical_sd": 0.992069588991599,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "high_prefix_correlation",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.011993318874548074,
+      "mean_reported_se": 0.011306101309916133,
+      "mean_se_to_empirical_sd": 0.9426999672217223,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "high_prefix_correlation",
+      "method": "primary",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.056926388297696244,
+      "mean_reported_se": 0.05662780334471641,
+      "mean_se_to_empirical_sd": 0.9947548937863687,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "high_prefix_correlation",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.009154815678152276,
+      "mean_reported_se": 0.009066548086523657,
+      "mean_se_to_empirical_sd": 0.990358343113421,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "high_prefix_correlation",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.004124699760210958,
+      "mean_reported_se": 0.004082135088427179,
+      "mean_se_to_empirical_sd": 0.9896805405827642,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "high_prefix_correlation",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0558626582339146,
+      "mean_reported_se": 0.0547676462344945,
+      "mean_se_to_empirical_sd": 0.9803981401165169,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "high_prefix_correlation",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.011993318874548074,
+      "mean_reported_se": 0.011199999534747538,
+      "mean_se_to_empirical_sd": 0.9338532271092951,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "high_prefix_correlation",
+      "method": "legacy",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.056926388297696244,
+      "mean_reported_se": 0.055956247690297334,
+      "mean_se_to_empirical_sd": 0.9829579807114134,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "unequal_prefix_counts",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.027086012745693975,
+      "mean_reported_se": 0.02774878614827765,
+      "mean_se_to_empirical_sd": 1.0244692125343935,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "unequal_prefix_counts",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.023089299346856794,
+      "mean_reported_se": 0.02307163986638798,
+      "mean_se_to_empirical_sd": 0.9992351660306567,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "unequal_prefix_counts",
+      "method": "primary",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.03574224168577261,
+      "mean_reported_se": 0.03608037854966996,
+      "mean_se_to_empirical_sd": 1.0094604268772527,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "unequal_prefix_counts",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.004443415437783675,
+      "mean_reported_se": 0.004533960379536162,
+      "mean_se_to_empirical_sd": 1.0203773297861274,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "unequal_prefix_counts",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0019853278616850305,
+      "mean_reported_se": 0.002039568793229284,
+      "mean_se_to_empirical_sd": 1.0273208937380334,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "unequal_prefix_counts",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.027086012745693975,
+      "mean_reported_se": 0.027683888483495126,
+      "mean_se_to_empirical_sd": 1.0220732281053881,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "unequal_prefix_counts",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.01984241545662309,
+      "mean_reported_se": 0.019676737573506735,
+      "mean_se_to_empirical_sd": 0.9916503167934096,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "unequal_prefix_counts",
+      "method": "legacy",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.033848153324602864,
+      "mean_reported_se": 0.03394303651480516,
+      "mean_se_to_empirical_sd": 1.0028032013827275,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "one_repetition",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.09594221205510645,
+      "mean_reported_se": 0.09590505531042054,
+      "mean_se_to_empirical_sd": 0.9996127174484515,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "one_repetition",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.06691364747276189,
+      "mean_reported_se": 0.06783681621005644,
+      "mean_se_to_empirical_sd": 1.0137964192980264,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "one_repetition",
+      "method": "primary",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.11553038013599361,
+      "mean_reported_se": 0.11724671806188655,
+      "mean_se_to_empirical_sd": 1.014856160984432,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "one_repetition",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.009076840031865886,
+      "mean_reported_se": 0.009052609554267656,
+      "mean_se_to_empirical_sd": 0.9973305161803927,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "one_repetition",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.004168225001791919,
+      "mean_reported_se": 0.004089765141342935,
+      "mean_se_to_empirical_sd": 0.9811766734244782,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "one_repetition",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.09594221205510645,
+      "mean_reported_se": 0.09496597865255689,
+      "mean_se_to_empirical_sd": 0.9898247770023393,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "one_repetition",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.06691364747276189,
+      "mean_reported_se": 0.06710134147002114,
+      "mean_se_to_empirical_sd": 1.0028050181741424,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "one_repetition",
+      "method": "legacy",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.11553038013599361,
+      "mean_reported_se": 0.1160621451333508,
+      "mean_se_to_empirical_sd": 1.0046028152658308,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "five_repetitions",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.021342690064975522,
+      "mean_reported_se": 0.021466356180913596,
+      "mean_se_to_empirical_sd": 1.005794307819754,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "five_repetitions",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.01566692803542014,
+      "mean_reported_se": 0.015268239362340102,
+      "mean_se_to_empirical_sd": 0.9745522113729843,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "five_repetitions",
+      "method": "primary",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.02650102737585824,
+      "mean_reported_se": 0.02637579677634868,
+      "mean_se_to_empirical_sd": 0.9952745002020698,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "five_repetitions",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.004482582717535164,
+      "mean_reported_se": 0.004534475475748517,
+      "mean_se_to_empirical_sd": 1.0115765310945308,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "five_repetitions",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0020485664387113137,
+      "mean_reported_se": 0.002041295058482694,
+      "mean_se_to_empirical_sd": 0.9964505030975741,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "five_repetitions",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.021342690064975522,
+      "mean_reported_se": 0.02140069817660422,
+      "mean_se_to_empirical_sd": 1.00271793815363,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "five_repetitions",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.01566692803542014,
+      "mean_reported_se": 0.015220295916742173,
+      "mean_se_to_empirical_sd": 0.9714920424943416,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "five_repetitions",
+      "method": "legacy",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.02650102737585824,
+      "mean_reported_se": 0.026298796238001472,
+      "mean_se_to_empirical_sd": 0.9923689321554003,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "rare_binary",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.004109589047441022,
+      "mean_reported_se": 0.003963886375156353,
+      "mean_se_to_empirical_sd": 0.9645456831321381,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "rare_binary",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.002936991287018251,
+      "mean_reported_se": 0.002791170278141448,
+      "mean_se_to_empirical_sd": 0.9503502071928698,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "rare_binary",
+      "method": "primary",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.005141067024089863,
+      "mean_reported_se": 0.00493905252397676,
+      "mean_se_to_empirical_sd": 0.9607057252577121,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "rare_binary",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.004540916342704644,
+      "mean_reported_se": 0.004536329156595335,
+      "mean_se_to_empirical_sd": 0.9989898104780814,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "rare_binary",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.002052826005742044,
+      "mean_reported_se": 0.0020394971484597865,
+      "mean_se_to_empirical_sd": 0.9935070691597948,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "rare_binary",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.004109589047441022,
+      "mean_reported_se": 0.00395173519197935,
+      "mean_se_to_empirical_sd": 0.9615888952302991,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "rare_binary",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.002936991287018251,
+      "mean_reported_se": 0.0027794502455363228,
+      "mean_se_to_empirical_sd": 0.9463597177906952,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "rare_binary",
+      "method": "legacy",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.005141067024089863,
+      "mean_reported_se": 0.004921734040028488,
+      "mean_se_to_empirical_sd": 0.957337069710698,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "borderline_sparse",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.00900698747242,
+      "mean_reported_se": 0.008957990997027274,
+      "mean_se_to_empirical_sd": 0.9945601705850312,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "borderline_sparse",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.00647468137779122,
+      "mean_reported_se": 0.006499753263194534,
+      "mean_se_to_empirical_sd": 1.0038722964019995,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "borderline_sparse",
+      "method": "primary",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.011051616256852304,
+      "mean_reported_se": 0.011097516694280956,
+      "mean_se_to_empirical_sd": 1.0041532782501557,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "borderline_sparse",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.00442919671859547,
+      "mean_reported_se": 0.004527974987585634,
+      "mean_se_to_empirical_sd": 1.0223016215503489,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "borderline_sparse",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.002039090371862164,
+      "mean_reported_se": 0.0020388360261351856,
+      "mean_se_to_empirical_sd": 0.9998752651032597,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "borderline_sparse",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.00900698747242,
+      "mean_reported_se": 0.00891795368790784,
+      "mean_se_to_empirical_sd": 0.9901150318255922,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "borderline_sparse",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.00647468137779122,
+      "mean_reported_se": 0.006485239741772861,
+      "mean_se_to_empirical_sd": 1.0016307156083166,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "borderline_sparse",
+      "method": "legacy",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.011051616256852304,
+      "mean_reported_se": 0.011054010503545413,
+      "mean_se_to_empirical_sd": 1.0002166422211434,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "near_zero_variance",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0011645696869326046,
+      "mean_reported_se": 0.0001946656947481584,
+      "mean_se_to_empirical_sd": 0.16715675921540965,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "near_zero_variance",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0008433794981040529,
+      "mean_reported_se": 0.00010666666666666664,
+      "mean_se_to_empirical_sd": 0.1264752900757691,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "near_zero_variance",
+      "method": "primary",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0014378534696515438,
+      "mean_reported_se": 0.000301332361414825,
+      "mean_se_to_empirical_sd": 0.20957098047539666,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "near_zero_variance",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.009304979381112024,
+      "mean_reported_se": 0.009023533799872717,
+      "mean_se_to_empirical_sd": 0.9697532289205706,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "near_zero_variance",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.004196146233528094,
+      "mean_reported_se": 0.004075873896687791,
+      "mean_se_to_empirical_sd": 0.9713374295968759,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "near_zero_variance",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0011645696869326046,
+      "mean_reported_se": 0.0001920273058846922,
+      "mean_se_to_empirical_sd": 0.16489121092485134,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "near_zero_variance",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0008433794981040529,
+      "mean_reported_se": 0.00010587512370284621,
+      "mean_se_to_empirical_sd": 0.12553675295742575,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "near_zero_variance",
+      "method": "legacy",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0014378534696515438,
+      "mean_reported_se": 0.00029790242958753846,
+      "mean_se_to_empirical_sd": 0.20718552750700914,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "pre_boundary_failure",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.027940891607019826,
+      "mean_reported_se": 0.02801807774554431,
+      "mean_se_to_empirical_sd": 1.0027624794373093,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "pre_boundary_failure",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.024407137289579155,
+      "mean_reported_se": 0.024603691650942,
+      "mean_se_to_empirical_sd": 1.0080531509709976,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "pre_boundary_failure",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.00442991995885369,
+      "mean_reported_se": 0.004531164887026694,
+      "mean_se_to_empirical_sd": 1.0228547985321168,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "pre_boundary_failure",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.002019264815863768,
+      "mean_reported_se": 0.0020412831515101365,
+      "mean_se_to_empirical_sd": 1.0109041347491365,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "pre_boundary_failure",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.027940891607019826,
+      "mean_reported_se": 0.027947262030196606,
+      "mean_se_to_empirical_sd": 1.0002279964170928,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "pre_boundary_failure",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.022111664428040936,
+      "mean_reported_se": 0.022056501336706624,
+      "mean_se_to_empirical_sd": 0.9975052492536765,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "differential_runtime_failure",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.027384617341982647,
+      "mean_reported_se": 0.027928554939415415,
+      "mean_se_to_empirical_sd": 1.0198628883741556,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "differential_runtime_failure",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.01870096749676015,
+      "mean_reported_se": 0.01857102255985241,
+      "mean_se_to_empirical_sd": 0.9930514323961982,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "differential_runtime_failure",
+      "method": "primary",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.03302887365494203,
+      "mean_reported_se": 0.03352445568900429,
+      "mean_se_to_empirical_sd": 1.0150045090619706,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "differential_runtime_failure",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.004447458441725265,
+      "mean_reported_se": 0.004542917264754793,
+      "mean_se_to_empirical_sd": 1.0214636796004546,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "differential_runtime_failure",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0020414092486080544,
+      "mean_reported_se": 0.002043091965596503,
+      "mean_se_to_empirical_sd": 1.0008242918413326,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "differential_runtime_failure",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.027384617341982647,
+      "mean_reported_se": 0.027837902284384028,
+      "mean_se_to_empirical_sd": 1.016552538848387,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "differential_runtime_failure",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.018700967496760153,
+      "mean_reported_se": 0.018507884414841327,
+      "mean_se_to_empirical_sd": 0.9896752356822033,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "differential_runtime_failure",
+      "method": "legacy",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.03302887365494203,
+      "mean_reported_se": 0.0333991354682449,
+      "mean_se_to_empirical_sd": 1.011210246439859,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "known_method_difference",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.017516914652051067,
+      "mean_reported_se": 0.017526823187225,
+      "mean_se_to_empirical_sd": 1.0005656552749587,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "known_method_difference",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.012916940522198158,
+      "mean_reported_se": 0.012792263192221815,
+      "mean_se_to_empirical_sd": 0.9903477661941633,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "known_method_difference",
+      "method": "primary",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.021908161069048682,
+      "mean_reported_se": 0.02169501803534428,
+      "mean_se_to_empirical_sd": 0.9902710668854117,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "known_method_difference",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.002861131034023569,
+      "mean_reported_se": 0.002867490579343898,
+      "mean_se_to_empirical_sd": 1.0022227382264928,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "known_method_difference",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0012975216633169975,
+      "mean_reported_se": 0.0012909819083169708,
+      "mean_se_to_empirical_sd": 0.9949598105488979,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "known_method_difference",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.017516914652051067,
+      "mean_reported_se": 0.017483634873637497,
+      "mean_se_to_empirical_sd": 0.9981001346941156,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "known_method_difference",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.012916940522198158,
+      "mean_reported_se": 0.012766069925558149,
+      "mean_se_to_empirical_sd": 0.9883199433812726,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "known_method_difference",
+      "method": "legacy",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.021908161069048686,
+      "mean_reported_se": 0.021613799213417658,
+      "mean_se_to_empirical_sd": 0.9865638263885647,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "cost_null",
+      "method": "primary",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.027948096290043856,
+      "mean_reported_se": 0.027941801528392582,
+      "mean_se_to_empirical_sd": 0.9997747695733568,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "cost_null",
+      "method": "primary",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.017666202906690163,
+      "mean_reported_se": 0.01736990113028587,
+      "mean_se_to_empirical_sd": 0.9832277610548623,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "cost_null",
+      "method": "primary",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.03341653979501007,
+      "mean_reported_se": 0.03294545041150551,
+      "mean_se_to_empirical_sd": 0.9859025085662848,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "cost_null",
+      "method": "primary",
+      "metric": "cost_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0020709378153202108,
+      "mean_reported_se": 0.002038632472828612,
+      "mean_se_to_empirical_sd": 0.9844006216639568,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "cost_null",
+      "method": "primary",
+      "metric": "cost_ratio",
+      "replicates": 2000,
+      "empirical_error_sd": 0.0020708428912819513,
+      "mean_reported_se": 0.00203907413201892,
+      "mean_se_to_empirical_sd": 0.9846590200556621,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "cost_null",
+      "method": "legacy",
+      "metric": "full_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.027948096290043856,
+      "mean_reported_se": 0.027819234013580614,
+      "mean_se_to_empirical_sd": 0.9953892288359852,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "cost_null",
+      "method": "legacy",
+      "metric": "snapshot_ate",
+      "replicates": 2000,
+      "empirical_error_sd": 0.017666202906690163,
+      "mean_reported_se": 0.01732629937378756,
+      "mean_se_to_empirical_sd": 0.9807596723134046,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    },
+    {
+      "scenario": "cost_null",
+      "method": "legacy",
+      "metric": "effect_difference",
+      "replicates": 2000,
+      "empirical_error_sd": 0.03341653979501007,
+      "mean_reported_se": 0.03282749018155292,
+      "mean_se_to_empirical_sd": 0.9823725132203811,
+      "note": "SE agreement alone does not establish interval coverage; fallback bounds are not SE-based intervals"
+    }
+  ],
+  "generation_seeds": {
+    "total": 34000,
+    "unique": 34000,
+    "duplicate_count": 0
+  },
+  "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c"
+}

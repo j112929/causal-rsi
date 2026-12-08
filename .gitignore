@@ -12,3 +12,6 @@ experiments/*_stdout.json
 
 artifacts/
 data/pilot-v1/source.parquet
+data/confirmation-v2/corpus.json.gz
+data/confirmation-v2/index.json.gz
+data/confirmation-v2/source.parquet

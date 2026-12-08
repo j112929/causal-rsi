@@ -1,0 +1,7 @@
+{
+  "source": "https://developers.openai.com/api/docs/guides/prompt-caching",
+  "page_sha256": "42e24f3b35ee4a62bdfd85d95c72e490a808a4d777ca84c0ae489702d823a388",
+  "verified": "prompt_cache_key is a cache routing hint; not asserted to disable caching",
+  "not_verified": "A cache-disabling control for Chat Completions + gpt-4.1-mini-2025-04-14 has not been validated; do not silently switch API/model",
+  "paid_probe_made": false
+}

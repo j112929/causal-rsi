@@ -1,0 +1,601 @@
+{
+  "diagnostic_status": "posthoc sanity check, not a replacement validation or gate override",
+  "derivation": "Law of total variance over task type; paired-prefix Bernoulli covariance rho*min(pA,pB)+(1-rho)*pA*pB; unequal independent K uses E[1/K]. Cost difference variance is (ratio-1)^2 Var(C_full)+Var(noise).",
+  "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c",
+  "records": [
+    {
+      "scenario": "null_n50",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.05582711408148075,
+      "mean_reported_se": 0.05574517276514807,
+      "mc_error_sd": 0.05564649814019317,
+      "mean_se_over_analytic_sd": 0.9985322308401419,
+      "gate_passed": true
+    },
+    {
+      "scenario": "null_n50",
+      "metric": "snapshot_ate",
+      "analytic_sampling_sd": 0.03482144932844314,
+      "mean_reported_se": 0.03451523093969257,
+      "mc_error_sd": 0.03570316858504851,
+      "mean_se_over_analytic_sd": 0.9912060412574372,
+      "gate_passed": true
+    },
+    {
+      "scenario": "null_n50",
+      "metric": "effect_difference",
+      "analytic_sampling_sd": 0.06579665645000511,
+      "mean_reported_se": 0.06557450674407005,
+      "mc_error_sd": 0.06643515446062752,
+      "mean_se_over_analytic_sd": 0.9966236930883583,
+      "gate_passed": true
+    },
+    {
+      "scenario": "null_n50",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.00907147544044885,
+      "mean_reported_se": 0.009028435780310165,
+      "mc_error_sd": 0.00922454609314709,
+      "mean_se_over_analytic_sd": 0.9952554950491542,
+      "gate_passed": true
+    },
+    {
+      "scenario": "positive_n50",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.0549241901776136,
+      "mean_reported_se": 0.05470927818866364,
+      "mc_error_sd": 0.05535462060719809,
+      "mean_se_over_analytic_sd": 0.9960871159273358,
+      "gate_passed": true
+    },
+    {
+      "scenario": "positive_n50",
+      "metric": "snapshot_ate",
+      "analytic_sampling_sd": 0.04101869492479415,
+      "mean_reported_se": 0.04085047837893215,
+      "mc_error_sd": 0.040793834251034736,
+      "mean_se_over_analytic_sd": 0.9958990273539805,
+      "gate_passed": true
+    },
+    {
+      "scenario": "positive_n50",
+      "metric": "effect_difference",
+      "analytic_sampling_sd": 0.06855071115604855,
+      "mean_reported_se": 0.06828467724936005,
+      "mc_error_sd": 0.0690099534540254,
+      "mean_se_over_analytic_sd": 0.9961191663485022,
+      "gate_passed": true
+    },
+    {
+      "scenario": "positive_n50",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.00907147544044885,
+      "mean_reported_se": 0.009026429245751567,
+      "mc_error_sd": 0.009059323689691949,
+      "mean_se_over_analytic_sd": 0.99503430340599,
+      "gate_passed": true
+    },
+    {
+      "scenario": "negative_n50",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.05400617248673217,
+      "mean_reported_se": 0.05376126790042862,
+      "mc_error_sd": 0.05562676665584916,
+      "mean_se_over_analytic_sd": 0.9954652482294739,
+      "gate_passed": false
+    },
+    {
+      "scenario": "negative_n50",
+      "metric": "snapshot_ate",
+      "analytic_sampling_sd": 0.04052817949690478,
+      "mean_reported_se": 0.040383179944391674,
+      "mc_error_sd": 0.04032879692584814,
+      "mean_se_over_analytic_sd": 0.9964222534958873,
+      "gate_passed": true
+    },
+    {
+      "scenario": "negative_n50",
+      "metric": "effect_difference",
+      "analytic_sampling_sd": 0.06752184831593401,
+      "mean_reported_se": 0.06733214159561823,
+      "mc_error_sd": 0.06888163999973734,
+      "mean_se_over_analytic_sd": 0.997190439464451,
+      "gate_passed": true
+    },
+    {
+      "scenario": "negative_n50",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.00907147544044885,
+      "mean_reported_se": 0.009034449299947678,
+      "mc_error_sd": 0.009118571163306017,
+      "mean_se_over_analytic_sd": 0.9959183993007272,
+      "gate_passed": true
+    },
+    {
+      "scenario": "null_n200",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.027913557040740375,
+      "mean_reported_se": 0.027854833534676757,
+      "mc_error_sd": 0.028615102174426935,
+      "mean_se_over_analytic_sd": 0.9978962370873081,
+      "gate_passed": true
+    },
+    {
+      "scenario": "null_n200",
+      "metric": "snapshot_ate",
+      "analytic_sampling_sd": 0.01741072466422157,
+      "mean_reported_se": 0.017346145350668536,
+      "mc_error_sd": 0.017475902539125145,
+      "mean_se_over_analytic_sd": 0.9962908313813186,
+      "gate_passed": true
+    },
+    {
+      "scenario": "null_n200",
+      "metric": "effect_difference",
+      "analytic_sampling_sd": 0.032898328225002556,
+      "mean_reported_se": 0.03278747297778693,
+      "mc_error_sd": 0.03441596458328588,
+      "mean_se_over_analytic_sd": 0.9966303683744218,
+      "gate_passed": false
+    },
+    {
+      "scenario": "null_n200",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.004535737720224425,
+      "mean_reported_se": 0.004532968088852664,
+      "mc_error_sd": 0.004623157722411818,
+      "mean_se_over_analytic_sd": 0.9993893757658404,
+      "gate_passed": true
+    },
+    {
+      "scenario": "positive_n500",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.017559422921421233,
+      "mean_reported_se": 0.017549913304033334,
+      "mc_error_sd": 0.01767368972320137,
+      "mean_se_over_analytic_sd": 0.9994584322371837,
+      "gate_passed": true
+    },
+    {
+      "scenario": "positive_n500",
+      "metric": "snapshot_ate",
+      "analytic_sampling_sd": 0.012486793023030374,
+      "mean_reported_se": 0.01246127931231467,
+      "mc_error_sd": 0.012489642781546137,
+      "mean_se_over_analytic_sd": 0.9979567443242915,
+      "gate_passed": true
+    },
+    {
+      "scenario": "positive_n500",
+      "metric": "effect_difference",
+      "analytic_sampling_sd": 0.021546538778498353,
+      "mean_reported_se": 0.021535583152737174,
+      "mc_error_sd": 0.02160510396572523,
+      "mean_se_over_analytic_sd": 0.9994915366280495,
+      "gate_passed": true
+    },
+    {
+      "scenario": "positive_n500",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.0028686524130097507,
+      "mean_reported_se": 0.0028665410497938984,
+      "mc_error_sd": 0.0028587080723723765,
+      "mean_se_over_analytic_sd": 0.9992639877852483,
+      "gate_passed": true
+    },
+    {
+      "scenario": "heterogeneous",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.02835195466512553,
+      "mean_reported_se": 0.028360546593935995,
+      "mc_error_sd": 0.028373031647659832,
+      "mean_se_over_analytic_sd": 1.0003030453777155,
+      "gate_passed": true
+    },
+    {
+      "scenario": "heterogeneous",
+      "metric": "snapshot_ate",
+      "analytic_sampling_sd": 0.0216694869959274,
+      "mean_reported_se": 0.021607898198366733,
+      "mc_error_sd": 0.02156026862096506,
+      "mean_se_over_analytic_sd": 0.9971578100777262,
+      "gate_passed": true
+    },
+    {
+      "scenario": "heterogeneous",
+      "metric": "effect_difference",
+      "analytic_sampling_sd": 0.030812335192257012,
+      "mean_reported_se": 0.030780315679159544,
+      "mc_error_sd": 0.030669468845592136,
+      "mean_se_over_analytic_sd": 0.9989608216028523,
+      "gate_passed": true
+    },
+    {
+      "scenario": "heterogeneous",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.004535737720224425,
+      "mean_reported_se": 0.0045362337218498115,
+      "mc_error_sd": 0.004444522363329586,
+      "mean_se_over_analytic_sd": 1.0001093541240655,
+      "gate_passed": true
+    },
+    {
+      "scenario": "high_prefix_correlation",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.05582711408148075,
+      "mean_reported_se": 0.05541964439409782,
+      "mc_error_sd": 0.0558626582339146,
+      "mean_se_over_analytic_sd": 0.9927012224420517,
+      "gate_passed": true
+    },
+    {
+      "scenario": "high_prefix_correlation",
+      "metric": "snapshot_ate",
+      "analytic_sampling_sd": 0.011867322079278608,
+      "mean_reported_se": 0.011306101309916133,
+      "mc_error_sd": 0.011993318874548074,
+      "mean_se_over_analytic_sd": 0.9527087269045799,
+      "gate_passed": true
+    },
+    {
+      "scenario": "high_prefix_correlation",
+      "metric": "effect_difference",
+      "analytic_sampling_sd": 0.057074512700504065,
+      "mean_reported_se": 0.05662780334471641,
+      "mc_error_sd": 0.056926388297696244,
+      "mean_se_over_analytic_sd": 0.992173225233972,
+      "gate_passed": true
+    },
+    {
+      "scenario": "high_prefix_correlation",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.00907147544044885,
+      "mean_reported_se": 0.009066548086523657,
+      "mc_error_sd": 0.009154815678152276,
+      "mean_se_over_analytic_sd": 0.9994568299327338,
+      "gate_passed": true
+    },
+    {
+      "scenario": "unequal_prefix_counts",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.02776388541492947,
+      "mean_reported_se": 0.02774878614827765,
+      "mc_error_sd": 0.027086012745693975,
+      "mean_se_over_analytic_sd": 0.9994561544097247,
+      "gate_passed": true
+    },
+    {
+      "scenario": "unequal_prefix_counts",
+      "metric": "snapshot_ate",
+      "analytic_sampling_sd": 0.023109002574754282,
+      "mean_reported_se": 0.02307163986638798,
+      "mc_error_sd": 0.023089299346856794,
+      "mean_se_over_analytic_sd": 0.9983831968409091,
+      "gate_passed": true
+    },
+    {
+      "scenario": "unequal_prefix_counts",
+      "metric": "effect_difference",
+      "analytic_sampling_sd": 0.036122836728769425,
+      "mean_reported_se": 0.03608037854966996,
+      "mc_error_sd": 0.03574224168577261,
+      "mean_se_over_analytic_sd": 0.9988246166983433,
+      "gate_passed": true
+    },
+    {
+      "scenario": "unequal_prefix_counts",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.004535737720224425,
+      "mean_reported_se": 0.004533960379536162,
+      "mc_error_sd": 0.004443415437783675,
+      "mean_se_over_analytic_sd": 0.9996081473846387,
+      "gate_passed": true
+    },
+    {
+      "scenario": "one_repetition",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.09617692030835673,
+      "mean_reported_se": 0.09590505531042054,
+      "mc_error_sd": 0.09594221205510645,
+      "mean_se_over_analytic_sd": 0.9971732823523092,
+      "gate_passed": true
+    },
+    {
+      "scenario": "one_repetition",
+      "metric": "snapshot_ate",
+      "analytic_sampling_sd": 0.0683929820961186,
+      "mean_reported_se": 0.06783681621005644,
+      "mc_error_sd": 0.06691364747276189,
+      "mean_se_over_analytic_sd": 0.9918680854523855,
+      "gate_passed": true
+    },
+    {
+      "scenario": "one_repetition",
+      "metric": "effect_difference",
+      "analytic_sampling_sd": 0.11801525325143357,
+      "mean_reported_se": 0.11724671806188655,
+      "mc_error_sd": 0.11553038013599361,
+      "mean_se_over_analytic_sd": 0.993487831713502,
+      "gate_passed": true
+    },
+    {
+      "scenario": "one_repetition",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.00907147544044885,
+      "mean_reported_se": 0.009052609554267656,
+      "mc_error_sd": 0.009076840031865886,
+      "mean_se_over_analytic_sd": 0.9979203067565974,
+      "gate_passed": true
+    },
+    {
+      "scenario": "five_repetitions",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.021505813167606566,
+      "mean_reported_se": 0.021466356180913596,
+      "mc_error_sd": 0.021342690064975522,
+      "mean_se_over_analytic_sd": 0.9981652873859983,
+      "gate_passed": true
+    },
+    {
+      "scenario": "five_repetitions",
+      "metric": "snapshot_ate",
+      "analytic_sampling_sd": 0.015293135715084727,
+      "mean_reported_se": 0.015268239362340102,
+      "mc_error_sd": 0.01566692803542014,
+      "mean_se_over_analytic_sd": 0.9983720570320926,
+      "gate_passed": true
+    },
+    {
+      "scenario": "five_repetitions",
+      "metric": "effect_difference",
+      "analytic_sampling_sd": 0.02638901286520585,
+      "mean_reported_se": 0.02637579677634868,
+      "mc_error_sd": 0.02650102737585824,
+      "mean_se_over_analytic_sd": 0.9994991821435429,
+      "gate_passed": true
+    },
+    {
+      "scenario": "five_repetitions",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.004535737720224425,
+      "mean_reported_se": 0.004534475475748517,
+      "mc_error_sd": 0.004482582717535164,
+      "mean_se_over_analytic_sd": 0.9997217113171513,
+      "gate_passed": true
+    },
+    {
+      "scenario": "rare_binary",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.004071854614300466,
+      "mean_reported_se": 0.003963886375156353,
+      "mc_error_sd": 0.004109589047441022,
+      "mean_se_over_analytic_sd": 0.9734842597854733,
+      "gate_passed": true
+    },
+    {
+      "scenario": "rare_binary",
+      "metric": "snapshot_ate",
+      "analytic_sampling_sd": 0.0029373457406304763,
+      "mean_reported_se": 0.002791170278141448,
+      "mc_error_sd": 0.002936991287018251,
+      "mean_se_over_analytic_sd": 0.9502355271063008,
+      "gate_passed": true
+    },
+    {
+      "scenario": "rare_binary",
+      "metric": "effect_difference",
+      "analytic_sampling_sd": 0.00502075691504777,
+      "mean_reported_se": 0.00493905252397676,
+      "mc_error_sd": 0.005141067024089863,
+      "mean_se_over_analytic_sd": 0.9837266785758672,
+      "gate_passed": true
+    },
+    {
+      "scenario": "rare_binary",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.004535737720224425,
+      "mean_reported_se": 0.004536329156595335,
+      "mc_error_sd": 0.004540916342704644,
+      "mean_se_over_analytic_sd": 1.0001303947466524,
+      "gate_passed": true
+    },
+    {
+      "scenario": "borderline_sparse",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.00900925450115972,
+      "mean_reported_se": 0.008957990997027274,
+      "mc_error_sd": 0.00900698747242,
+      "mean_se_over_analytic_sd": 0.994309906094245,
+      "gate_passed": true
+    },
+    {
+      "scenario": "borderline_sparse",
+      "metric": "snapshot_ate",
+      "analytic_sampling_sd": 0.00650896817219647,
+      "mean_reported_se": 0.006499753263194534,
+      "mc_error_sd": 0.00647468137779122,
+      "mean_se_over_analytic_sd": 0.9985842749944149,
+      "gate_passed": true
+    },
+    {
+      "scenario": "borderline_sparse",
+      "metric": "effect_difference",
+      "analytic_sampling_sd": 0.011114555021832107,
+      "mean_reported_se": 0.011097516694280956,
+      "mc_error_sd": 0.011051616256852304,
+      "mean_se_over_analytic_sd": 0.9984670256688024,
+      "gate_passed": true
+    },
+    {
+      "scenario": "borderline_sparse",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.004535737720224425,
+      "mean_reported_se": 0.004527974987585634,
+      "mc_error_sd": 0.00442919671859547,
+      "mean_se_over_analytic_sd": 0.9982885402292602,
+      "gate_passed": true
+    },
+    {
+      "scenario": "near_zero_variance",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.0011546428019088848,
+      "mean_reported_se": 0.0001946656947481584,
+      "mc_error_sd": 0.0011645696869326046,
+      "mean_se_over_analytic_sd": 0.16859386680134508,
+      "gate_passed": true
+    },
+    {
+      "scenario": "near_zero_variance",
+      "metric": "snapshot_ate",
+      "analytic_sampling_sd": 0.0007302602275901379,
+      "mean_reported_se": 0.00010666666666666664,
+      "mc_error_sd": 0.0008433794981040529,
+      "mean_se_over_analytic_sd": 0.14606665218324588,
+      "gate_passed": true
+    },
+    {
+      "scenario": "near_zero_variance",
+      "metric": "effect_difference",
+      "analytic_sampling_sd": 0.0013661917874149296,
+      "mean_reported_se": 0.000301332361414825,
+      "mc_error_sd": 0.0014378534696515438,
+      "mean_se_over_analytic_sd": 0.22056373357725842,
+      "gate_passed": true
+    },
+    {
+      "scenario": "near_zero_variance",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.00907147544044885,
+      "mean_reported_se": 0.009023533799872717,
+      "mc_error_sd": 0.009304979381112024,
+      "mean_se_over_analytic_sd": 0.9947151220448257,
+      "gate_passed": false
+    },
+    {
+      "scenario": "pre_boundary_failure",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.028069667792832886,
+      "mean_reported_se": 0.02801807774554431,
+      "mc_error_sd": 0.027940891607019826,
+      "mean_se_over_analytic_sd": 0.9981620713266244,
+      "gate_passed": true
+    },
+    {
+      "scenario": "pre_boundary_failure",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.004535737720224425,
+      "mean_reported_se": 0.004531164887026694,
+      "mc_error_sd": 0.00442991995885369,
+      "mean_se_over_analytic_sd": 0.9989918215117817,
+      "gate_passed": true
+    },
+    {
+      "scenario": "differential_runtime_failure",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.027985301201404522,
+      "mean_reported_se": 0.027928554939415415,
+      "mc_error_sd": 0.027384617341982647,
+      "mean_se_over_analytic_sd": 0.9979722833218512,
+      "gate_passed": true
+    },
+    {
+      "scenario": "differential_runtime_failure",
+      "metric": "snapshot_ate",
+      "analytic_sampling_sd": 0.01861640683196769,
+      "mean_reported_se": 0.01857102255985241,
+      "mc_error_sd": 0.01870096749676015,
+      "mean_se_over_analytic_sd": 0.9975621357802866,
+      "gate_passed": true
+    },
+    {
+      "scenario": "differential_runtime_failure",
+      "metric": "effect_difference",
+      "analytic_sampling_sd": 0.03359777056095637,
+      "mean_reported_se": 0.03352445568900429,
+      "mc_error_sd": 0.03302887365494203,
+      "mean_se_over_analytic_sd": 0.9978178649735385,
+      "gate_passed": true
+    },
+    {
+      "scenario": "differential_runtime_failure",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.004535737720224425,
+      "mean_reported_se": 0.004542917264754793,
+      "mc_error_sd": 0.004447458441725265,
+      "mean_se_over_analytic_sd": 1.001582883529256,
+      "gate_passed": true
+    },
+    {
+      "scenario": "known_method_difference",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.017559422921421233,
+      "mean_reported_se": 0.017526823187225,
+      "mc_error_sd": 0.017516914652051067,
+      "mean_se_over_analytic_sd": 0.9981434620976943,
+      "gate_passed": true
+    },
+    {
+      "scenario": "known_method_difference",
+      "metric": "snapshot_ate",
+      "analytic_sampling_sd": 0.012795311641378647,
+      "mean_reported_se": 0.012792263192221815,
+      "mc_error_sd": 0.012916940522198158,
+      "mean_se_over_analytic_sd": 0.9997617526448537,
+      "gate_passed": true
+    },
+    {
+      "scenario": "known_method_difference",
+      "metric": "effect_difference",
+      "analytic_sampling_sd": 0.02172678838055301,
+      "mean_reported_se": 0.02169501803534428,
+      "mc_error_sd": 0.021908161069048682,
+      "mean_se_over_analytic_sd": 0.9985377339415168,
+      "gate_passed": true
+    },
+    {
+      "scenario": "known_method_difference",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.0028686524130097507,
+      "mean_reported_se": 0.002867490579343898,
+      "mc_error_sd": 0.002861131034023569,
+      "mean_se_over_analytic_sd": 0.9995949897378351,
+      "gate_passed": true
+    },
+    {
+      "scenario": "cost_null",
+      "metric": "full_ate",
+      "analytic_sampling_sd": 0.027913557040740375,
+      "mean_reported_se": 0.027941801528392582,
+      "mc_error_sd": 0.027948096290043856,
+      "mean_se_over_analytic_sd": 1.0010118555514436,
+      "gate_passed": true
+    },
+    {
+      "scenario": "cost_null",
+      "metric": "snapshot_ate",
+      "analytic_sampling_sd": 0.01741072466422157,
+      "mean_reported_se": 0.01736990113028587,
+      "mc_error_sd": 0.017666202906690163,
+      "mean_se_over_analytic_sd": 0.9976552650895921,
+      "gate_passed": true
+    },
+    {
+      "scenario": "cost_null",
+      "metric": "effect_difference",
+      "analytic_sampling_sd": 0.032898328225002556,
+      "mean_reported_se": 0.03294545041150551,
+      "mc_error_sd": 0.03341653979501007,
+      "mean_se_over_analytic_sd": 1.0014323580876412,
+      "gate_passed": true
+    },
+    {
+      "scenario": "cost_null",
+      "metric": "cost_difference",
+      "analytic_sampling_sd": 0.0020412414523193153,
+      "mean_reported_se": 0.002038632472828612,
+      "mc_error_sd": 0.0020709378153202108,
+      "mean_se_over_analytic_sd": 0.9987218662996782,
+      "gate_passed": true
+    }
+  ]
+}

@@ -17,6 +17,11 @@ from causal_eval.trace.store import TraceStore
 
 
 def main() -> None:
+    if len(sys.argv) > 1 and sys.argv[1] == "confirmation":
+        from causal_eval.confirmation.cli import main as confirmation_main
+
+        confirmation_main(sys.argv[2:])
+        return
     if len(sys.argv) > 1 and sys.argv[1] == "pilot":
         from causal_eval.pilot.cli import main as pilot_main
 

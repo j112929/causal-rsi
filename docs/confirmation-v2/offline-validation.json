@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": {
+    "smoke_execution": true,
+    "late_boundary_only": true,
+    "no_real_http_calls": true,
+    "no_final_retrieval_in_prefix": true,
+    "60_fixture_model_steps": true,
+    "dedup_jobs": true,
+    "dedup_model_steps": true,
+    "branch_isolation": true,
+    "old_50_excluded": true
+  },
+  "protocol_hash": "de9ff246658ca2d6276f0d52a909981d829d5240b29a329fb02fe74ccb93674c",
+  "source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c",
+  "dependency_hash": "7f0875d84cbc56ab54d4035ffc92064da808cf40ab4040f4a20beb9bac3110a5",
+  "dataset_manifest_hash": "b85e86665d05452338cef345c21e7ec0aed87f3490dd85315a6a5b0832417647",
+  "backend": "offline-fixture",
+  "real_calls": 0,
+  "scope": "state/schedule/isolation/ledger correctness, not statistical or real-model evidence"
+}
