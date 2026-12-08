@@ -91,3 +91,5 @@ Real pilot completed: [results and limitations](docs/pilot/real-report.md). All 
 Offline interval-method revision: [calibration-v3](docs/calibration-v3/README.md) freezes and independently assesses a bootstrap-t candidate without changing the v2 execution estimator. Its 34,000 simulations did not pass the fixed gate; it is not enabled for real experiments.
 
 The [v4 bounded-outcome baseline](docs/calibration-v4/README.md) completed 95,000 offline simulations: coverage/availability passed, but the separately frozen 600-question precision gate failed. It remains offline only; costs are not qualified by this bound.
+
+[Retrieval diagnostics v1](docs/retrieval-diagnostics-v1/README.md) reconstructs the real pilot's evidence/answer gap and implements Oracle-history and fixed-budget reranking comparisons. New diagnostic answers are NOT RUN; offline validation and a separate paid budget are provided.

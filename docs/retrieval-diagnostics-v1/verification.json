@@ -1,0 +1,12 @@
+{
+  "baseline_answers_rebuilt": 1200,
+  "baseline_correctness_matches_archive": true,
+  "planned_new_answer_calls": 1050,
+  "offline_jobs": 42,
+  "new_http_attempts": 0,
+  "tests_passed": 91,
+  "prior_assets_unchanged": 188,
+  "plan_reprepare_idempotent": true,
+  "proof_identity_matches_current_code": true,
+  "plan_sha256": "3608fc2f7d1f5a41849cd3f51d0d20fc08286469491322386377d951e9805bb9"
+}

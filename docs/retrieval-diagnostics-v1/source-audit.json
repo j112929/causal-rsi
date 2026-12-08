@@ -1,0 +1,315 @@
+{
+  "identity": {
+    "archive_sha256": "02ec0c8f2c663f6631bf1a612e0dedf6a6c9636e8f4b30c2b819b85f98e44f76",
+    "pilot_protocol": "71870215f014720e749c085c6075146914c60d7156a9e10fae96f96cd51b8c48",
+    "pilot_source": "6de70ff08c735277762f5beb1f4ea72a08920f2254a33bb9d392bbdb1f1db252",
+    "corpus_sha256": "7770d6804422e137e835e9ddac463bddb0bb38cd08759c4f4d3d710c6176225a",
+    "questions_sha256": "579dcf09c1b973d8dd730be758cfc0c21de4735c1e3633bc98030fc57ba77e81",
+    "prompt_hash": "bfa7a75ac551b0033290b0f73e3a581113f51d90b254a81c7ef6bdd940a64737",
+    "model": "gpt-4.1-mini-2025-04-14"
+  },
+  "source_comparison": [
+    {
+      "file": "src/causal_eval/__init__.py",
+      "frozen_sha256": "4f9ac98e52cf233322ab637de01c0b2ff2f9ed9fe664428a8f574a0b4340fa34",
+      "current_sha256": "4f9ac98e52cf233322ab637de01c0b2ff2f9ed9fe664428a8f574a0b4340fa34",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/adapters/__init__.py",
+      "frozen_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/adapters/base.py",
+      "frozen_sha256": "60f3baffa004d2fa910deaddc912f4923f1830b79cc6fbecabbecd46bf46a277",
+      "current_sha256": "60f3baffa004d2fa910deaddc912f4923f1830b79cc6fbecabbecd46bf46a277",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/adapters/langgraph.py",
+      "frozen_sha256": "fbf36a3d55821bfcc99c7f79c088f4948ca5bb3c3c9075dad023e85ecaad3c37",
+      "current_sha256": "fbf36a3d55821bfcc99c7f79c088f4948ca5bb3c3c9075dad023e85ecaad3c37",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/adapters/mock.py",
+      "frozen_sha256": "57e6d9e11059ba3eb6dd3569f9e7335559f09e226e22bb3fce1a16340524e33f",
+      "current_sha256": "57e6d9e11059ba3eb6dd3569f9e7335559f09e226e22bb3fce1a16340524e33f",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/benchmarks.py",
+      "frozen_sha256": "7a326e17869ff7a60c9101bbd493e789716c9cf8898d81157f682cfba3b83a78",
+      "current_sha256": "7a326e17869ff7a60c9101bbd493e789716c9cf8898d81157f682cfba3b83a78",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/cli.py",
+      "frozen_sha256": "1a40388c7d8b453d95674d2b4e922fbb47626ab330463eb6fb09a60275725408",
+      "current_sha256": "9452917edd456ad95c9456b609d683c9ae327271f8ac71d9a1db0996a5e73c1f",
+      "identical": false
+    },
+    {
+      "file": "src/causal_eval/core/__init__.py",
+      "frozen_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/core/exceptions.py",
+      "frozen_sha256": "8d3cfe0902e146908c590905dcd49257f38f15e0ec561833ee4c4d0e5d899266",
+      "current_sha256": "8d3cfe0902e146908c590905dcd49257f38f15e0ec561833ee4c4d0e5d899266",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/core/protocols.py",
+      "frozen_sha256": "7041906c1a05d6b24129f5fba3591780f7afc18d5a871ada18d3f3509794227a",
+      "current_sha256": "7041906c1a05d6b24129f5fba3591780f7afc18d5a871ada18d3f3509794227a",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/core/schemas.py",
+      "frozen_sha256": "9c2978cb4eaa04c8d049457aaa11377517e233ba20c3186c64fe6f135d643208",
+      "current_sha256": "9c2978cb4eaa04c8d049457aaa11377517e233ba20c3186c64fe6f135d643208",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/estimation/__init__.py",
+      "frozen_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/estimation/ate.py",
+      "frozen_sha256": "e76a9a3f1e854d7671dbba3d85af4e310b2ed304dc15580d5aabf5924c5f3917",
+      "current_sha256": "e76a9a3f1e854d7671dbba3d85af4e310b2ed304dc15580d5aabf5924c5f3917",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/estimation/cate.py",
+      "frozen_sha256": "6fc6fccb47b0eb7ff3c32e4afad05715bda4c58673ffed0589b5bb5eaad2f948",
+      "current_sha256": "6fc6fccb47b0eb7ff3c32e4afad05715bda4c58673ffed0589b5bb5eaad2f948",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/estimation/confidence.py",
+      "frozen_sha256": "8d0311ac0ce2cf9acc3097a85645bcdf906a2f8ce5fb1c043b96c0f693659243",
+      "current_sha256": "8d0311ac0ce2cf9acc3097a85645bcdf906a2f8ce5fb1c043b96c0f693659243",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/estimation/diagnostics.py",
+      "frozen_sha256": "d2ffb8b3f6d6d59aabae4656f7ac6d233da0c70649b6f34044a26e32520ad8d5",
+      "current_sha256": "d2ffb8b3f6d6d59aabae4656f7ac6d233da0c70649b6f34044a26e32520ad8d5",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/experiment/__init__.py",
+      "frozen_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/experiment/assignment.py",
+      "frozen_sha256": "252cab330b09a923ddf43548758cfd90365c58b76b1239f420d2808fd08c9fde",
+      "current_sha256": "252cab330b09a923ddf43548758cfd90365c58b76b1239f420d2808fd08c9fde",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/experiment/evidence.py",
+      "frozen_sha256": "7424ac039525c6d04c6142e46c32651b2f291ba3600c9b8503ddc328aac03d3f",
+      "current_sha256": "7424ac039525c6d04c6142e46c32651b2f291ba3600c9b8503ddc328aac03d3f",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/experiment/report.py",
+      "frozen_sha256": "9cfe8e76550d44cd44a303631a9dda9f891d3d93c597e1a2df5df32025843812",
+      "current_sha256": "9cfe8e76550d44cd44a303631a9dda9f891d3d93c597e1a2df5df32025843812",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/experiment/runner.py",
+      "frozen_sha256": "4d205a1a8a90a290648ea5ecbfb456e6ad08f5bc195356448946b688825beff0",
+      "current_sha256": "4d205a1a8a90a290648ea5ecbfb456e6ad08f5bc195356448946b688825beff0",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/intervention/__init__.py",
+      "frozen_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/intervention/engine.py",
+      "frozen_sha256": "5dd3211c0ab45eebdb2d527b1eda8eaffc807f168ece28bc35df91f537877dde",
+      "current_sha256": "5dd3211c0ab45eebdb2d527b1eda8eaffc807f168ece28bc35df91f537877dde",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/intervention/operators.py",
+      "frozen_sha256": "fe6e43b9b7dc7afcf0cc08d795f1b6911e9c06bea017606e657f296a15627384",
+      "current_sha256": "fe6e43b9b7dc7afcf0cc08d795f1b6911e9c06bea017606e657f296a15627384",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/intervention/validation.py",
+      "frozen_sha256": "9075be61b498774aa09dc24bb1c78ba8e63f6e754f04ab4405acf8b44292f968",
+      "current_sha256": "9075be61b498774aa09dc24bb1c78ba8e63f6e754f04ab4405acf8b44292f968",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/pilot/__init__.py",
+      "frozen_sha256": "eca3e64336d572ef35acea40c86d237671b44abed3f3c8b51c7ceb51301aabb5",
+      "current_sha256": "eca3e64336d572ef35acea40c86d237671b44abed3f3c8b51c7ceb51301aabb5",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/pilot/agent.py",
+      "frozen_sha256": "ccc4893d756398ac6c8f892ba65cb0b3ddeee3d1a13278ab83948b5382097676",
+      "current_sha256": "ccc4893d756398ac6c8f892ba65cb0b3ddeee3d1a13278ab83948b5382097676",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/pilot/analysis.py",
+      "frozen_sha256": "ab380f7c1e4d2a5a627434ee1437c1e5be2234fbf89eeaa74cc8cbb85003b053",
+      "current_sha256": "ab380f7c1e4d2a5a627434ee1437c1e5be2234fbf89eeaa74cc8cbb85003b053",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/pilot/budget.py",
+      "frozen_sha256": "2e9945412806e63b47ca4a8a39a44418df248b7c3d4392d4a7c3937ea6385b3b",
+      "current_sha256": "d4152e90de9da01ff19762d99f02a3805aaa7cb900de7c1514e86a9e61366bbf",
+      "identical": false
+    },
+    {
+      "file": "src/causal_eval/pilot/cli.py",
+      "frozen_sha256": "d7cee5db82d754e5e290e53a65e9b86c05221f1613a20842b9726b02d9e51a6f",
+      "current_sha256": "d7cee5db82d754e5e290e53a65e9b86c05221f1613a20842b9726b02d9e51a6f",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/pilot/config.py",
+      "frozen_sha256": "3cc506f6c3d6fa00c840ff2d90499c9847d677f7a88095e0606c8255f53b4ef4",
+      "current_sha256": "3cc506f6c3d6fa00c840ff2d90499c9847d677f7a88095e0606c8255f53b4ef4",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/pilot/data.py",
+      "frozen_sha256": "97572c9d066008973f80c4d8dffb1adcbe668e918650c560bf447428e6821356",
+      "current_sha256": "97572c9d066008973f80c4d8dffb1adcbe668e918650c560bf447428e6821356",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/pilot/ledger.py",
+      "frozen_sha256": "fd2dae1a318b3cb69b5bb69ce78b2bcf10ddf0b5a7ff85f4e20270c83ef86104",
+      "current_sha256": "fd2dae1a318b3cb69b5bb69ce78b2bcf10ddf0b5a7ff85f4e20270c83ef86104",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/pilot/model.py",
+      "frozen_sha256": "87e6e534be6d0a9ff71793cf21ed3e75c4359997c0a5bed47aa77cd8e1599e64",
+      "current_sha256": "a58205bf3165521664f74d15b969001e0f9c8858cc44d52634286129a055fd3f",
+      "identical": false
+    },
+    {
+      "file": "src/causal_eval/pilot/runner.py",
+      "frozen_sha256": "962d0815e1817d57dd68b61ccbd4ce8fa72af52e25dc1a1b28f81dd06d054402",
+      "current_sha256": "962d0815e1817d57dd68b61ccbd4ce8fa72af52e25dc1a1b28f81dd06d054402",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/pilot/tokenizer.py",
+      "frozen_sha256": "83a9c7609b5c089b802a9eea7e550804435580cd3a572678dc29d326b8d5e30c",
+      "current_sha256": "83a9c7609b5c089b802a9eea7e550804435580cd3a572678dc29d326b8d5e30c",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/pilot/validation.py",
+      "frozen_sha256": "933b1fef2e4b47852dc540a4f6a787d62992b47103270e6f72ff047638aebdca",
+      "current_sha256": "933b1fef2e4b47852dc540a4f6a787d62992b47103270e6f72ff047638aebdca",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/replay/__init__.py",
+      "frozen_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/replay/engine.py",
+      "frozen_sha256": "28e3e9556a3f8f3cfe254ea8235ef83d8fddd3102847ef5adc1ecc984c03ed16",
+      "current_sha256": "28e3e9556a3f8f3cfe254ea8235ef83d8fddd3102847ef5adc1ecc984c03ed16",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/replay/environment.py",
+      "frozen_sha256": "8f98911e295e1c45b5074a2c30879d26bc7c225f1cbd7a0e91cd9f9c4d83faec",
+      "current_sha256": "8f98911e295e1c45b5074a2c30879d26bc7c225f1cbd7a0e91cd9f9c4d83faec",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/replay/policy.py",
+      "frozen_sha256": "5fd5cafbcf8d17f2bc52d1e4ef0046ddb198f932722df179c80dffb993a921b0",
+      "current_sha256": "5fd5cafbcf8d17f2bc52d1e4ef0046ddb198f932722df179c80dffb993a921b0",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/research.py",
+      "frozen_sha256": "5cefb8ee3b99cb49208eb7d067e28df7bc970ed5ec1f07a7835b49cec3d98901",
+      "current_sha256": "5cefb8ee3b99cb49208eb7d067e28df7bc970ed5ec1f07a7835b49cec3d98901",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/snapshot/__init__.py",
+      "frozen_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/snapshot/manager.py",
+      "frozen_sha256": "02946669d25cda805af0a91a1377a6fc8a6345548879a7901ba59c6ca9ea646f",
+      "current_sha256": "02946669d25cda805af0a91a1377a6fc8a6345548879a7901ba59c6ca9ea646f",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/snapshot/serializer.py",
+      "frozen_sha256": "2033a3c8bfd2f2120125408be750250c8f0915bacc500adb4232624163d3a9be",
+      "current_sha256": "2033a3c8bfd2f2120125408be750250c8f0915bacc500adb4232624163d3a9be",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/snapshot/store.py",
+      "frozen_sha256": "3a651f3d2ada595471883a7c7bde462409dedb5e994b4ff373f1a1cc3baafecc",
+      "current_sha256": "3a651f3d2ada595471883a7c7bde462409dedb5e994b4ff373f1a1cc3baafecc",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/trace/__init__.py",
+      "frozen_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/trace/recorder.py",
+      "frozen_sha256": "ec1c5c3375be481c5a77c2c5995d5035bb56c8eec90e7e1e515faa44a9a13b0a",
+      "current_sha256": "ec1c5c3375be481c5a77c2c5995d5035bb56c8eec90e7e1e515faa44a9a13b0a",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/trace/schema.py",
+      "frozen_sha256": "97aa88b3e4fc3ee2f3009ef8cbe9668f09fc6da08a86f135abfb7f1c6831d409",
+      "current_sha256": "97aa88b3e4fc3ee2f3009ef8cbe9668f09fc6da08a86f135abfb7f1c6831d409",
+      "identical": true
+    },
+    {
+      "file": "src/causal_eval/trace/store.py",
+      "frozen_sha256": "83c157cd312178971439049acc85e6aa91b54b0bbce5cd7aa4e68577b767700e",
+      "current_sha256": "83c157cd312178971439049acc85e6aa91b54b0bbce5cd7aa4e68577b767700e",
+      "identical": true
+    }
+  ],
+  "reuse": "Frozen snapshot and exact historical prompts/data; unchanged agent/data/config/tokenizer semantics. Current metered model client/ledger reused for new calls; no optional cache key configured. Historical requests are never relabelled as new calls.",
+  "applicable_AGENTS": "No AGENTS.md found at workspace/repository ancestors or touched subtrees."
+}

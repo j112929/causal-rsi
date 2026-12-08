@@ -1,0 +1,16 @@
+version: retrieval-diagnostics-v1
+model: gpt-4.1-mini-2025-04-14
+max_input_tokens: 6000
+final_evidence_tokens: 1400
+document_tokens: 320
+seed: 38261208
+conditions:
+  - original_top3
+  - original_top8
+  - oracle_history
+  - oracle_clean
+  - budget_top3
+  - budget_top8
+  - budget_rerank3
+primary_comparison: budget_rerank3 - budget_top3
+inference: exploratory point estimates only; no qualified confirmatory CI

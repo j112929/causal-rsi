@@ -1,0 +1,99 @@
+{
+  "status": "NEW REAL CALLS NOT AUTHORIZED / NOT RUN",
+  "calls_without_retries": 1050,
+  "preparation_operations": {
+    "snapshot_restores": 150,
+    "shared_top8_retrievals": 150,
+    "reranks": 150,
+    "oracle_constructions": 150,
+    "budget_packs": 450
+  },
+  "preparation_seconds": 12.155462471000646,
+  "preparation_timing_scope": "prepare function only, excludes initial archive load and separate baseline reconstruction",
+  "max_http_attempts": 2100,
+  "groups": {
+    "original_top3": {
+      "calls_without_retries": 150,
+      "local_input_tokens_estimate": 217233,
+      "output_tokens_cap": 19200,
+      "no_cache_usage_projection_usd": 0.11761320000000001,
+      "input_tokens_mean": 1448.22,
+      "blocked_before_call": 0
+    },
+    "original_top8": {
+      "calls_without_retries": 150,
+      "local_input_tokens_estimate": 368313,
+      "output_tokens_cap": 19200,
+      "no_cache_usage_projection_usd": 0.17804520000000001,
+      "input_tokens_mean": 2455.42,
+      "blocked_before_call": 0
+    },
+    "oracle_history": {
+      "calls_without_retries": 150,
+      "local_input_tokens_estimate": 160761,
+      "output_tokens_cap": 19200,
+      "no_cache_usage_projection_usd": 0.0950244,
+      "input_tokens_mean": 1071.74,
+      "blocked_before_call": 0
+    },
+    "oracle_clean": {
+      "calls_without_retries": 150,
+      "local_input_tokens_estimate": 46428,
+      "output_tokens_cap": 19200,
+      "no_cache_usage_projection_usd": 0.0492912,
+      "input_tokens_mean": 309.52,
+      "blocked_before_call": 0
+    },
+    "budget_top3": {
+      "calls_without_retries": 150,
+      "local_input_tokens_estimate": 211831,
+      "output_tokens_cap": 19200,
+      "no_cache_usage_projection_usd": 0.11545240000000001,
+      "input_tokens_mean": 1412.2066666666667,
+      "blocked_before_call": 0
+    },
+    "budget_top8": {
+      "calls_without_retries": 150,
+      "local_input_tokens_estimate": 337075,
+      "output_tokens_cap": 19200,
+      "no_cache_usage_projection_usd": 0.16555,
+      "input_tokens_mean": 2247.1666666666665,
+      "blocked_before_call": 0
+    },
+    "budget_rerank3": {
+      "calls_without_retries": 150,
+      "local_input_tokens_estimate": 220789,
+      "output_tokens_cap": 19200,
+      "no_cache_usage_projection_usd": 0.1190356,
+      "input_tokens_mean": 1471.9266666666667,
+      "blocked_before_call": 0
+    }
+  },
+  "local_input_tokens_estimate": 1562430,
+  "output_token_cap_no_retry": 134400,
+  "no_cache_usage_projection_usd": 0.8400120000000001,
+  "all_attempt_reservation_bound_usd": 5.9001600000000005,
+  "prices": {
+    "input": 0.4,
+    "cached_input": 0.1,
+    "output": 1.6
+  },
+  "price_source": "https://platform.openai.com/docs/pricing",
+  "price_status": "Configured rate from prior pilot, estimate not invoice; verify rates before new paid approval",
+  "reuse": "150 historical prefixes are sunk cost, zero new plan/read calls. New intervention study cost is incremental answer-only; not a fresh full-agent cost comparison. Historical prefix generation cost $0.0730816 remains in old study, not erased or re-billed.",
+  "provider_cache": "Actual cached usage reported; no cache-disabled claim",
+  "runtime": "Estimate from historical mean answer latency \u00d71050, serial; local plan timings are measured separately, not new model time",
+  "optional_smoke": {
+    "additional_answer_calls": 42,
+    "note": "A separately executed 2-question smoke adds 42 calls; full 50-question run still includes those two questions. Include this increment if authorizing both.",
+    "local_input_tokens_estimate": 57662,
+    "no_cache_usage_projection_usd": 0.031666400000000004,
+    "all_attempt_reservation_bound_usd": 0.23600640000000003
+  },
+  "latency_seconds_projection": 833.2097941495254,
+  "full_plus_optional_smoke": {
+    "calls_without_retries": 1092,
+    "no_cache_usage_projection_usd": 0.8716784000000001,
+    "all_attempt_reservation_bound_usd": 6.1361664000000005
+  }
+}
