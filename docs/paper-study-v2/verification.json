@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "full_tests": 114,
+  "new_asset_regressions": 8,
+  "prior_assets_unchanged": 272,
+  "baseline_rebuilt_answers": 1200,
+  "new_real_model_calls": 0,
+  "qa_actual_assets_bound": true,
+  "numeric_independent_of_qa_retrieval_assets": true,
+  "old_proof_snapshot_and_resume_refused": true,
+  "next_approval_only": {
+    "phase": "Oracle smoke",
+    "answer_calls": 30,
+    "maximum_http_attempts": 60,
+    "cumulative_cap_usd": 0.2
+  }
+}

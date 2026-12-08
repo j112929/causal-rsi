@@ -1,0 +1,33 @@
+[
+  {
+    "kind": "model",
+    "url": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+    "resolved": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+    "sha256": "f571f8debdbe6f3367afe4b243b5643f2db891de92c987e351f62c836eaae75b",
+    "snippets": [
+      "ntElement.dataset.siteVariant; } })(); })(); @layer properties, theme, base, components, utilities; GPT-4.1 mini Model | OpenAI API var e={busy:!1,visible:!1},t=new Set,n;function r(){return e}function i(n){e=n;for(let n of t)n(e)}function a(){return n}function o(n){return t.add(n),n(e),()=>{t.delete(n)}}function s(){n?.();let e=!1,t=()=>{e||(e=!0,clearTimeout(r),n===t&&(n=void 0,i({busy:!1,visible:!1})))},r=setTimeout(()=>{e||i({busy:!0,visible:!0})},125);return n=t,i({busy:!0,visible:!1}),t}function c(e,t){let n=t=>{t.busy?e.documentElement.setAttribute(`aria-busy`,`true`):e.documentElement.removeAttribute(`aria-busy`),e.documentElement.toggleAttribute(`data-navigation-pending`,t.visible)}",
+      "sition); window.addEventListener(\"beforeunload\", persistScrollPosition); initialize(); })(); Models GPT-4.1 mini Deprecated gpt-4.1-mini-2025-04-14 Smaller, faster version of GPT-4.1 Compare Try in Playground Price $0.4 \u2022 $1.6 Input \u2022 Output Input Text, Image Output Text GPT-4.1 mini excels at instruction following and tool calling. It features a 1M token context window, and low latency without a reasoning step. Note that we recommend starting with GPT-5 mini for more complex tasks. 1,047,576 context window 32,768 max output tokens Jun 01, 2024 knowledge cutoff Pricing Pricing is based on the number of tokens used, or other metrics based on the model type. For tool-specific models, like sear",
+      "Listener(\"beforeunload\", persistScrollPosition); initialize(); })(); Models GPT-4.1 mini Deprecated gpt-4.1-mini-2025-04-14 Smaller, faster version of GPT-4.1 Compare Try in Playground Price $0.4 \u2022 $1.6 Input \u2022 Output Input Text, Image Output Text GPT-4.1 mini excels at instruction following and tool calling. It features a 1M token context window, and low latency without a reasoning step. Note that we recommend starting with GPT-5 mini for more complex tasks. 1,047,576 context window 32,768 max output tokens Jun 01, 2024 knowledge cutoff Pricing Pricing is based on the number of tokens used, or other metrics based on the model type. For tool-specific models, like search and computer use, the",
+      "of GPT-4.1 Compare Try in Playground Price $0.4 \u2022 $1.6 Input \u2022 Output Input Text, Image Output Text GPT-4.1 mini excels at instruction following and tool calling. It features a 1M token context window, and low latency without a reasoning step. Note that we recommend starting with GPT-5 mini for more complex tasks. 1,047,576 context window 32,768 max output tokens Jun 01, 2024 knowledge cutoff Pricing Pricing is based on the number of tokens used, or other metrics based on the model type. For tool-specific models, like search and computer use, there\u2019s a fee per tool call. See details in the pricing page . Text tokens Per 1M tokens \u2219 Batch API price Input $0.40 Cached input $0.10 Output $1.60 "
+    ],
+    "snapshot_found": true,
+    "rates_present": {
+      "$0.40": true,
+      "$0.10": true,
+      "$1.60": true
+    }
+  },
+  {
+    "kind": "pricing",
+    "url": "https://openai.com/api/pricing/",
+    "resolved": "https://openai.com/business/pricing/#api",
+    "sha256": "71521e5c36a19537d5f537e30871551bf9d6d6473e819bf01c3340973383d5e8",
+    "snippets": [],
+    "snapshot_found": false,
+    "rates_present": {
+      "$0.40": true,
+      "$0.10": true,
+      "$1.60": false
+    }
+  }
+]

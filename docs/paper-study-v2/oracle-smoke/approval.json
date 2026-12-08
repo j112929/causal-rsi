@@ -1,0 +1,13 @@
+{
+  "scope": "Oracle smoke only",
+  "user_approval_annotation": "4683669b-61a5-4718-a30b-9e250385052a",
+  "cumulative_cap_usd": 0.2,
+  "questions": [
+    "5a71231a5542994082a3e5c4",
+    "5a7306a655429901807daf67"
+  ],
+  "answer_calls": 30,
+  "max_http_attempts": 60,
+  "automatic_followup": false,
+  "proof_sha256": "34460326d7de28d638c26abf253397886b29aefeb2d51de116d73317f10d55f5"
+}

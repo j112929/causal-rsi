@@ -16,26 +16,39 @@ from causal_eval.pilot.runner import source_identity
 from causal_eval.snapshot.store import SnapshotStore
 from causal_eval.trace.recorder import TraceRecorder
 from causal_eval.trace.store import TraceStore
+from paper_research import assets
 from paper_research.numeric import NumericAgent, NumericFixture, correct
 
 
 def design():
-    return json.loads(Path("configs/paper-study-v1/design.json").read_text())
+    return json.loads(Path("configs/paper-study-v2/design.json").read_text())
 
 
-def identity():
+def identity(workflow=None):
     manifest = json.loads(Path("data/paper-study-v1/manifest.json").read_text())
     for name, expected in manifest["files"].items():
         if sha256((Path("data/paper-study-v1") / name).read_bytes()).hexdigest() != expected:
             raise ValueError("Paper dataset file differs from pinned manifest")
     paths = sorted(Path("scripts/paper_research").glob("*.py")) + [Path("scripts/paper_study.py")]
-    return {
+    base = {
         "config": design(),
         "runtime_source_hash": source_identity()["source_hash"],
         "scripts": {str(p): sha256(p.read_bytes()).hexdigest() for p in paths},
         "data_manifest": sha256(Path("data/paper-study-v1/manifest.json").read_bytes()).hexdigest(),
         "lock": sha256(Path("uv.lock").read_bytes()).hexdigest(),
     }
+
+    if workflow is None:
+        return {
+            "rule": "workflow-scoped-v2",
+            "workflows": {w: identity(w) for w in ["qa", "numeric"]},
+        }
+    if workflow not in {"qa", "numeric"}:
+        raise ValueError("Unknown workflow")
+    base["workflow"] = workflow
+    if workflow == "qa":
+        base["retrieval_assets"] = assets.identity()
+    return base
 
 
 def cells(workflow, phase):
@@ -58,7 +71,7 @@ def load_tasks(workflow, phase):
 def run(workflow, phase, out, backend="offline", approved=False, budget=None, proof=None):
     total_started = perf_counter()
     d = design()
-    ident = identity()
+    ident = identity(workflow)
     if phase == "confirmation":
         raise PermissionError(
             "BLOCKED: final estimand/N/statistical qualification and exploration decisions are pending"
@@ -67,13 +80,15 @@ def run(workflow, phase, out, backend="offline", approved=False, budget=None, pr
         if not approved or budget is None or budget <= 0:
             raise PermissionError("New explicit paid approval and cap required")
         validation = json.loads(Path(proof).read_text()) if proof else {}
-        if validation.get("identity") != ident or not validation.get("passed"):
-            raise PermissionError("Current full offline validation required")
+        if validation.get("identities", {}).get(workflow) != ident or not validation.get("passed"):
+            raise PermissionError(
+                "Current workflow-scoped v2 offline proof required; use a new version/output for changed assets"
+            )
     cap = budget if budget is not None else 1
     if cap < 0:
         raise ValueError("Negative cap")
     tasks = load_tasks(workflow, phase)
-    cfg = PilotConfig(version="paper-study-v1", budget_usd=max(cap, 0.000001))
+    cfg = PilotConfig(version=d["version"], budget_usd=max(cap, 0.000001))
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     methods = d["methods"]
@@ -115,6 +130,7 @@ def run(workflow, phase, out, backend="offline", approved=False, budget=None, pr
         "backend": backend,
         "schedule": schedule,
     }
+    retriever = assets.load(ident["retrieval_assets"]) if workflow == "qa" else None
     with (out / "runner.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         ledger = Ledger(out / "study.sqlite", manifest, cap)
@@ -130,9 +146,8 @@ def run(workflow, phase, out, backend="offline", approved=False, budget=None, pr
         store = SnapshotStore(out / "snapshots")
         versions = {"study": digest(ident), "workflow": workflow, "backend": backend}
         if workflow == "qa":
-            from causal_eval.confirmation.data import load_data
-
-            _, retriever, _ = load_data(Path("data/confirmation-v2"))
+            versions["retrieval_assets"] = ident["retrieval_assets"]
+        if workflow == "qa":
             agent = FixedAgent(
                 cfg,
                 retriever,

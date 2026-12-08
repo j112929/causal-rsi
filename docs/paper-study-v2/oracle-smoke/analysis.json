@@ -1,0 +1,2912 @@
+{
+  "backend": "real",
+  "status": "REAL EXPLORATORY",
+  "complete_panel": true,
+  "progress": {
+    "scheduled_tasks": 30,
+    "observed_job_records": 30,
+    "terminal_tasks": 30,
+    "model_started_jobs": 30,
+    "completed": 30,
+    "paused_budget": 0,
+    "failed": 0,
+    "blocked": 0,
+    "pending": 0,
+    "not_started": 0,
+    "remaining_nonterminal": 0,
+    "status_counts": {
+      "complete": 30
+    },
+    "not_started_ids": [],
+    "schedule_scope": "explicit manifest schedule"
+  },
+  "usage_cost": {
+    "tokens": {
+      "input_tokens": {
+        "known_sum": 31777,
+        "unknown_attempts": 0,
+        "total": 31777
+      },
+      "output_tokens": {
+        "known_sum": 396,
+        "unknown_attempts": 0,
+        "total": 396
+      },
+      "cached_tokens": {
+        "known_sum": 4608,
+        "unknown_attempts": 0,
+        "total": 4608
+      }
+    },
+    "recorded_model_attempts": 30,
+    "http_attempts": 30,
+    "retries": 0,
+    "unknown_usage_attempts": 0,
+    "known_usage_priced_cost_usd": 0.011962,
+    "unknown_or_reserved_cost_usd": 0,
+    "charged_or_reserved_known_sum_usd": 0.011962,
+    "missing_charge_records": 0,
+    "model_latency": {
+      "known_sum_seconds": 27.866414755000733,
+      "measured_records": 30,
+      "unknown_records": 0,
+      "total_seconds": 27.866414755000733
+    },
+    "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+  },
+  "groups": {
+    "original_top3": {
+      "independent_questions": 2,
+      "branch_denominator": 6,
+      "question_macro": {
+        "correct": 0.5,
+        "unknown": 0.0,
+        "format_error": 0.0,
+        "strict_format_error": 0.0,
+        "final_document_recall": 0.9166666666666667,
+        "final_sentence_recall": 0.8888888888888888,
+        "history_sentence_recall": 1.0,
+        "final_all_sentences": 0.8333333333333333,
+        "history_all_sentences": 1.0
+      },
+      "branch_counts": {
+        "correct": 3,
+        "unknown": 0,
+        "format_error": 0
+      },
+      "failures": 0,
+      "labels": {
+        "normalized_em_mismatch": {
+          "count": 3,
+          "branch_denominator": 6,
+          "fraction": 0.5,
+          "questions": 1
+        },
+        "all_support_sentences_visible_but_wrong_UNRESOLVED": {
+          "count": 3,
+          "branch_denominator": 6,
+          "fraction": 0.5,
+          "questions": 1
+        },
+        "normalization_rescued": {
+          "count": 3,
+          "branch_denominator": 6,
+          "fraction": 0.5,
+          "questions": 1
+        },
+        "final_support_document_missing": {
+          "count": 1,
+          "branch_denominator": 6,
+          "fraction": 0.16666666666666666,
+          "questions": 1
+        }
+      },
+      "label_overlaps": {
+        "all_support_sentences_visible_but_wrong_UNRESOLVED|normalized_em_mismatch": 3,
+        "final_support_document_missing|normalization_rescued": 1
+      },
+      "per_question": [
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "correct": 1.0,
+          "unknown": 0.0,
+          "format_error": 0.0,
+          "strict_format_error": 0.0,
+          "final_document_recall": 0.8333333333333334,
+          "final_sentence_recall": 0.7777777777777778,
+          "history_sentence_recall": 1.0,
+          "final_all_sentences": 0.6666666666666666,
+          "history_all_sentences": 1.0,
+          "branches": 3
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "correct": 0.0,
+          "unknown": 0.0,
+          "format_error": 0.0,
+          "strict_format_error": 0.0,
+          "final_document_recall": 1.0,
+          "final_sentence_recall": 1.0,
+          "history_sentence_recall": 1.0,
+          "final_all_sentences": 1.0,
+          "history_all_sentences": 1.0,
+          "branches": 3
+        }
+      ],
+      "inference": "Exploratory equal-question means; no qualified CI or equivalence claim",
+      "outcome_scope": "terminal observations only; full-panel accuracy withheld unless complete",
+      "blocked": 0,
+      "paused_budget": 0,
+      "usage_cost": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 6706,
+            "unknown_attempts": 0,
+            "total": 6706
+          },
+          "output_tokens": {
+            "known_sum": 81,
+            "unknown_attempts": 0,
+            "total": 81
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 6,
+        "http_attempts": 6,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0028120000000000003,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0028120000000000003,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 6.156433238982572,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 6.156433238982572
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "local_latency": {
+        "retrieval_seconds": {
+          "known_sum_seconds": 0.0016326240001944825,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0016326240001944825
+        },
+        "rerank_seconds": {
+          "known_sum_seconds": 0.0,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0
+        },
+        "restore_seconds": {
+          "known_sum_seconds": 0.0005982958755339496,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0005982958755339496
+        },
+        "packing_seconds": {
+          "known_sum_seconds": 0.0,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0
+        },
+        "wall_seconds": {
+          "known_sum_seconds": 6.228487431013491,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 6.228487431013491
+        },
+        "wall_seconds_known_lower_bound": {
+          "known_sum_seconds": 6.228487431013491,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 6.228487431013491
+        }
+      },
+      "visible_support_errors": {
+        "final": {
+          "wrong_completed_answers": 3,
+          "completed_answer_denominator": 5,
+          "not_completed_with_constructed_support_visible": 0,
+          "interpretation": "Automatic visibility and EM fact, not a confirmed reasoning failure"
+        },
+        "history": {
+          "wrong_completed_answers": 3,
+          "completed_answer_denominator": 6,
+          "not_completed_with_constructed_support_visible": 0,
+          "interpretation": "Automatic visibility and EM fact, not a confirmed reasoning failure"
+        }
+      }
+    },
+    "original_top8": {
+      "independent_questions": 2,
+      "branch_denominator": 6,
+      "question_macro": {
+        "correct": 0.3333333333333333,
+        "unknown": 0.0,
+        "format_error": 0.0,
+        "strict_format_error": 0.0,
+        "final_document_recall": 1.0,
+        "final_sentence_recall": 1.0,
+        "history_sentence_recall": 1.0,
+        "final_all_sentences": 1.0,
+        "history_all_sentences": 1.0
+      },
+      "branch_counts": {
+        "correct": 2,
+        "unknown": 0,
+        "format_error": 0
+      },
+      "failures": 0,
+      "labels": {
+        "normalization_rescued": {
+          "count": 2,
+          "branch_denominator": 6,
+          "fraction": 0.3333333333333333,
+          "questions": 1
+        },
+        "normalized_em_mismatch": {
+          "count": 4,
+          "branch_denominator": 6,
+          "fraction": 0.6666666666666666,
+          "questions": 2
+        },
+        "all_support_sentences_visible_but_wrong_UNRESOLVED": {
+          "count": 4,
+          "branch_denominator": 6,
+          "fraction": 0.6666666666666666,
+          "questions": 2
+        }
+      },
+      "label_overlaps": {
+        "all_support_sentences_visible_but_wrong_UNRESOLVED|normalized_em_mismatch": 4
+      },
+      "per_question": [
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "correct": 0.6666666666666666,
+          "unknown": 0.0,
+          "format_error": 0.0,
+          "strict_format_error": 0.0,
+          "final_document_recall": 1.0,
+          "final_sentence_recall": 1.0,
+          "history_sentence_recall": 1.0,
+          "final_all_sentences": 1.0,
+          "history_all_sentences": 1.0,
+          "branches": 3
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "correct": 0.0,
+          "unknown": 0.0,
+          "format_error": 0.0,
+          "strict_format_error": 0.0,
+          "final_document_recall": 1.0,
+          "final_sentence_recall": 1.0,
+          "history_sentence_recall": 1.0,
+          "final_all_sentences": 1.0,
+          "history_all_sentences": 1.0,
+          "branches": 3
+        }
+      ],
+      "inference": "Exploratory equal-question means; no qualified CI or equivalence claim",
+      "outcome_scope": "terminal observations only; full-panel accuracy withheld unless complete",
+      "blocked": 0,
+      "paused_budget": 0,
+      "usage_cost": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 13624,
+            "unknown_attempts": 0,
+            "total": 13624
+          },
+          "output_tokens": {
+            "known_sum": 96,
+            "unknown_attempts": 0,
+            "total": 96
+          },
+          "cached_tokens": {
+            "known_sum": 4608,
+            "unknown_attempts": 0,
+            "total": 4608
+          }
+        },
+        "recorded_model_attempts": 6,
+        "http_attempts": 6,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0042208,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0042208,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 6.122539086005418,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 6.122539086005418
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "local_latency": {
+        "retrieval_seconds": {
+          "known_sum_seconds": 0.0016326240001944825,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0016326240001944825
+        },
+        "rerank_seconds": {
+          "known_sum_seconds": 0.0,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0
+        },
+        "restore_seconds": {
+          "known_sum_seconds": 0.0005982958755339496,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0005982958755339496
+        },
+        "packing_seconds": {
+          "known_sum_seconds": 0.0,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0
+        },
+        "wall_seconds": {
+          "known_sum_seconds": 6.1975484829890775,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 6.1975484829890775
+        },
+        "wall_seconds_known_lower_bound": {
+          "known_sum_seconds": 6.1975484829890775,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 6.1975484829890775
+        }
+      },
+      "visible_support_errors": {
+        "final": {
+          "wrong_completed_answers": 4,
+          "completed_answer_denominator": 6,
+          "not_completed_with_constructed_support_visible": 0,
+          "interpretation": "Automatic visibility and EM fact, not a confirmed reasoning failure"
+        },
+        "history": {
+          "wrong_completed_answers": 4,
+          "completed_answer_denominator": 6,
+          "not_completed_with_constructed_support_visible": 0,
+          "interpretation": "Automatic visibility and EM fact, not a confirmed reasoning failure"
+        }
+      }
+    },
+    "oracle_history": {
+      "independent_questions": 2,
+      "branch_denominator": 6,
+      "question_macro": {
+        "correct": 0.5,
+        "unknown": 0.0,
+        "format_error": 0.0,
+        "strict_format_error": 0.0,
+        "final_document_recall": 1.0,
+        "final_sentence_recall": 1.0,
+        "history_sentence_recall": 1.0,
+        "final_all_sentences": 1.0,
+        "history_all_sentences": 1.0
+      },
+      "branch_counts": {
+        "correct": 3,
+        "unknown": 0,
+        "format_error": 0
+      },
+      "failures": 0,
+      "labels": {
+        "normalization_rescued": {
+          "count": 3,
+          "branch_denominator": 6,
+          "fraction": 0.5,
+          "questions": 1
+        },
+        "normalized_em_mismatch": {
+          "count": 3,
+          "branch_denominator": 6,
+          "fraction": 0.5,
+          "questions": 1
+        },
+        "all_support_sentences_visible_but_wrong_UNRESOLVED": {
+          "count": 3,
+          "branch_denominator": 6,
+          "fraction": 0.5,
+          "questions": 1
+        }
+      },
+      "label_overlaps": {
+        "all_support_sentences_visible_but_wrong_UNRESOLVED|normalized_em_mismatch": 3
+      },
+      "per_question": [
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "correct": 1.0,
+          "unknown": 0.0,
+          "format_error": 0.0,
+          "strict_format_error": 0.0,
+          "final_document_recall": 1.0,
+          "final_sentence_recall": 1.0,
+          "history_sentence_recall": 1.0,
+          "final_all_sentences": 1.0,
+          "history_all_sentences": 1.0,
+          "branches": 3
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "correct": 0.0,
+          "unknown": 0.0,
+          "format_error": 0.0,
+          "strict_format_error": 0.0,
+          "final_document_recall": 1.0,
+          "final_sentence_recall": 1.0,
+          "history_sentence_recall": 1.0,
+          "final_all_sentences": 1.0,
+          "history_all_sentences": 1.0,
+          "branches": 3
+        }
+      ],
+      "inference": "Exploratory equal-question means; no qualified CI or equivalence claim",
+      "outcome_scope": "terminal observations only; full-panel accuracy withheld unless complete",
+      "blocked": 0,
+      "paused_budget": 0,
+      "usage_cost": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 5092,
+            "unknown_attempts": 0,
+            "total": 5092
+          },
+          "output_tokens": {
+            "known_sum": 81,
+            "unknown_attempts": 0,
+            "total": 81
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 6,
+        "http_attempts": 6,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0021664,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0021664,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 4.6423557230009465,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 4.6423557230009465
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "local_latency": {
+        "retrieval_seconds": {
+          "known_sum_seconds": 0.0,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0
+        },
+        "rerank_seconds": {
+          "known_sum_seconds": 0.0,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0
+        },
+        "restore_seconds": {
+          "known_sum_seconds": 0.0005982958755339496,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0005982958755339496
+        },
+        "packing_seconds": {
+          "known_sum_seconds": 0.0,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0
+        },
+        "wall_seconds": {
+          "known_sum_seconds": 4.716351820025011,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 4.716351820025011
+        },
+        "wall_seconds_known_lower_bound": {
+          "known_sum_seconds": 4.716351820025011,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 4.716351820025011
+        }
+      },
+      "visible_support_errors": {
+        "final": {
+          "wrong_completed_answers": 3,
+          "completed_answer_denominator": 6,
+          "not_completed_with_constructed_support_visible": 0,
+          "interpretation": "Automatic visibility and EM fact, not a confirmed reasoning failure"
+        },
+        "history": {
+          "wrong_completed_answers": 3,
+          "completed_answer_denominator": 6,
+          "not_completed_with_constructed_support_visible": 0,
+          "interpretation": "Automatic visibility and EM fact, not a confirmed reasoning failure"
+        }
+      }
+    },
+    "oracle_no_notes": {
+      "independent_questions": 2,
+      "branch_denominator": 6,
+      "question_macro": {
+        "correct": 0.5,
+        "unknown": 0.0,
+        "format_error": 0.0,
+        "strict_format_error": 0.0,
+        "final_document_recall": 1.0,
+        "final_sentence_recall": 1.0,
+        "history_sentence_recall": 1.0,
+        "final_all_sentences": 1.0,
+        "history_all_sentences": 1.0
+      },
+      "branch_counts": {
+        "correct": 3,
+        "unknown": 0,
+        "format_error": 0
+      },
+      "failures": 0,
+      "labels": {
+        "normalized_em_mismatch": {
+          "count": 3,
+          "branch_denominator": 6,
+          "fraction": 0.5,
+          "questions": 1
+        },
+        "all_support_sentences_visible_but_wrong_UNRESOLVED": {
+          "count": 3,
+          "branch_denominator": 6,
+          "fraction": 0.5,
+          "questions": 1
+        },
+        "normalization_rescued": {
+          "count": 3,
+          "branch_denominator": 6,
+          "fraction": 0.5,
+          "questions": 1
+        }
+      },
+      "label_overlaps": {
+        "all_support_sentences_visible_but_wrong_UNRESOLVED|normalized_em_mismatch": 3
+      },
+      "per_question": [
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "correct": 1.0,
+          "unknown": 0.0,
+          "format_error": 0.0,
+          "strict_format_error": 0.0,
+          "final_document_recall": 1.0,
+          "final_sentence_recall": 1.0,
+          "history_sentence_recall": 1.0,
+          "final_all_sentences": 1.0,
+          "history_all_sentences": 1.0,
+          "branches": 3
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "correct": 0.0,
+          "unknown": 0.0,
+          "format_error": 0.0,
+          "strict_format_error": 0.0,
+          "final_document_recall": 1.0,
+          "final_sentence_recall": 1.0,
+          "history_sentence_recall": 1.0,
+          "final_all_sentences": 1.0,
+          "history_all_sentences": 1.0,
+          "branches": 3
+        }
+      ],
+      "inference": "Exploratory equal-question means; no qualified CI or equivalence claim",
+      "outcome_scope": "terminal observations only; full-panel accuracy withheld unless complete",
+      "blocked": 0,
+      "paused_budget": 0,
+      "usage_cost": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 4951,
+            "unknown_attempts": 0,
+            "total": 4951
+          },
+          "output_tokens": {
+            "known_sum": 81,
+            "unknown_attempts": 0,
+            "total": 81
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 6,
+        "http_attempts": 6,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.00211,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.00211,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 5.398882694018539,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 5.398882694018539
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "local_latency": {
+        "retrieval_seconds": {
+          "known_sum_seconds": 0.0,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0
+        },
+        "rerank_seconds": {
+          "known_sum_seconds": 0.0,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0
+        },
+        "restore_seconds": {
+          "known_sum_seconds": 0.0005982958755339496,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0005982958755339496
+        },
+        "packing_seconds": {
+          "known_sum_seconds": 0.0,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0
+        },
+        "wall_seconds": {
+          "known_sum_seconds": 5.476212103996659,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 5.476212103996659
+        },
+        "wall_seconds_known_lower_bound": {
+          "known_sum_seconds": 5.476212103996659,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 5.476212103996659
+        }
+      },
+      "visible_support_errors": {
+        "final": {
+          "wrong_completed_answers": 3,
+          "completed_answer_denominator": 6,
+          "not_completed_with_constructed_support_visible": 0,
+          "interpretation": "Automatic visibility and EM fact, not a confirmed reasoning failure"
+        },
+        "history": {
+          "wrong_completed_answers": 3,
+          "completed_answer_denominator": 6,
+          "not_completed_with_constructed_support_visible": 0,
+          "interpretation": "Automatic visibility and EM fact, not a confirmed reasoning failure"
+        }
+      }
+    },
+    "oracle_clean": {
+      "independent_questions": 2,
+      "branch_denominator": 6,
+      "question_macro": {
+        "correct": 0.5,
+        "unknown": 0.0,
+        "format_error": 0.0,
+        "strict_format_error": 0.0,
+        "final_document_recall": 1.0,
+        "final_sentence_recall": 1.0,
+        "history_sentence_recall": 1.0,
+        "final_all_sentences": 1.0,
+        "history_all_sentences": 1.0
+      },
+      "branch_counts": {
+        "correct": 3,
+        "unknown": 0,
+        "format_error": 0
+      },
+      "failures": 0,
+      "labels": {
+        "normalization_rescued": {
+          "count": 3,
+          "branch_denominator": 6,
+          "fraction": 0.5,
+          "questions": 1
+        },
+        "normalized_em_mismatch": {
+          "count": 3,
+          "branch_denominator": 6,
+          "fraction": 0.5,
+          "questions": 1
+        },
+        "all_support_sentences_visible_but_wrong_UNRESOLVED": {
+          "count": 3,
+          "branch_denominator": 6,
+          "fraction": 0.5,
+          "questions": 1
+        }
+      },
+      "label_overlaps": {
+        "all_support_sentences_visible_but_wrong_UNRESOLVED|normalized_em_mismatch": 3
+      },
+      "per_question": [
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "correct": 1.0,
+          "unknown": 0.0,
+          "format_error": 0.0,
+          "strict_format_error": 0.0,
+          "final_document_recall": 1.0,
+          "final_sentence_recall": 1.0,
+          "history_sentence_recall": 1.0,
+          "final_all_sentences": 1.0,
+          "history_all_sentences": 1.0,
+          "branches": 3
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "correct": 0.0,
+          "unknown": 0.0,
+          "format_error": 0.0,
+          "strict_format_error": 0.0,
+          "final_document_recall": 1.0,
+          "final_sentence_recall": 1.0,
+          "history_sentence_recall": 1.0,
+          "final_all_sentences": 1.0,
+          "history_all_sentences": 1.0,
+          "branches": 3
+        }
+      ],
+      "inference": "Exploratory equal-question means; no qualified CI or equivalence claim",
+      "outcome_scope": "terminal observations only; full-panel accuracy withheld unless complete",
+      "blocked": 0,
+      "paused_budget": 0,
+      "usage_cost": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 1404,
+            "unknown_attempts": 0,
+            "total": 1404
+          },
+          "output_tokens": {
+            "known_sum": 57,
+            "unknown_attempts": 0,
+            "total": 57
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 6,
+        "http_attempts": 6,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0006528,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0006528,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 5.5462040129932575,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 5.5462040129932575
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "local_latency": {
+        "retrieval_seconds": {
+          "known_sum_seconds": 0.0,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0
+        },
+        "rerank_seconds": {
+          "known_sum_seconds": 0.0,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0
+        },
+        "restore_seconds": {
+          "known_sum_seconds": 0.0005982958755339496,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0005982958755339496
+        },
+        "packing_seconds": {
+          "known_sum_seconds": 0.0,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 0.0
+        },
+        "wall_seconds": {
+          "known_sum_seconds": 5.611189564006054,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 5.611189564006054
+        },
+        "wall_seconds_known_lower_bound": {
+          "known_sum_seconds": 5.611189564006054,
+          "measured_records": 6,
+          "unknown_records": 0,
+          "total_seconds": 5.611189564006054
+        }
+      },
+      "visible_support_errors": {
+        "final": {
+          "wrong_completed_answers": 3,
+          "completed_answer_denominator": 6,
+          "not_completed_with_constructed_support_visible": 0,
+          "interpretation": "Automatic visibility and EM fact, not a confirmed reasoning failure"
+        },
+        "history": {
+          "wrong_completed_answers": 3,
+          "completed_answer_denominator": 6,
+          "not_completed_with_constructed_support_visible": 0,
+          "interpretation": "Automatic visibility and EM fact, not a confirmed reasoning failure"
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "oracle_history - original_top3": 0.0,
+    "oracle_no_notes - oracle_history": 0.0,
+    "oracle_clean - oracle_history": 0.0,
+    "original_top8 - original_top3": -0.16666666666666666
+  },
+  "paired_diagnostics": {
+    "oracle_history - original_top3": {
+      "point_difference": 0.0,
+      "independent_questions": 2,
+      "paired_prefixes": 6,
+      "transitions": {
+        "both_correct": 3,
+        "both_wrong": 3
+      },
+      "pairs_with_failure_or_blocked": 0,
+      "per_prefix": [
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "prefix_id": 0,
+          "transition": "both_correct",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -237
+        },
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "prefix_id": 1,
+          "transition": "both_correct",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -237
+        },
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "prefix_id": 2,
+          "transition": "both_correct",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -396
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "prefix_id": 0,
+          "transition": "both_wrong",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -248
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "prefix_id": 1,
+          "transition": "both_wrong",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -248
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "prefix_id": 2,
+          "transition": "both_wrong",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -248
+        }
+      ],
+      "interpretation": "Failed/blocked terminal branches score zero; transitions with them do not establish an answer reasoning mechanism."
+    },
+    "oracle_no_notes - oracle_history": {
+      "point_difference": 0.0,
+      "independent_questions": 2,
+      "paired_prefixes": 6,
+      "transitions": {
+        "both_correct": 3,
+        "both_wrong": 3
+      },
+      "pairs_with_failure_or_blocked": 0,
+      "per_prefix": [
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "prefix_id": 0,
+          "transition": "both_correct",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -29
+        },
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "prefix_id": 1,
+          "transition": "both_correct",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -29
+        },
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "prefix_id": 2,
+          "transition": "both_correct",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -17
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "prefix_id": 0,
+          "transition": "both_wrong",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -22
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "prefix_id": 1,
+          "transition": "both_wrong",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -22
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "prefix_id": 2,
+          "transition": "both_wrong",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -22
+        }
+      ],
+      "interpretation": "Failed/blocked terminal branches score zero; transitions with them do not establish an answer reasoning mechanism."
+    },
+    "oracle_clean - oracle_history": {
+      "point_difference": 0.0,
+      "independent_questions": 2,
+      "paired_prefixes": 6,
+      "transitions": {
+        "both_correct": 3,
+        "both_wrong": 3
+      },
+      "pairs_with_failure_or_blocked": 0,
+      "per_prefix": [
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "prefix_id": 0,
+          "transition": "both_correct",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -728
+        },
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "prefix_id": 1,
+          "transition": "both_correct",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -739
+        },
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "prefix_id": 2,
+          "transition": "both_correct",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -559
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "prefix_id": 0,
+          "transition": "both_wrong",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -650
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "prefix_id": 1,
+          "transition": "both_wrong",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -650
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "prefix_id": 2,
+          "transition": "both_wrong",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": -650
+        }
+      ],
+      "interpretation": "Failed/blocked terminal branches score zero; transitions with them do not establish an answer reasoning mechanism."
+    },
+    "original_top8 - original_top3": {
+      "point_difference": -0.16666666666666666,
+      "independent_questions": 2,
+      "paired_prefixes": 6,
+      "transitions": {
+        "both_correct": 2,
+        "correct_to_wrong": 1,
+        "both_wrong": 3
+      },
+      "pairs_with_failure_or_blocked": 0,
+      "per_prefix": [
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "prefix_id": 0,
+          "transition": "both_correct",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": 1067
+        },
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "prefix_id": 1,
+          "transition": "correct_to_wrong",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": 1067
+        },
+        {
+          "question_id": "5a71231a5542994082a3e5c4",
+          "prefix_id": 2,
+          "transition": "both_correct",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": 845
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "prefix_id": 0,
+          "transition": "both_wrong",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": 1313
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "prefix_id": 1,
+          "transition": "both_wrong",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": 1313
+        },
+        {
+          "question_id": "5a7306a655429901807daf67",
+          "prefix_id": 2,
+          "transition": "both_wrong",
+          "A_status": "complete",
+          "B_status": "complete",
+          "input_token_difference": 1313
+        }
+      ],
+      "interpretation": "Failed/blocked terminal branches score zero; transitions with them do not establish an answer reasoning mechanism."
+    }
+  },
+  "manifest": {
+    "config": {
+      "version": "retrieval-diagnostics-v2",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "max_input_tokens": 6000,
+      "final_evidence_tokens": 1400,
+      "document_tokens": 320,
+      "seed": 38261210,
+      "comparison_type": "same_upper_limit_not_equal_token_length",
+      "conditions": [
+        "original_top3",
+        "original_top8",
+        "oracle_history",
+        "oracle_no_notes",
+        "oracle_clean",
+        "budget_top3",
+        "budget_top8",
+        "budget_rerank3"
+      ],
+      "phases": {
+        "oracle": [
+          "original_top3",
+          "original_top8",
+          "oracle_history",
+          "oracle_no_notes",
+          "oracle_clean"
+        ],
+        "rerank": [
+          "budget_top3",
+          "budget_top8",
+          "budget_rerank3"
+        ]
+      },
+      "primary_comparison": "oracle_no_notes - oracle_history",
+      "inference": "exploratory equal-question point differences only; no qualified confirmatory CI"
+    },
+    "archive": {
+      "archive_sha256": "02ec0c8f2c663f6631bf1a612e0dedf6a6c9636e8f4b30c2b819b85f98e44f76",
+      "pilot_protocol": "71870215f014720e749c085c6075146914c60d7156a9e10fae96f96cd51b8c48",
+      "pilot_source": "6de70ff08c735277762f5beb1f4ea72a08920f2254a33bb9d392bbdb1f1db252",
+      "corpus_sha256": "7770d6804422e137e835e9ddac463bddb0bb38cd08759c4f4d3d710c6176225a",
+      "questions_sha256": "579dcf09c1b973d8dd730be758cfc0c21de4735c1e3633bc98030fc57ba77e81",
+      "prompt_hash": "bfa7a75ac551b0033290b0f73e3a581113f51d90b254a81c7ef6bdd940a64737",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    "diagnostic_code": {
+      "scripts/retrieval_diagnostics/__init__.py": "8ce3f8ac58e04a703b3cb6eb77f745dd5efd64423d0d245a1e3637510b9d99fc",
+      "scripts/retrieval_diagnostics/analysis.py": "638224ea0d8c9e858dd64e8507c25bfadb2453fc4591348dda09d50f856715d4",
+      "scripts/retrieval_diagnostics/archive.py": "49e1aa6b2f6ddf3f39bfa66916383688d6e8c8c0133b4606049e0fd3d102fe25",
+      "scripts/retrieval_diagnostics/baseline.py": "aaf51bc270ec76973a6ac6777ea272f646ef61afc22c1269223d8c9ddf6121ce",
+      "scripts/retrieval_diagnostics/evidence.py": "2478967e474a11481ddc6324cb62ab9f57b4936791c8213cd63d6d5deddd1921",
+      "scripts/retrieval_diagnostics/experiment.py": "1555ae34924ea2947f792f0e11a16374698e847c61c400f3e64e81fa15632065",
+      "scripts/retrieval_diagnostics/report.py": "0fa847e7616d456af8e41a524693c4224875b63d4acd47cbd138e6283a6a4c80",
+      "scripts/retrieval_diagnostics/v2.py": "e9b71f02fa9c88895c234bd796c641a58f058a7daad56a07d15ac5edefecfb3e",
+      "scripts/diagnose_retrieval.py": "e1a8def58fe7cf6437b5da975bc01934c16d622246794efd34b2778834957e16",
+      "scripts/diagnose_retrieval_v2.py": "48f97a0d594a2b85fb0b02e901a595c3024716ff09ff150b5152892b89fefdec"
+    },
+    "runtime_source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c",
+    "dependencies": {
+      "websockets": "17.4",
+      "numpy-typing-compat": "20260602.2.5",
+      "urllib3": "2.8.0",
+      "types-PyYAML": "6.0.12.20261206",
+      "langgraph-prebuilt": "1.1.3",
+      "numpy": "2.5.5",
+      "optype": "0.19.0",
+      "httpx2": "2.18.1",
+      "httpcore": "1.0.9",
+      "matplotlib": "3.11.2",
+      "sniffio": "1.3.1",
+      "ormsgpack": "1.13.1",
+      "pydantic_core": "2.50.5",
+      "requests": "2.34.2",
+      "contourpy": "1.4.0",
+      "opentelemetry-sdk": "1.46.1",
+      "langgraph-sdk": "0.4.14",
+      "fonttools": "4.69.1",
+      "scipy-stubs": "1.18.1.1",
+      "pyparsing": "3.3.3",
+      "ruff": "0.17.6",
+      "orjson": "3.13.0",
+      "truststore": "0.10.5",
+      "mypy_extensions": "1.2.0",
+      "kiwisolver": "1.5.1",
+      "causal-eval": "0.1.0",
+      "pathspec": "1.1.1",
+      "langgraph-checkpoint": "4.3.2",
+      "langchain-core": "1.9.2",
+      "scipy": "1.18.1",
+      "idna": "3.21",
+      "pluggy": "1.7.0",
+      "pyarrow": "23.0.1",
+      "langsmith": "0.16.9",
+      "jsonpatch": "1.48",
+      "librt": "0.17.0",
+      "opentelemetry-api": "1.46.1",
+      "tenacity": "9.2.1",
+      "tzdata": "2026.6",
+      "langchain-protocol": "0.0.22",
+      "typing-inspection": "0.4.5",
+      "opentelemetry-semantic-conventions": "0.67b1",
+      "anyio": "4.16.0",
+      "jsonpointer": "3.12",
+      "uuid_utils": "0.20.0",
+      "pydantic": "2.14.4",
+      "pillow": "13.0.0",
+      "typing_extensions": "4.16.0",
+      "python-dateutil": "4.0.0",
+      "tiktoken": "0.14.0",
+      "PyYAML": "6.0.4",
+      "packaging": "26.4",
+      "pytest": "9.2.0",
+      "httpx": "0.29.0",
+      "iniconfig": "2.3.1",
+      "xxhash": "4.1.0",
+      "httpcore2": "2.18.1",
+      "requests-toolbelt": "1.0.0",
+      "zstandard": "0.26.0",
+      "annotated-types": "0.8.0",
+      "ast_serialize": "0.13.1",
+      "cycler": "0.12.1",
+      "Pygments": "2.21.0",
+      "h11": "0.16.0",
+      "charset-normalizer": "3.5.3",
+      "regex": "2026.12.6",
+      "certifi": "2026.11.20",
+      "langgraph": "1.2.25",
+      "distro": "1.9.0",
+      "mypy": "2.4.1"
+    },
+    "schema": "retrieval-diagnostics-v2",
+    "paid_authorized": false,
+    "backend": "real",
+    "plan_sha256": "7617bfb9c6df798bd5b1c87640448f7bcf9dfc6384eca46cd4e283b51a77effc",
+    "question_limit": 2,
+    "phase": "oracle",
+    "phase_conditions": [
+      "original_top3",
+      "original_top8",
+      "oracle_history",
+      "oracle_no_notes",
+      "oracle_clean"
+    ],
+    "schedule": [
+      {
+        "run_id": "24dea8083b33d26872fd651a33c3e7f357efec4ec118001c117b1de53029f472",
+        "question_id": "5a71231a5542994082a3e5c4",
+        "prefix_id": 0,
+        "condition": "original_top8"
+      },
+      {
+        "run_id": "2c9fda4811fefd17a6d0740ef1f629a685987781b08e3e6294dae1c26a74d91d",
+        "question_id": "5a71231a5542994082a3e5c4",
+        "prefix_id": 0,
+        "condition": "oracle_clean"
+      },
+      {
+        "run_id": "cc21a59b85beae80832584fd60c807cb632458859c1818fe29053537e6aac1a1",
+        "question_id": "5a71231a5542994082a3e5c4",
+        "prefix_id": 0,
+        "condition": "oracle_history"
+      },
+      {
+        "run_id": "2b48041d8edc692d72ebcb24c9792bda559497d8ca5c647aa7f815b13deedca0",
+        "question_id": "5a71231a5542994082a3e5c4",
+        "prefix_id": 0,
+        "condition": "oracle_no_notes"
+      },
+      {
+        "run_id": "d430fa91b1bd7760e5fc5c2044eb2e4dcbc4bea9d23d9618c5f38b458ee8ebe5",
+        "question_id": "5a71231a5542994082a3e5c4",
+        "prefix_id": 0,
+        "condition": "original_top3"
+      },
+      {
+        "run_id": "3c322203542d0cd15d6f2656f02f8a24ed6ac321a3fd3ab0b728db6b1c664cd0",
+        "question_id": "5a71231a5542994082a3e5c4",
+        "prefix_id": 1,
+        "condition": "original_top3"
+      },
+      {
+        "run_id": "a98c2f5a01d0eee99210ff41eddc4ffe6f0cb5e434cf1bf4dc330a9caf029cb4",
+        "question_id": "5a71231a5542994082a3e5c4",
+        "prefix_id": 1,
+        "condition": "oracle_no_notes"
+      },
+      {
+        "run_id": "1bedc33d1043bcf5b04510e3582c51350ac2e1c148ccf2113dd6f58a28e90442",
+        "question_id": "5a71231a5542994082a3e5c4",
+        "prefix_id": 1,
+        "condition": "oracle_history"
+      },
+      {
+        "run_id": "8fece2b2020b86ce0c326115fc333d8c3246d9bae2379edc2e98adb661d3dd84",
+        "question_id": "5a71231a5542994082a3e5c4",
+        "prefix_id": 1,
+        "condition": "oracle_clean"
+      },
+      {
+        "run_id": "ad7ca27027e4d0e2e50a5f73e0ffa4d14b6e8acf4c3293e390960610ac010ca5",
+        "question_id": "5a71231a5542994082a3e5c4",
+        "prefix_id": 1,
+        "condition": "original_top8"
+      },
+      {
+        "run_id": "63c9c7143b81b32daf06bf4d0a637546a85c3560933e9f650bc2dc5b4e57de32",
+        "question_id": "5a71231a5542994082a3e5c4",
+        "prefix_id": 2,
+        "condition": "original_top3"
+      },
+      {
+        "run_id": "2a4559e3b945f080207c2c24edd390c81052c7210d7d5f8076e78a2dd3fa7f67",
+        "question_id": "5a71231a5542994082a3e5c4",
+        "prefix_id": 2,
+        "condition": "oracle_clean"
+      },
+      {
+        "run_id": "10a4675bf261acf3c9403ddd4b9c812af71109277ad4b433c92ac9a222d945e4",
+        "question_id": "5a71231a5542994082a3e5c4",
+        "prefix_id": 2,
+        "condition": "original_top8"
+      },
+      {
+        "run_id": "a54c71f6ec4a99cf53923eee8469f75560639af1947d79243e6db0515afe3d7b",
+        "question_id": "5a71231a5542994082a3e5c4",
+        "prefix_id": 2,
+        "condition": "oracle_no_notes"
+      },
+      {
+        "run_id": "3217cc4b02103d9c74bf34bc674031fd7721e76ee84ca6e697afa01d76d6dee9",
+        "question_id": "5a71231a5542994082a3e5c4",
+        "prefix_id": 2,
+        "condition": "oracle_history"
+      },
+      {
+        "run_id": "124c765516a24b68025e4fc75cba528c49d6aee91d408a5d3acf65bca7c83566",
+        "question_id": "5a7306a655429901807daf67",
+        "prefix_id": 0,
+        "condition": "oracle_no_notes"
+      },
+      {
+        "run_id": "3937e5d2e4d3d7e41be038f7cf98a9ff230f815c233ab9db9c6d605af11bb01f",
+        "question_id": "5a7306a655429901807daf67",
+        "prefix_id": 0,
+        "condition": "oracle_history"
+      },
+      {
+        "run_id": "a414ff5425678bc9f307fd227136472c4d5d1aa2c52004d5cd0b27f9d5b55e05",
+        "question_id": "5a7306a655429901807daf67",
+        "prefix_id": 0,
+        "condition": "original_top3"
+      },
+      {
+        "run_id": "a67686bd7463c37969ba0b6d050453d882a82452f4aa139af176aedf918c4f8f",
+        "question_id": "5a7306a655429901807daf67",
+        "prefix_id": 0,
+        "condition": "original_top8"
+      },
+      {
+        "run_id": "81b0313b382419ed0a8f1513650a4fd791150d6ccd5a815579e75e6d3606af94",
+        "question_id": "5a7306a655429901807daf67",
+        "prefix_id": 0,
+        "condition": "oracle_clean"
+      },
+      {
+        "run_id": "fd5d31a9896d6176b6114ea4b0fa1699584ce68290f35f7a59b6883d8a2a11a0",
+        "question_id": "5a7306a655429901807daf67",
+        "prefix_id": 1,
+        "condition": "original_top8"
+      },
+      {
+        "run_id": "d4123fc5bbae2bd5b83acda0f678830a883427886865bfabe9e698c671f6dc3f",
+        "question_id": "5a7306a655429901807daf67",
+        "prefix_id": 1,
+        "condition": "oracle_clean"
+      },
+      {
+        "run_id": "2b0e6dc22508a71054f1430a258dcc5cd80b37f8a9b5fc43a0501313329c6df7",
+        "question_id": "5a7306a655429901807daf67",
+        "prefix_id": 1,
+        "condition": "original_top3"
+      },
+      {
+        "run_id": "b99e33bf8a7be11e5b8d1b01a73a151969e25703fd75b08de3dee89e93fa4f17",
+        "question_id": "5a7306a655429901807daf67",
+        "prefix_id": 1,
+        "condition": "oracle_history"
+      },
+      {
+        "run_id": "f18e46a64bb6a8a083053f5635a63eed7299a2d505615f38e5d2a79110e9716d",
+        "question_id": "5a7306a655429901807daf67",
+        "prefix_id": 1,
+        "condition": "oracle_no_notes"
+      },
+      {
+        "run_id": "604b6b00607d5c607d6e46163c82f8c2c9733018a78a85edaddb67f952f85d11",
+        "question_id": "5a7306a655429901807daf67",
+        "prefix_id": 2,
+        "condition": "oracle_history"
+      },
+      {
+        "run_id": "4634e50ade246fcfbf41f22806a2816d79223b0c98a78d560638d7d40030d1c5",
+        "question_id": "5a7306a655429901807daf67",
+        "prefix_id": 2,
+        "condition": "oracle_clean"
+      },
+      {
+        "run_id": "ae700f64c0099d3210146f3e941f49b7d1d8c9af319b58f9eea249d782d02650",
+        "question_id": "5a7306a655429901807daf67",
+        "prefix_id": 2,
+        "condition": "original_top8"
+      },
+      {
+        "run_id": "50f22a8bfdbcd92abc871027ac985aa96576038409b886b79820a2744f446831",
+        "question_id": "5a7306a655429901807daf67",
+        "prefix_id": 2,
+        "condition": "oracle_no_notes"
+      },
+      {
+        "run_id": "4f3f9610a9ade8d0e53bda57cb8886ea4613fec729a029d5355965929d2eb491",
+        "question_id": "5a7306a655429901807daf67",
+        "prefix_id": 2,
+        "condition": "original_top3"
+      }
+    ],
+    "budget_policy": "Authorized cap recorded in budget_history; not part of request identity"
+  },
+  "inference": "Equal-question point estimates only; no qualified confirmatory CI, equivalence, or automatic mechanism attribution. Paused tasks are not failures or incorrect answers.",
+  "per_prefix_records": [
+    {
+      "run_id": "24dea8083b33d26872fd651a33c3e7f357efec4ec118001c117b1de53029f472",
+      "question_id": "5a71231a5542994082a3e5c4",
+      "prefix_id": 0,
+      "condition": "original_top8",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 2290,
+      "local_final_evidence_token_estimate": 1404,
+      "document_count": 8,
+      "wall_seconds": 2.403513357989141,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 2177,
+            "unknown_attempts": 0,
+            "total": 2177
+          },
+          "output_tokens": {
+            "known_sum": 10,
+            "unknown_attempts": 0,
+            "total": 10
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0008868000000000001,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0008868000000000001,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 2.391678635001881,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 2.391678635001881
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 1,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "2c9fda4811fefd17a6d0740ef1f629a685987781b08e3e6294dae1c26a74d91d",
+      "question_id": "5a71231a5542994082a3e5c4",
+      "prefix_id": 0,
+      "condition": "oracle_clean",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 258,
+      "local_final_evidence_token_estimate": 100,
+      "document_count": 3,
+      "wall_seconds": 1.5548308769939467,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 193,
+            "unknown_attempts": 0,
+            "total": 193
+          },
+          "output_tokens": {
+            "known_sum": 6,
+            "unknown_attempts": 0,
+            "total": 6
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 8.680000000000001e-05,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 8.680000000000001e-05,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 1.5433554430055665,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 1.5433554430055665
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 1,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "cc21a59b85beae80832584fd60c807cb632458859c1818fe29053537e6aac1a1",
+      "question_id": "5a71231a5542994082a3e5c4",
+      "prefix_id": 0,
+      "condition": "oracle_history",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 986,
+      "local_final_evidence_token_estimate": 100,
+      "document_count": 3,
+      "wall_seconds": 1.043540059006773,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 873,
+            "unknown_attempts": 0,
+            "total": 873
+          },
+          "output_tokens": {
+            "known_sum": 10,
+            "unknown_attempts": 0,
+            "total": 10
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.00036520000000000004,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.00036520000000000004,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 1.0283740420127288,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 1.0283740420127288
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 1,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "2b48041d8edc692d72ebcb24c9792bda559497d8ca5c647aa7f815b13deedca0",
+      "question_id": "5a71231a5542994082a3e5c4",
+      "prefix_id": 0,
+      "condition": "oracle_no_notes",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 957,
+      "local_final_evidence_token_estimate": 100,
+      "document_count": 3,
+      "wall_seconds": 0.7806878299888922,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 844,
+            "unknown_attempts": 0,
+            "total": 844
+          },
+          "output_tokens": {
+            "known_sum": 10,
+            "unknown_attempts": 0,
+            "total": 10
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.00035360000000000003,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.00035360000000000003,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.7640742970106658,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.7640742970106658
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 1,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "d430fa91b1bd7760e5fc5c2044eb2e4dcbc4bea9d23d9618c5f38b458ee8ebe5",
+      "question_id": "5a71231a5542994082a3e5c4",
+      "prefix_id": 0,
+      "condition": "original_top3",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 1223,
+      "local_final_evidence_token_estimate": 337,
+      "document_count": 3,
+      "wall_seconds": 0.7051174590014853,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 1110,
+            "unknown_attempts": 0,
+            "total": 1110
+          },
+          "output_tokens": {
+            "known_sum": 10,
+            "unknown_attempts": 0,
+            "total": 10
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.00046,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.00046,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.6894163389952155,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.6894163389952155
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 1,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "3c322203542d0cd15d6f2656f02f8a24ed6ac321a3fd3ab0b728db6b1c664cd0",
+      "question_id": "5a71231a5542994082a3e5c4",
+      "prefix_id": 1,
+      "condition": "original_top3",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 1234,
+      "local_final_evidence_token_estimate": 337,
+      "document_count": 3,
+      "wall_seconds": 1.1922937710041879,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 1121,
+            "unknown_attempts": 0,
+            "total": 1121
+          },
+          "output_tokens": {
+            "known_sum": 10,
+            "unknown_attempts": 0,
+            "total": 10
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0004644,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0004644,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 1.1786158339964459,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 1.1786158339964459
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 1,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "a98c2f5a01d0eee99210ff41eddc4ffe6f0cb5e434cf1bf4dc330a9caf029cb4",
+      "question_id": "5a71231a5542994082a3e5c4",
+      "prefix_id": 1,
+      "condition": "oracle_no_notes",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 968,
+      "local_final_evidence_token_estimate": 100,
+      "document_count": 3,
+      "wall_seconds": 1.7324928020098014,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 855,
+            "unknown_attempts": 0,
+            "total": 855
+          },
+          "output_tokens": {
+            "known_sum": 10,
+            "unknown_attempts": 0,
+            "total": 10
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.000358,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.000358,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 1.718644996988587,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 1.718644996988587
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 1,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "1bedc33d1043bcf5b04510e3582c51350ac2e1c148ccf2113dd6f58a28e90442",
+      "question_id": "5a71231a5542994082a3e5c4",
+      "prefix_id": 1,
+      "condition": "oracle_history",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 997,
+      "local_final_evidence_token_estimate": 100,
+      "document_count": 3,
+      "wall_seconds": 0.7043830980110215,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 884,
+            "unknown_attempts": 0,
+            "total": 884
+          },
+          "output_tokens": {
+            "known_sum": 10,
+            "unknown_attempts": 0,
+            "total": 10
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.00036960000000000004,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.00036960000000000004,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.6912529230030486,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.6912529230030486
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 1,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "8fece2b2020b86ce0c326115fc333d8c3246d9bae2379edc2e98adb661d3dd84",
+      "question_id": "5a71231a5542994082a3e5c4",
+      "prefix_id": 1,
+      "condition": "oracle_clean",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 258,
+      "local_final_evidence_token_estimate": 100,
+      "document_count": 3,
+      "wall_seconds": 0.5649436850071652,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 193,
+            "unknown_attempts": 0,
+            "total": 193
+          },
+          "output_tokens": {
+            "known_sum": 6,
+            "unknown_attempts": 0,
+            "total": 6
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 8.680000000000001e-05,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 8.680000000000001e-05,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.555263724992983,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.555263724992983
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 1,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "ad7ca27027e4d0e2e50a5f73e0ffa4d14b6e8acf4c3293e390960610ac010ca5",
+      "question_id": "5a71231a5542994082a3e5c4",
+      "prefix_id": 1,
+      "condition": "original_top8",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 2301,
+      "local_final_evidence_token_estimate": 1404,
+      "document_count": 8,
+      "wall_seconds": 0.7973746240022592,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 2188,
+            "unknown_attempts": 0,
+            "total": 2188
+          },
+          "output_tokens": {
+            "known_sum": 29,
+            "unknown_attempts": 0,
+            "total": 29
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0009216000000000001,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0009216000000000001,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.7870598110021092,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.7870598110021092
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 0,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "63c9c7143b81b32daf06bf4d0a637546a85c3560933e9f650bc2dc5b4e57de32",
+      "question_id": "5a71231a5542994082a3e5c4",
+      "prefix_id": 2,
+      "condition": "original_top3",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 1213,
+      "local_final_evidence_token_estimate": 496,
+      "document_count": 3,
+      "wall_seconds": 0.9922463609982515,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 1100,
+            "unknown_attempts": 0,
+            "total": 1100
+          },
+          "output_tokens": {
+            "known_sum": 10,
+            "unknown_attempts": 0,
+            "total": 10
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.000456,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.000456,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.9821652569953585,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.9821652569953585
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 1,
+      "final_all_support_visible": false
+    },
+    {
+      "run_id": "2a4559e3b945f080207c2c24edd390c81052c7210d7d5f8076e78a2dd3fa7f67",
+      "question_id": "5a71231a5542994082a3e5c4",
+      "prefix_id": 2,
+      "condition": "oracle_clean",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 258,
+      "local_final_evidence_token_estimate": 100,
+      "document_count": 3,
+      "wall_seconds": 0.4418407000048319,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 193,
+            "unknown_attempts": 0,
+            "total": 193
+          },
+          "output_tokens": {
+            "known_sum": 6,
+            "unknown_attempts": 0,
+            "total": 6
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 8.680000000000001e-05,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 8.680000000000001e-05,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.43261135200737044,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.43261135200737044
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 1,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "10a4675bf261acf3c9403ddd4b9c812af71109277ad4b433c92ac9a222d945e4",
+      "question_id": "5a71231a5542994082a3e5c4",
+      "prefix_id": 2,
+      "condition": "original_top8",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 2058,
+      "local_final_evidence_token_estimate": 1341,
+      "document_count": 8,
+      "wall_seconds": 0.7555117379961303,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 1945,
+            "unknown_attempts": 0,
+            "total": 1945
+          },
+          "output_tokens": {
+            "known_sum": 10,
+            "unknown_attempts": 0,
+            "total": 10
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.000794,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.000794,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.7445714610075811,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.7445714610075811
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 1,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "a54c71f6ec4a99cf53923eee8469f75560639af1947d79243e6db0515afe3d7b",
+      "question_id": "5a71231a5542994082a3e5c4",
+      "prefix_id": 2,
+      "condition": "oracle_no_notes",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 800,
+      "local_final_evidence_token_estimate": 100,
+      "document_count": 3,
+      "wall_seconds": 0.7628628090023994,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 687,
+            "unknown_attempts": 0,
+            "total": 687
+          },
+          "output_tokens": {
+            "known_sum": 10,
+            "unknown_attempts": 0,
+            "total": 10
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0002908,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0002908,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.7510673610086087,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.7510673610086087
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 1,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "3217cc4b02103d9c74bf34bc674031fd7721e76ee84ca6e697afa01d76d6dee9",
+      "question_id": "5a71231a5542994082a3e5c4",
+      "prefix_id": 2,
+      "condition": "oracle_history",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 817,
+      "local_final_evidence_token_estimate": 100,
+      "document_count": 3,
+      "wall_seconds": 0.8427571810025256,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 704,
+            "unknown_attempts": 0,
+            "total": 704
+          },
+          "output_tokens": {
+            "known_sum": 10,
+            "unknown_attempts": 0,
+            "total": 10
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0002976,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0002976,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.8276812800031621,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.8276812800031621
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 1,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "124c765516a24b68025e4fc75cba528c49d6aee91d408a5d3acf65bca7c83566",
+      "question_id": "5a7306a655429901807daf67",
+      "prefix_id": 0,
+      "condition": "oracle_no_notes",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 968,
+      "local_final_evidence_token_estimate": 185,
+      "document_count": 3,
+      "wall_seconds": 0.8910999299987452,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 855,
+            "unknown_attempts": 0,
+            "total": 855
+          },
+          "output_tokens": {
+            "known_sum": 17,
+            "unknown_attempts": 0,
+            "total": 17
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0003692,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0003692,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.8756039489962859,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.8756039489962859
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 0,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "3937e5d2e4d3d7e41be038f7cf98a9ff230f815c233ab9db9c6d605af11bb01f",
+      "question_id": "5a7306a655429901807daf67",
+      "prefix_id": 0,
+      "condition": "oracle_history",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 990,
+      "local_final_evidence_token_estimate": 185,
+      "document_count": 3,
+      "wall_seconds": 0.5871672110079089,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 877,
+            "unknown_attempts": 0,
+            "total": 877
+          },
+          "output_tokens": {
+            "known_sum": 17,
+            "unknown_attempts": 0,
+            "total": 17
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.000378,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.000378,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.5773089309950592,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.5773089309950592
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 0,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "a414ff5425678bc9f307fd227136472c4d5d1aa2c52004d5cd0b27f9d5b55e05",
+      "question_id": "5a7306a655429901807daf67",
+      "prefix_id": 0,
+      "condition": "original_top3",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 1238,
+      "local_final_evidence_token_estimate": 433,
+      "document_count": 3,
+      "wall_seconds": 1.289035887006321,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 1125,
+            "unknown_attempts": 0,
+            "total": 1125
+          },
+          "output_tokens": {
+            "known_sum": 17,
+            "unknown_attempts": 0,
+            "total": 17
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0004772,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0004772,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 1.2786738270078786,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 1.2786738270078786
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 0,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "a67686bd7463c37969ba0b6d050453d882a82452f4aa139af176aedf918c4f8f",
+      "question_id": "5a7306a655429901807daf67",
+      "prefix_id": 0,
+      "condition": "original_top8",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 2551,
+      "local_final_evidence_token_estimate": 1746,
+      "document_count": 8,
+      "wall_seconds": 0.6580942790023983,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 2438,
+            "unknown_attempts": 0,
+            "total": 2438
+          },
+          "output_tokens": {
+            "known_sum": 13,
+            "unknown_attempts": 0,
+            "total": 13
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.000996,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.000996,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.6445806539995829,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.6445806539995829
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 0,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "81b0313b382419ed0a8f1513650a4fd791150d6ccd5a815579e75e6d3606af94",
+      "question_id": "5a7306a655429901807daf67",
+      "prefix_id": 0,
+      "condition": "oracle_clean",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 340,
+      "local_final_evidence_token_estimate": 185,
+      "document_count": 3,
+      "wall_seconds": 0.9574327560112579,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 275,
+            "unknown_attempts": 0,
+            "total": 275
+          },
+          "output_tokens": {
+            "known_sum": 13,
+            "unknown_attempts": 0,
+            "total": 13
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0001308,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0001308,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.9464285149879288,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.9464285149879288
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 0,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "fd5d31a9896d6176b6114ea4b0fa1699584ce68290f35f7a59b6883d8a2a11a0",
+      "question_id": "5a7306a655429901807daf67",
+      "prefix_id": 1,
+      "condition": "original_top8",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 2551,
+      "local_final_evidence_token_estimate": 1746,
+      "document_count": 8,
+      "wall_seconds": 0.750392488000216,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 2438,
+            "unknown_attempts": 0,
+            "total": 2438
+          },
+          "output_tokens": {
+            "known_sum": 17,
+            "unknown_attempts": 0,
+            "total": 17
+          },
+          "cached_tokens": {
+            "known_sum": 2304,
+            "unknown_attempts": 0,
+            "total": 2304
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0003112,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0003112,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.7360291719960514,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.7360291719960514
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 0,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "d4123fc5bbae2bd5b83acda0f678830a883427886865bfabe9e698c671f6dc3f",
+      "question_id": "5a7306a655429901807daf67",
+      "prefix_id": 1,
+      "condition": "oracle_clean",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 340,
+      "local_final_evidence_token_estimate": 185,
+      "document_count": 3,
+      "wall_seconds": 1.039345658995444,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 275,
+            "unknown_attempts": 0,
+            "total": 275
+          },
+          "output_tokens": {
+            "known_sum": 13,
+            "unknown_attempts": 0,
+            "total": 13
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0001308,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0001308,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 1.0282617230113829,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 1.0282617230113829
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 0,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "2b0e6dc22508a71054f1430a258dcc5cd80b37f8a9b5fc43a0501313329c6df7",
+      "question_id": "5a7306a655429901807daf67",
+      "prefix_id": 1,
+      "condition": "original_top3",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 1238,
+      "local_final_evidence_token_estimate": 433,
+      "document_count": 3,
+      "wall_seconds": 0.745508603999042,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 1125,
+            "unknown_attempts": 0,
+            "total": 1125
+          },
+          "output_tokens": {
+            "known_sum": 17,
+            "unknown_attempts": 0,
+            "total": 17
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0004772,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0004772,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.7345869119890267,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.7345869119890267
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 0,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "b99e33bf8a7be11e5b8d1b01a73a151969e25703fd75b08de3dee89e93fa4f17",
+      "question_id": "5a7306a655429901807daf67",
+      "prefix_id": 1,
+      "condition": "oracle_history",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 990,
+      "local_final_evidence_token_estimate": 185,
+      "document_count": 3,
+      "wall_seconds": 0.7683165119960904,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 877,
+            "unknown_attempts": 0,
+            "total": 877
+          },
+          "output_tokens": {
+            "known_sum": 17,
+            "unknown_attempts": 0,
+            "total": 17
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.000378,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.000378,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.7592756909871241,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.7592756909871241
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 0,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "f18e46a64bb6a8a083053f5635a63eed7299a2d505615f38e5d2a79110e9716d",
+      "question_id": "5a7306a655429901807daf67",
+      "prefix_id": 1,
+      "condition": "oracle_no_notes",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 968,
+      "local_final_evidence_token_estimate": 185,
+      "document_count": 3,
+      "wall_seconds": 0.6643698519910686,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 855,
+            "unknown_attempts": 0,
+            "total": 855
+          },
+          "output_tokens": {
+            "known_sum": 17,
+            "unknown_attempts": 0,
+            "total": 17
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0003692,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0003692,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.6534016570076346,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.6534016570076346
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 0,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "604b6b00607d5c607d6e46163c82f8c2c9733018a78a85edaddb67f952f85d11",
+      "question_id": "5a7306a655429901807daf67",
+      "prefix_id": 2,
+      "condition": "oracle_history",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 990,
+      "local_final_evidence_token_estimate": 185,
+      "document_count": 3,
+      "wall_seconds": 0.7701877590006916,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 877,
+            "unknown_attempts": 0,
+            "total": 877
+          },
+          "output_tokens": {
+            "known_sum": 17,
+            "unknown_attempts": 0,
+            "total": 17
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.000378,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.000378,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.7584628559998237,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.7584628559998237
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 0,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "4634e50ade246fcfbf41f22806a2816d79223b0c98a78d560638d7d40030d1c5",
+      "question_id": "5a7306a655429901807daf67",
+      "prefix_id": 2,
+      "condition": "oracle_clean",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 340,
+      "local_final_evidence_token_estimate": 185,
+      "document_count": 3,
+      "wall_seconds": 1.0527958869934082,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 275,
+            "unknown_attempts": 0,
+            "total": 275
+          },
+          "output_tokens": {
+            "known_sum": 13,
+            "unknown_attempts": 0,
+            "total": 13
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0001308,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0001308,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 1.0402832549880259,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 1.0402832549880259
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 0,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "ae700f64c0099d3210146f3e941f49b7d1d8c9af319b58f9eea249d782d02650",
+      "question_id": "5a7306a655429901807daf67",
+      "prefix_id": 2,
+      "condition": "original_top8",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 2551,
+      "local_final_evidence_token_estimate": 1746,
+      "document_count": 8,
+      "wall_seconds": 0.832661995998933,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 2438,
+            "unknown_attempts": 0,
+            "total": 2438
+          },
+          "output_tokens": {
+            "known_sum": 17,
+            "unknown_attempts": 0,
+            "total": 17
+          },
+          "cached_tokens": {
+            "known_sum": 2304,
+            "unknown_attempts": 0,
+            "total": 2304
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0003112,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0003112,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.818619352998212,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.818619352998212
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 0,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "50f22a8bfdbcd92abc871027ac985aa96576038409b886b79820a2744f446831",
+      "question_id": "5a7306a655429901807daf67",
+      "prefix_id": 2,
+      "condition": "oracle_no_notes",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 968,
+      "local_final_evidence_token_estimate": 185,
+      "document_count": 3,
+      "wall_seconds": 0.6446988810057519,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 855,
+            "unknown_attempts": 0,
+            "total": 855
+          },
+          "output_tokens": {
+            "known_sum": 17,
+            "unknown_attempts": 0,
+            "total": 17
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0003692,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0003692,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 0.6360904330067569,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 0.6360904330067569
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 0,
+      "final_all_support_visible": true
+    },
+    {
+      "run_id": "4f3f9610a9ade8d0e53bda57cb8886ea4613fec729a029d5355965929d2eb491",
+      "question_id": "5a7306a655429901807daf67",
+      "prefix_id": 2,
+      "condition": "original_top3",
+      "status": "complete",
+      "backend": "real",
+      "local_input_token_estimate": 1238,
+      "local_final_evidence_token_estimate": 433,
+      "document_count": 3,
+      "wall_seconds": 1.3042853490042035,
+      "provider_usage": {
+        "tokens": {
+          "input_tokens": {
+            "known_sum": 1125,
+            "unknown_attempts": 0,
+            "total": 1125
+          },
+          "output_tokens": {
+            "known_sum": 17,
+            "unknown_attempts": 0,
+            "total": 17
+          },
+          "cached_tokens": {
+            "known_sum": 0,
+            "unknown_attempts": 0,
+            "total": 0
+          }
+        },
+        "recorded_model_attempts": 1,
+        "http_attempts": 1,
+        "retries": 0,
+        "unknown_usage_attempts": 0,
+        "known_usage_priced_cost_usd": 0.0004772,
+        "unknown_or_reserved_cost_usd": 0,
+        "charged_or_reserved_known_sum_usd": 0.0004772,
+        "missing_charge_records": 0,
+        "model_latency": {
+          "known_sum_seconds": 1.292975069998647,
+          "measured_records": 1,
+          "unknown_records": 0,
+          "total_seconds": 1.292975069998647
+        },
+        "billing": "Usage-priced estimates and retained reservations, not invoices. Missing usage is unknown, not zero."
+      },
+      "observed_correct": 0,
+      "final_all_support_visible": true
+    }
+  ],
+  "analysis_identity": {
+    "experiment_version": "retrieval-diagnostics-v2",
+    "backend": "real",
+    "phase": "oracle",
+    "source_manifest_sha256": "d5756ff96a4591a5416f62a8f14ba34d2049a2e4127b77a62ffe0af890ce9b74",
+    "source_origin": "/workspace/causal-rsi/artifacts/oracle-smoke-approved-v2/real-oracle/raw",
+    "run_identity": "a976cdb2f327693909316385054f04d0bf7f117b5ac207ec001585d1d7bfc1e3"
+  },
+  "analysis_path": "/workspace/causal-rsi/artifacts/oracle-smoke-approved-v2/analysis/retrieval-diagnostics-v2/real/oracle/a976cdb2f327693909316385054f04d0bf7f117b5ac207ec001585d1d7bfc1e3/analysis.json",
+  "raw_revision": {
+    "runs.jsonl": "3c243c371191a1ca139ba2d43f5338947392d9b7b76594096c70eab87981b88f",
+    "calls.jsonl": "6bc0655ae092f1c7e3fa17767f4a49f0ccf7da3cf5439c41305cbd6b9141dbbf"
+  }
+}

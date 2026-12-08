@@ -1,0 +1,11 @@
+{
+  "scope": "Oracle main only",
+  "user_approval_annotation": "144bee2a-78ec-40c4-8431-13ab0c8bfa64",
+  "cumulative_cap_usd": 4.3,
+  "answer_calls": 750,
+  "max_http_attempts": 1500,
+  "question_count": 50,
+  "automatic_followup": false,
+  "proof_sha256": "34460326d7de28d638c26abf253397886b29aefeb2d51de116d73317f10d55f5",
+  "smoke_cost_separate_usd": 0.011962
+}

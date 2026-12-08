@@ -1,0 +1,10 @@
+{
+  "version": "qa-retrieval-assets-v1",
+  "manifest_sha256": "f35d3ca2c332f34f6693d00497dd1eec7eb9b150a07f32e4beb29d95c5f015d3",
+  "files": {
+    "questions.json": "164df1c0ded15002bc8405cefe41e956e58fee59d41c46e66c4f3cf95a9c6320",
+    "corpus.json.gz": "393e49c76baf4a1e275b0d372cc9cc4f9ff5b5542d9423e85a5645d0677335ac",
+    "index.json.gz": "28fd3ee61abaafe0583a761c467e6674dd5a69994562e80416a9f4c3c3574bbd"
+  },
+  "meaning": "Independent pin. Updating data and manifest together is drift unless a new experiment version/asset lock/output is deliberately created."
+}

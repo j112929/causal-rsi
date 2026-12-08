@@ -97,3 +97,5 @@ The [v4 bounded-outcome baseline](docs/calibration-v4/README.md) completed 95,00
 [Retrieval diagnostics v2](docs/retrieval-diagnostics-v2/README.md) fixes resumable budget pauses and legacy incomplete-run analysis, adds an isolated no-notes Oracle condition, and stages Oracle/control calls before optional same-upper-limit reranking. New paid model calls remain NOT RUN.
 
 [Systems-paper study v1](docs/paper-study-v1/README.md) isolates analysis outputs by version/backend/phase/source, adds a safe arithmetic-tool workflow and an actually usable ordinary-prefix baseline, and provides held-out candidate lists, staged budgets and a [paper draft](paper/manuscript.md). New real results and final statistical qualification remain pending; no RSI or equivalence claim is made.
+
+[Asset-locked execution v2](docs/paper-study-v2/README.md) independently pins the actual QA retrieval manifest/corpus/index and scopes proofs per workflow; numeric runs do not require QA assets. Fresh qualification and budgets are available, with all new real calls still NOT RUN. Only the next Oracle smoke $0.20 is awaiting explicit approval.

@@ -1,0 +1,296 @@
+{
+  "passed": true,
+  "identity_rule": "workflow-scoped-v2",
+  "identities": {
+    "qa": {
+      "config": {
+        "version": "paper-study-v2",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "methods": [
+          "full",
+          "ordinary",
+          "framework"
+        ],
+        "qa_checkpoints": [
+          "after_plan",
+          "after_read"
+        ],
+        "numeric_checkpoints": [
+          "after_plan",
+          "after_expression"
+        ],
+        "candidate_counts": [
+          2,
+          4
+        ],
+        "prefix_repetitions": [
+          1,
+          3
+        ],
+        "qa_candidates": {
+          "2": [
+            3,
+            8
+          ],
+          "4": [
+            1,
+            3,
+            5,
+            8
+          ]
+        },
+        "numeric_candidates": {
+          "2": [
+            2,
+            8
+          ],
+          "4": [
+            0,
+            1,
+            2,
+            8
+          ]
+        },
+        "qa_design_questions": 40,
+        "numeric_design_questions": 20,
+        "smoke_questions": 2,
+        "confirmation_frozen": false,
+        "statistical_qualification": "BLOCKED: v2/v3 gates failed; v4 precision failed",
+        "precision_target_pp": 2,
+        "confirmation_N": null,
+        "primary_efficiency": "cost/time required to meet a prespecified effect-difference precision target",
+        "secondary_efficiency": "error/uncertainty at prespecified fixed budgets; no exact oracle on real tasks",
+        "identity_rule": "workflow-scoped, independently pinned retrieval bytes v2"
+      },
+      "runtime_source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c",
+      "scripts": {
+        "scripts/paper_research/__init__.py": "2bd376597dcbae60b68238fae405c805b2b8be0543b817f8033e3416b9b22541",
+        "scripts/paper_research/assets.py": "f51c734f6d0584406c23f3304a961bce437d86b00c6b82b8d4110085515901a5",
+        "scripts/paper_research/data.py": "059101ace9b4a3fbd57d189227d3b8baf31c12ffb2174f4da6d546800efc8205",
+        "scripts/paper_research/numeric.py": "571c6ab9380cd4ee6c60114b46253515f2d31a88a77d22362d4e950df217dec7",
+        "scripts/paper_research/planning.py": "dfd69aea12c36ccb1d80f47088dc62b0e2a4343e40c8f0d74edd59279bfc3dc2",
+        "scripts/paper_research/runner.py": "39e6104099497796de79e9b3f64dc8b3182113af619ce7a7f8bc0622d40b2008",
+        "scripts/paper_study.py": "b77a71c2740ccef12f8fa39af33602a1ca7323b9d82dd2fccec42a026190b10a"
+      },
+      "data_manifest": "52ad93520e7ea7488358251333ec5b26f97f06ccd716a392a88e08a0155aed42",
+      "lock": "9300e050f98df071ef7f401b211c86599d20bed8ab4d03f3ea796a24e55b3004",
+      "workflow": "qa",
+      "retrieval_assets": {
+        "lock_version": "qa-retrieval-assets-v1",
+        "lock_sha256": "1f5d218c0963540222edc101306c36c9329aa0148ff30551ffdf6ff70544427e",
+        "manifest_sha256": "f35d3ca2c332f34f6693d00497dd1eec7eb9b150a07f32e4beb29d95c5f015d3",
+        "files": {
+          "questions.json": "164df1c0ded15002bc8405cefe41e956e58fee59d41c46e66c4f3cf95a9c6320",
+          "corpus.json.gz": "393e49c76baf4a1e275b0d372cc9cc4f9ff5b5542d9423e85a5645d0677335ac",
+          "index.json.gz": "28fd3ee61abaafe0583a761c467e6674dd5a69994562e80416a9f4c3c3574bbd"
+        }
+      }
+    },
+    "numeric": {
+      "config": {
+        "version": "paper-study-v2",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "methods": [
+          "full",
+          "ordinary",
+          "framework"
+        ],
+        "qa_checkpoints": [
+          "after_plan",
+          "after_read"
+        ],
+        "numeric_checkpoints": [
+          "after_plan",
+          "after_expression"
+        ],
+        "candidate_counts": [
+          2,
+          4
+        ],
+        "prefix_repetitions": [
+          1,
+          3
+        ],
+        "qa_candidates": {
+          "2": [
+            3,
+            8
+          ],
+          "4": [
+            1,
+            3,
+            5,
+            8
+          ]
+        },
+        "numeric_candidates": {
+          "2": [
+            2,
+            8
+          ],
+          "4": [
+            0,
+            1,
+            2,
+            8
+          ]
+        },
+        "qa_design_questions": 40,
+        "numeric_design_questions": 20,
+        "smoke_questions": 2,
+        "confirmation_frozen": false,
+        "statistical_qualification": "BLOCKED: v2/v3 gates failed; v4 precision failed",
+        "precision_target_pp": 2,
+        "confirmation_N": null,
+        "primary_efficiency": "cost/time required to meet a prespecified effect-difference precision target",
+        "secondary_efficiency": "error/uncertainty at prespecified fixed budgets; no exact oracle on real tasks",
+        "identity_rule": "workflow-scoped, independently pinned retrieval bytes v2"
+      },
+      "runtime_source_hash": "c0248992f42e19d9bd253eee6e48a1937e207964301401ecd4bade703dd0c87c",
+      "scripts": {
+        "scripts/paper_research/__init__.py": "2bd376597dcbae60b68238fae405c805b2b8be0543b817f8033e3416b9b22541",
+        "scripts/paper_research/assets.py": "f51c734f6d0584406c23f3304a961bce437d86b00c6b82b8d4110085515901a5",
+        "scripts/paper_research/data.py": "059101ace9b4a3fbd57d189227d3b8baf31c12ffb2174f4da6d546800efc8205",
+        "scripts/paper_research/numeric.py": "571c6ab9380cd4ee6c60114b46253515f2d31a88a77d22362d4e950df217dec7",
+        "scripts/paper_research/planning.py": "dfd69aea12c36ccb1d80f47088dc62b0e2a4343e40c8f0d74edd59279bfc3dc2",
+        "scripts/paper_research/runner.py": "39e6104099497796de79e9b3f64dc8b3182113af619ce7a7f8bc0622d40b2008",
+        "scripts/paper_study.py": "b77a71c2740ccef12f8fa39af33602a1ca7323b9d82dd2fccec42a026190b10a"
+      },
+      "data_manifest": "52ad93520e7ea7488358251333ec5b26f97f06ccd716a392a88e08a0155aed42",
+      "lock": "9300e050f98df071ef7f401b211c86599d20bed8ab4d03f3ea796a24e55b3004",
+      "workflow": "numeric"
+    }
+  },
+  "workflows": {
+    "qa": {
+      "backend": "offline",
+      "workflow": "qa",
+      "phase": "smoke",
+      "by_method": {
+        "full": {
+          "actual_usage_priced_or_reserved_usd": 0,
+          "input_tokens_known_sum": 0,
+          "cached_tokens_known_sum": 0,
+          "unknown_usage_attempts": 0,
+          "model_attempts": 0,
+          "save_restore_seconds": 0,
+          "snapshot_bytes_written": 0,
+          "cold_campaign_usd": 0,
+          "observed_reuse_increment_usd": 0
+        },
+        "ordinary": {
+          "actual_usage_priced_or_reserved_usd": 0,
+          "input_tokens_known_sum": 0,
+          "cached_tokens_known_sum": 0,
+          "unknown_usage_attempts": 0,
+          "model_attempts": 0,
+          "save_restore_seconds": 0.0012804550060536712,
+          "snapshot_bytes_written": 11346,
+          "cold_campaign_usd": 0,
+          "observed_reuse_increment_usd": 0
+        },
+        "framework": {
+          "actual_usage_priced_or_reserved_usd": 0,
+          "input_tokens_known_sum": 0,
+          "cached_tokens_known_sum": 0,
+          "unknown_usage_attempts": 0,
+          "model_attempts": 0,
+          "save_restore_seconds": 0.008676013007061556,
+          "snapshot_bytes_written": 17002,
+          "cold_campaign_usd": 0,
+          "observed_reuse_increment_usd": 0
+        }
+      },
+      "setup_seconds": 3.5462716710026143,
+      "wall_seconds_including_setup": 6.405437257009908,
+      "wall_seconds_all_invocations": 6.405437257009908,
+      "wall_seconds_active_invocations": 6.405437257009908,
+      "wall_seconds_dedup_only_invocations": 0,
+      "invocations": [
+        {
+          "pipeline_wall_seconds": 6.405437257009908,
+          "setup_seconds": 3.5462716710026143,
+          "processed_jobs": 16,
+          "status": "invocation_exit",
+          "scope": "Includes setup, tasks and first raw export; final report rendering excluded"
+        }
+      ],
+      "status": "terminal schedule",
+      "complete_panel": true,
+      "scheduled_tasks": 16,
+      "jobs": 16,
+      "calls": 0,
+      "model_events_fixture_only": 28,
+      "actual_or_reserved_cost_usd": 0,
+      "interpretation": "Fixture verifies execution only, no real accuracy/cost effect; real full-run is not a truth oracle; statistical inference blocked",
+      "failed": 0,
+      "blocked": 0
+    },
+    "numeric": {
+      "backend": "offline",
+      "workflow": "numeric",
+      "phase": "smoke",
+      "by_method": {
+        "full": {
+          "actual_usage_priced_or_reserved_usd": 0,
+          "input_tokens_known_sum": 0,
+          "cached_tokens_known_sum": 0,
+          "unknown_usage_attempts": 0,
+          "model_attempts": 0,
+          "save_restore_seconds": 0,
+          "snapshot_bytes_written": 0,
+          "cold_campaign_usd": 0,
+          "observed_reuse_increment_usd": 0
+        },
+        "ordinary": {
+          "actual_usage_priced_or_reserved_usd": 0,
+          "input_tokens_known_sum": 0,
+          "cached_tokens_known_sum": 0,
+          "unknown_usage_attempts": 0,
+          "model_attempts": 0,
+          "save_restore_seconds": 0.0008170039800461382,
+          "snapshot_bytes_written": 3392,
+          "cold_campaign_usd": 0,
+          "observed_reuse_increment_usd": 0
+        },
+        "framework": {
+          "actual_usage_priced_or_reserved_usd": 0,
+          "input_tokens_known_sum": 0,
+          "cached_tokens_known_sum": 0,
+          "unknown_usage_attempts": 0,
+          "model_attempts": 0,
+          "save_restore_seconds": 0.0027522409945959225,
+          "snapshot_bytes_written": 5024,
+          "cold_campaign_usd": 0,
+          "observed_reuse_increment_usd": 0
+        }
+      },
+      "setup_seconds": 0.08176663199265022,
+      "wall_seconds_including_setup": 0.2842997809930239,
+      "wall_seconds_all_invocations": 0.2842997809930239,
+      "wall_seconds_active_invocations": 0.2842997809930239,
+      "wall_seconds_dedup_only_invocations": 0,
+      "invocations": [
+        {
+          "pipeline_wall_seconds": 0.2842997809930239,
+          "setup_seconds": 0.08176663199265022,
+          "processed_jobs": 16,
+          "status": "invocation_exit",
+          "scope": "Includes setup, tasks and first raw export; final report rendering excluded"
+        }
+      ],
+      "status": "terminal schedule",
+      "complete_panel": true,
+      "scheduled_tasks": 16,
+      "jobs": 16,
+      "calls": 0,
+      "model_events_fixture_only": 28,
+      "actual_or_reserved_cost_usd": 0,
+      "interpretation": "Fixture verifies execution only, no real accuracy/cost effect; real full-run is not a truth oracle; statistical inference blocked",
+      "failed": 0,
+      "blocked": 0
+    }
+  },
+  "real_calls": 0,
+  "scope": "Offline fixtures only; no real effect, accuracy, cost saving or inference result"
+}

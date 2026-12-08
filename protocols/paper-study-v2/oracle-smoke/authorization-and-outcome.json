@@ -1,0 +1,48 @@
+{
+  "approval": {
+    "scope": "Oracle smoke only",
+    "user_approval_annotation": "4683669b-61a5-4718-a30b-9e250385052a",
+    "cumulative_cap_usd": 0.2,
+    "questions": [
+      "5a71231a5542994082a3e5c4",
+      "5a7306a655429901807daf67"
+    ],
+    "answer_calls": 30,
+    "max_http_attempts": 60,
+    "automatic_followup": false,
+    "proof_sha256": "34460326d7de28d638c26abf253397886b29aefeb2d51de116d73317f10d55f5"
+  },
+  "observed_summary": {
+    "execution_smoke_passed": true,
+    "real_answer_calls": 30,
+    "http_attempts": 30,
+    "retries": 0,
+    "failures": 0,
+    "unknown_usage_attempts": 0,
+    "strict_json_valid": 30,
+    "provider_response_model": "gpt-4.1-mini-2025-04-14",
+    "all_requests_match_frozen_plan": true,
+    "all_controlled_seeds_match": true,
+    "budget_cap_usd": 0.2,
+    "usage_priced_estimate_usd": 0.011962,
+    "billing": "Actual provider usage \u00d7 configured public prices, NOT invoice",
+    "tokens": {
+      "input_tokens": 31777,
+      "output_tokens": 396,
+      "cached_tokens": 4608
+    },
+    "dedup_check_additional_http_attempts": 0,
+    "main_or_other_stages_started": false,
+    "decision_rule": "Execution identity, format, metering and failure checks only; no accuracy-based continuation",
+    "provider_latency_seconds": 27.866414755000733,
+    "independent_questions": 2,
+    "prefixes_per_question": 3,
+    "provider_request_ids_unique": 30,
+    "finish_reason_stop": 30,
+    "remaining_authorized_cap_usd": 0.188038,
+    "remaining_authorization_scope": "Smoke only; unused cap does not authorize main/other phases",
+    "recovery_scope": "Historical verified snapshot inputs matched actual requests; no fresh upstream model calls or claim of remote RNG restoration",
+    "analysis_path": "/workspace/causal-rsi/artifacts/oracle-smoke-approved-v2/analysis/retrieval-diagnostics-v2/real/oracle/a976cdb2f327693909316385054f04d0bf7f117b5ac207ec001585d1d7bfc1e3/analysis.json"
+  },
+  "accuracy_based_continuation": false
+}

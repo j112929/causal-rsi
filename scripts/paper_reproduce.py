@@ -10,7 +10,7 @@ from pathlib import Path
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--output", type=Path, default=Path("artifacts/paper-study-v1-audited"))
+    p.add_argument("--output", type=Path, default=Path("artifacts/paper-study-v2-verified"))
     p.add_argument("--full-checks", action="store_true")
     p.add_argument(
         "--prepare-public-data",
@@ -39,7 +39,7 @@ def main():
             [
                 ["-m", "pytest", "-q", "--junitxml=" + str(a.output / "tests.xml")],
                 ["scripts/paper_clean_check.py", "--output", str(a.output)],
-                ["scripts/paper_report.py", "--root", str(a.output)],
+                ["scripts/paper_report_v2.py", "--root", str(a.output)],
             ]
         )
     a.output.mkdir(parents=True, exist_ok=True)

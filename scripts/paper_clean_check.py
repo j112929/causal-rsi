@@ -12,7 +12,7 @@ from pathlib import Path
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--output", type=Path, default=Path("artifacts/paper-study-v1-audited"))
+    parser.add_argument("--output", type=Path, default=Path("artifacts/paper-study-v2-verified"))
     args = parser.parse_args()
     dest = Path(tempfile.mkdtemp(prefix="causal-paper-clean-", dir="/tmp"))
     names = (

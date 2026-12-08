@@ -6,7 +6,7 @@ from causal_eval.pilot.config import PilotConfig
 from paper_research.runner import cells, identity
 
 
-def budget():
+def budget(workflow="all"):
     archive = zipfile.ZipFile("experiments/pilot-v1/real-evidence.zip")
     calls = [json.loads(x) for x in archive.read("pilot-real/raw/calls.jsonl").splitlines()]
     cfg = PilotConfig()
@@ -16,15 +16,20 @@ def budget():
         means[stage] = sum(c["charged_estimate_usd"] for c in group) / len(group)
     result = {
         "status": "PROPOSAL ONLY; no new paid authorization",
-        "identity": identity(),
+        "identity_rule": "workflow-scoped-v2",
+        "identities": {
+            w: identity(w) for w in (["qa", "numeric"] if workflow == "all" else [workflow])
+        },
         "projection_basis": "Old pilot per-stage usage price means, NOT guarantees for new corpus/workflow. Full ceiling includes every attempt. No precision claim.",
         "historical_sunk_total_usd": 1.1898816,
         "scenarios": {},
     }
-    for workflow, n in [("qa", 40), ("numeric", 20)]:
+    for name, n in [("qa", 40), ("numeric", 20)]:
+        if workflow != "all" and name != workflow:
+            continue
         for phase, count in [("smoke", 2), ("design", n)]:
             counts = defaultdict(int)
-            for cell in cells(workflow, phase):
+            for cell in cells(name, phase):
                 p = 1 if cell["checkpoint"] == "after_plan" else 2
                 arms = len(cell["candidates"])
                 r = cell["repetitions"]
@@ -37,7 +42,7 @@ def budget():
                 counts[s] * ((cfg.max_input_tokens + 512) * 0.4 + cfg.output_limits[s] * 1.6) / 1e6
                 for s in counts
             )
-            result["scenarios"][workflow + "_" + phase] = {
+            result["scenarios"][name + "_" + phase] = {
                 "questions": count,
                 "model_calls_without_retries": sum(counts.values()),
                 "stage_calls": dict(counts),
