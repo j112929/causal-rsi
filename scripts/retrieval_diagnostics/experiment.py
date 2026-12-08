@@ -12,7 +12,8 @@ from causal_eval.pilot.config import PilotConfig, digest
 from causal_eval.pilot.ledger import AmbiguousCall, BudgetStop, Ledger
 from causal_eval.pilot.model import ModelFailure, OfflineModel, OpenAIModel
 from causal_eval.pilot.runner import source_identity
-from retrieval_diagnostics.baseline import grade, labels, summarize
+from causal_eval.pilot.tokenizer import encoding
+from retrieval_diagnostics.baseline import grade
 from retrieval_diagnostics.evidence import (
     LexicalDiversityReranker,
     answer_messages,
@@ -21,7 +22,9 @@ from retrieval_diagnostics.evidence import (
     oracle_docs,
     pack,
     public,
+    serialize_docs,
     support_audit,
+    without_read_notes,
 )
 
 CONFIG = Path("configs/retrieval-diagnostics-v1/study.yaml")
@@ -38,23 +41,25 @@ def code_identity():
     paths = sorted(Path("scripts/retrieval_diagnostics").glob("*.py")) + [
         Path("scripts/diagnose_retrieval.py")
     ]
+    if Path("scripts/diagnose_retrieval_v2.py").exists():
+        paths.append(Path("scripts/diagnose_retrieval_v2.py"))
     return {str(p): sha256(p.read_bytes()).hexdigest() for p in paths}
 
 
-def identity(archive):
+def identity(archive, study=None):
     return {
-        "config": config(),
+        "config": study or config(),
         "archive": archive.identity,
         "diagnostic_code": code_identity(),
         "runtime_source_hash": source_identity()["source_hash"],
         "dependencies": source_identity()["dependencies"],
-        "schema": "retrieval-diagnostics-v1",
+        "schema": (study or config())["version"],
         "paid_authorized": False,
     }
 
 
-def cases(archive, limit_questions=None):
-    c = config()
+def cases(archive, limit_questions=None, study=None):
+    c = study or config()
     ranker = LexicalDiversityReranker()
     corpus = {d["id"]: d for d in archive.retriever.corpus}
     ids = sorted(archive.by_question)
@@ -98,6 +103,8 @@ def cases(archive, limit_questions=None):
         ):
             history = deepcopy(state["messages"])
             packing = None
+            if condition == "oracle_no_notes":
+                history = without_read_notes(history)
             if condition == "oracle_clean":
                 history = [deepcopy(history[0]), {"role": "user", "content": pq.question}]
             if condition.startswith("oracle_"):
@@ -149,6 +156,10 @@ def cases(archive, limit_questions=None):
                 "messages": messages,
                 "request_content_hash": digest(messages),
                 "input_token_estimate": estimated,
+                "final_evidence_token_estimate": len(
+                    encoding().encode(serialize_docs(docs), disallowed_special=())
+                ),
+                "document_count": len(docs),
                 "blocked": estimated > c["max_input_tokens"],
                 "documents": docs,
                 "packing": packing,
@@ -160,8 +171,8 @@ def cases(archive, limit_questions=None):
                 if not condition.startswith("oracle_")
                 else 0,
                 "rerank_seconds": rerank_seconds if condition.endswith("rerank3") else 0,
-                "timing_scope": "Measured during plan preparation: retrieval allocated equally over 5 non-oracle branches; snapshot restore equally over 7 branches. Not new provider/tool execution during answer-only run.",
-                "restore_seconds": restore_seconds / 7,
+                "timing_scope": "Measured during plan preparation: retrieval allocated over 5 non-oracle branches; restore allocated over all configured conditions. Not answer-time provider/tool execution.",
+                "restore_seconds": restore_seconds / len(c["conditions"]),
                 "evaluation_gold": q["answer"],
                 "identity": archive.identity,
             }
@@ -266,14 +277,16 @@ def run(
     budget=None,
     validation=None,
     limit_questions=None,
+    study=None,
+    phase="all",
 ):
-    plan = Path(plan)
-    out = Path(out)
+    plan, out = Path(plan), Path(out)
     if limit_questions is not None and not 1 <= limit_questions <= 50:
         raise ValueError("Question limit must be 1..50")
-    expected = identity(archive)
+    expected = identity(archive, study)
+    c = expected["config"]
     if json.loads((plan / "manifest.json").read_text()) != expected:
-        raise ValueError("Stale plan")
+        raise ValueError("Stale plan; preserve prior records and use a new version/output")
     raw = (plan / "cases.jsonl").read_bytes()
     plan_hash = sha256(raw).hexdigest()
     if backend == "real":
@@ -286,56 +299,85 @@ def run(
             or proof.get("plan_sha256") != plan_hash
         ):
             raise PermissionError("Current offline validation proof required")
-    cfg = PilotConfig(version="retrieval-diagnostics-v1", budget_usd=budget or 1)
+    if budget is not None and budget < 0:
+        raise ValueError("Budget cannot be negative")
+    cap = 1 if budget is None else budget
+    cfg = PilotConfig(version=c["version"], budget_usd=max(cap, 0.000001))
+    phase_conditions = c["conditions"] if phase == "all" else c.get("phases", {})[phase]
+    selected = [json.loads(line) for line in raw.splitlines()]
+    ids = sorted({r["question_id"] for r in selected})
+    allowed = set(ids if limit_questions is None else ids[:limit_questions])
+    selected = [
+        r for r in selected if r["condition"] in phase_conditions and r["question_id"] in allowed
+    ]
+    schedule = [
+        {k: r[k] for k in ["run_id", "question_id", "prefix_id", "condition"]} for r in selected
+    ]
     manifest = {
         **expected,
         "backend": backend,
-        "budget_usd": budget,
         "plan_sha256": plan_hash,
         "question_limit": limit_questions,
+        "phase": phase,
+        "phase_conditions": phase_conditions,
+        "schedule": schedule,
+        "budget_policy": "Authorized cap recorded in budget_history; not part of request identity",
     }
     out.mkdir(parents=True, exist_ok=True)
     with (out / "runner.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        ledger = Ledger(out / "diagnostic.sqlite", manifest, budget or 1)
+        ledger = Ledger(out / "diagnostic.sqlite", manifest, cap)
+        history = ledger.meta("budget_history") or []
+        if not history or history[-1]["cap_usd"] != cap:
+            history.append({"cap_usd": cap, "backend": backend, "new_paid_flag": approve})
+            ledger.meta("budget_history", history)
         model = OpenAIModel(cfg, True) if backend == "real" else OfflineModel()
-        selected = [json.loads(line) for line in raw.splitlines()]
-        ids = sorted({r["question_id"] for r in selected})
-        if limit_questions is not None:
-            selected = [r for r in selected if r["question_id"] in set(ids[:limit_questions])]
+        paused = False
         try:
             for case in selected:
                 prior = ledger.job(case["run_id"])
                 if prior and prior["status"] in {"complete", "failed", "blocked"}:
                     continue
                 began = perf_counter()
-                job = {
-                    k: case[k]
-                    for k in [
-                        "run_id",
-                        "question_id",
-                        "prefix_id",
-                        "condition",
-                        "prefix_hash",
-                        "snapshot_hash",
-                        "query_final",
-                        "seed",
-                        "request_content_hash",
-                        "input_token_estimate",
-                        "packing",
-                        "packing_seconds",
-                        "prepack_support",
-                        "final_support",
-                        "history_support",
-                        "identity",
-                        "retrieval_seconds",
-                        "rerank_seconds",
-                        "restore_seconds",
-                        "timing_scope",
-                    ]
-                }
+                if prior:
+                    ledger.event(
+                        case["run_id"],
+                        "diagnostic_resume",
+                        prior_status=prior["status"],
+                        cap_usd=cap,
+                    )
+                names = [
+                    "run_id",
+                    "question_id",
+                    "prefix_id",
+                    "condition",
+                    "prefix_hash",
+                    "snapshot_hash",
+                    "query_final",
+                    "seed",
+                    "request_content_hash",
+                    "input_token_estimate",
+                    "final_evidence_token_estimate",
+                    "document_count",
+                    "packing",
+                    "packing_seconds",
+                    "prepack_support",
+                    "final_support",
+                    "history_support",
+                    "identity",
+                    "retrieval_seconds",
+                    "rerank_seconds",
+                    "restore_seconds",
+                    "timing_scope",
+                ]
+                job = {k: case[k] for k in names if k in case}
                 job.update(
-                    stage="diagnostic", backend=backend, status="pending", answer_model=model.name
+                    stage="diagnostic",
+                    backend=backend,
+                    status="pending",
+                    answer_model=model.name,
+                    resume_count=(prior or {}).get("resume_count", 0) + int(prior is not None),
+                    pause_count=(prior or {}).get("pause_count", 0),
                 )
                 ledger.save_job(job)
                 try:
@@ -346,7 +388,6 @@ def run(
                             grading=grade("", case["evaluation_gold"]),
                         )
                     else:
-                        # The model receives only messages, never case/evaluation/gold objects.
                         answer = model.complete(
                             deepcopy(case["messages"]),
                             "answer",
@@ -358,7 +399,12 @@ def run(
                             status="complete", grading=grade(answer, case["evaluation_gold"])
                         )
                 except BudgetStop:
-                    raise
+                    paused = True
+                    job.update(
+                        status="paused_budget",
+                        pause_reason="Authorized estimate/reservation cap exhausted before next request",
+                        pause_count=job["pause_count"] + 1,
+                    )
                 except AmbiguousCall:
                     job.update(
                         status="failed",
@@ -371,95 +417,45 @@ def run(
                         error=type(exc).__name__,
                         grading=grade("", case["evaluation_gold"]),
                     )
-                job["wall_seconds"] = perf_counter() - began
-                ledger.save_job(job)
+                finally:
+                    elapsed = perf_counter() - began
+                    known_prior = (prior or {}).get(
+                        "wall_seconds_known", (prior or {}).get("wall_seconds")
+                    )
+                    missing_prior = bool(prior) and (
+                        (prior.get("wall_seconds") is None)
+                        or prior.get("wall_seconds_missing_prior", False)
+                    )
+                    job.update(
+                        wall_seconds_known=(known_prior or 0) + elapsed,
+                        wall_seconds=None if missing_prior else (known_prior or 0) + elapsed,
+                        wall_seconds_missing_prior=missing_prior,
+                        last_attempt_seconds=elapsed,
+                    )
+                    ledger.save_job(job)
+                if paused:
+                    ledger.event(
+                        case["run_id"],
+                        "budget_pause",
+                        reason=job["pause_reason"],
+                        wall_seconds=job["wall_seconds"],
+                        wall_seconds_known=job["wall_seconds_known"],
+                        cap_usd=cap,
+                    )
+                    break
         finally:
             ledger.export(out / "raw")
             if backend == "real":
                 model.client.close()
-        return {"jobs": len(ledger.jobs()), "calls": len(ledger.calls()), "backend": backend}
+        return {
+            "jobs": len(ledger.jobs()),
+            "calls": len(ledger.calls()),
+            "backend": backend,
+            "status": "paused_budget" if paused else "finished_selected_schedule",
+        }
 
 
 def analyze(raw, out):
-    raw = Path(raw)
-    out = Path(out)
-    out.mkdir(parents=True, exist_ok=True)
-    manifest = json.loads((raw / "manifest.json").read_text())
-    jobs = [json.loads(x) for x in (raw / "runs.jsonl").read_text().splitlines()]
-    calls = [json.loads(x) for x in (raw / "calls.jsonl").read_text().splitlines()]
-    rows = []
-    for j in jobs:
-        g = j.get("grading", grade("", ""))
-        f = j["final_support"]
-        h = j["history_support"]
-        rows.append(
-            {
-                **j,
-                "correct": g["correct"],
-                "unknown": g["unknown"],
-                "format_error": not g["format_valid"],
-                "strict_format_error": not g["strict_format_valid"],
-                "final_document_recall": f["document_recall"],
-                "final_sentence_recall": f["sentence_recall"],
-                "history_sentence_recall": h["sentence_recall"],
-                "final_all_sentences": f["all_sentences"],
-                "history_all_sentences": h["all_sentences"],
-                "labels": labels(g, f, h, j["status"]),
-            }
-        )
-    groups = {
-        c: summarize([r for r in rows if r["condition"] == c]) for c in config()["conditions"]
-    }
-    for condition, g in groups.items():
-        ids = {r["run_id"] for r in rows if r["condition"] == condition}
-        cs = [c for c in calls if c["job"] in ids]
-        g["usage_cost"] = {
-            "input_tokens": sum((c.get("usage") or {}).get("input_tokens", 0) for c in cs),
-            "output_tokens": sum((c.get("usage") or {}).get("output_tokens", 0) for c in cs),
-            "cached_tokens": sum((c.get("usage") or {}).get("cached_tokens", 0) for c in cs),
-            "charged_estimate_usd": sum(c["charged_estimate_usd"] for c in cs),
-            "http_attempts": len(cs),
-            "retries": sum(c.get("attempt", 1) > 1 for c in cs),
-            "unknown_usage_attempts": sum(c.get("usage") is None for c in cs),
-            "model_seconds": sum(c.get("duration_seconds", 0) for c in cs),
-        }
-        g["local_latency"] = {
-            name: sum(r[name] for r in rows if r["condition"] == condition)
-            for name in [
-                "retrieval_seconds",
-                "rerank_seconds",
-                "restore_seconds",
-                "packing_seconds",
-                "wall_seconds",
-            ]
-        }
-    expected_questions = manifest.get("question_limit") or 50
-    complete = len(jobs) == expected_questions * 3 * 7 and all(
-        j["status"] in {"complete", "failed", "blocked"} for j in jobs
-    )
-    result = {
-        "backend": manifest["backend"],
-        "status": "REAL EXPLORATORY"
-        if manifest["backend"] == "real"
-        else "OFFLINE FIXTURE; not model-performance evidence",
-        "complete_panel": complete,
-        "groups": groups,
-        "contrasts": {},
-        "inference": "Point estimates only. Existing confirmatory statistical gates not qualified for these outcomes/comparisons. No confirmatory CI or equivalence.",
-        "manifest": manifest,
-    }
-    if not complete:
-        result["status"] = "INCOMPLETE; answer accuracy and contrasts unavailable"
-        for group in groups.values():
-            group["question_macro"]["correct"] = None
-    if complete:
-        for b, a in [
-            ("budget_rerank3", "budget_top3"),
-            ("oracle_clean", "oracle_history"),
-            ("original_top8", "original_top3"),
-        ]:
-            result["contrasts"][b + " - " + a] = (
-                groups[b]["question_macro"]["correct"] - groups[a]["question_macro"]["correct"]
-            )
-    (out / "analysis.json").write_text(json.dumps(result, ensure_ascii=False, indent=2))
-    return result
+    from retrieval_diagnostics.analysis import analyze as analyze_records
+
+    return analyze_records(raw, out)

@@ -1,0 +1,29 @@
+version: retrieval-diagnostics-v2
+model: gpt-4.1-mini-2025-04-14
+max_input_tokens: 6000
+final_evidence_tokens: 1400
+document_tokens: 320
+seed: 38261210
+comparison_type: same_upper_limit_not_equal_token_length
+conditions:
+  - original_top3
+  - original_top8
+  - oracle_history
+  - oracle_no_notes
+  - oracle_clean
+  - budget_top3
+  - budget_top8
+  - budget_rerank3
+phases:
+  oracle:
+    - original_top3
+    - original_top8
+    - oracle_history
+    - oracle_no_notes
+    - oracle_clean
+  rerank:
+    - budget_top3
+    - budget_top8
+    - budget_rerank3
+primary_comparison: oracle_no_notes - oracle_history
+inference: exploratory equal-question point differences only; no qualified confirmatory CI

@@ -208,3 +208,59 @@ def support_audit(q, docs, corpus_by_id):
         "all_sentences": all(f["sentence_visible"] for f in facts),
         "definition": "Exact whitespace/NFKC/case-normalized complete annotated sentence in supplied evidence fields; not semantic sufficiency.",
     }
+
+
+def without_read_notes(history):
+    """Surgically remove the top-level notes member, without reserializing query."""
+    result = deepcopy(history)
+    if (
+        len(result) < 2
+        or result[-1]["role"] != "assistant"
+        or result[-2]["role"] != "user"
+        or not result[-2]["content"].startswith(PROMPTS["read"])
+    ):
+        raise ValueError("Expected fixed-workflow final read response")
+    raw = result[-1]["content"]
+    original = json.loads(raw)
+    if not isinstance(original, dict) or "notes" not in original or "query" not in original:
+        raise ValueError("Missing read notes/query JSON")
+    decoder = json.JSONDecoder()
+    pos = raw.index("{") + 1
+    members = []
+    while True:
+        start = pos
+        while raw[pos].isspace():
+            pos += 1
+        if raw[pos] == "}":
+            break
+        key, end = decoder.raw_decode(raw, pos)
+        pos = end
+        while raw[pos].isspace():
+            pos += 1
+        if raw[pos] != ":":
+            raise ValueError("Expected JSON member colon")
+        pos += 1
+        while raw[pos].isspace():
+            pos += 1
+        _, end = decoder.raw_decode(raw, pos)
+        pos = end
+        while raw[pos].isspace():
+            pos += 1
+        comma = pos if raw[pos] == "," else None
+        members.append((key, start, end, comma))
+        if comma is None:
+            break
+        pos = comma + 1
+    if len({m[0] for m in members}) != len(members):
+        raise ValueError("Duplicate read-response keys")
+    index = next(i for i, m in enumerate(members) if m[0] == "notes")
+    _, start, end, comma = members[index]
+    if comma is not None:
+        edited = raw[:start] + raw[comma + 1 :]
+    else:
+        previous_comma = members[index - 1][3]
+        edited = raw[:previous_comma] + raw[end:]
+    result[-1]["content"] = edited
+    assert result[:-1] == history[:-1]
+    assert json.loads(edited) == {k: v for k, v in original.items() if k != "notes"}
+    return result

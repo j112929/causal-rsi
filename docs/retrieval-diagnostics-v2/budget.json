@@ -1,0 +1,68 @@
+{
+  "version": "retrieval-diagnostics-v2",
+  "status": "NEW PAID CALLS NOT AUTHORIZED / NOT RUN",
+  "phases": {
+    "oracle": {
+      "main": {
+        "answer_calls_without_retries": 750,
+        "input_token_estimate": 947874,
+        "output_token_cap": 96000,
+        "no_cache_output_cap_projection_usd": 0.5327496,
+        "one_attempt_reservation_bound_usd": 2.1072000000000006,
+        "retry_reservation_additional_usd": 2.1072000000000006,
+        "all_attempt_reservation_bound_usd": 4.214400000000001,
+        "extra_retry_attempts_max": 750,
+        "question_count": 50
+      },
+      "smoke": {
+        "answer_calls_without_retries": 30,
+        "input_token_estimate": 34879,
+        "output_token_cap": 3840,
+        "no_cache_output_cap_projection_usd": 0.020095599999999998,
+        "one_attempt_reservation_bound_usd": 0.08428800000000002,
+        "retry_reservation_additional_usd": 0.08428800000000002,
+        "all_attempt_reservation_bound_usd": 0.16857600000000003,
+        "extra_retry_attempts_max": 30,
+        "question_count": 2
+      }
+    },
+    "rerank": {
+      "main": {
+        "answer_calls_without_retries": 450,
+        "input_token_estimate": 769695,
+        "output_token_cap": 57600,
+        "no_cache_output_cap_projection_usd": 0.400038,
+        "one_attempt_reservation_bound_usd": 1.2643200000000003,
+        "retry_reservation_additional_usd": 1.2643200000000003,
+        "all_attempt_reservation_bound_usd": 2.5286400000000007,
+        "extra_retry_attempts_max": 450,
+        "question_count": 50
+      },
+      "smoke": {
+        "answer_calls_without_retries": 18,
+        "input_token_estimate": 28412,
+        "output_token_cap": 2304,
+        "no_cache_output_cap_projection_usd": 0.0150512,
+        "one_attempt_reservation_bound_usd": 0.0505728,
+        "retry_reservation_additional_usd": 0.0505728,
+        "all_attempt_reservation_bound_usd": 0.1011456,
+        "extra_retry_attempts_max": 18,
+        "question_count": 2
+      }
+    }
+  },
+  "plan_sha256": "d2bdd55622c18d3f34c8475a4f8a3f827f621312af7c921f7d7cad3957cc74eb",
+  "preparation_seconds": 15.91717669100035,
+  "historical_sunk_prefix_usd": 0.0730816,
+  "historical_sunk_campaign_usd": 1.1898816,
+  "sunk_cost_scope": "Both are prior-study estimates; prefix is a component of campaign, do not add them together. Reused prefixes incur zero new plan/read calls.",
+  "prices": {
+    "input": 0.4,
+    "cached_input": 0.1,
+    "output": 1.6
+  },
+  "price_source": "https://platform.openai.com/docs/pricing",
+  "price_status": "Configured prior public rates, usage-priced estimate not invoice; recheck before paid approval",
+  "stage_policy": "Oracle+original controls first; reranking remains optional, requires separate explicit authorization. Separate smoke adds calls; main reruns its two questions.",
+  "real_calls": 0
+}

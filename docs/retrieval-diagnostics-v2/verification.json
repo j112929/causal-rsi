@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "tests": 99,
+  "diagnostic_tests": 18,
+  "new_real_calls": 0,
+  "actual_http_in_offline_exports": 0,
+  "v2_planned_inputs": 1200,
+  "fixture_jobs": 48,
+  "budget_pause_probes_passed": true,
+  "legacy_baseline_answers_rebuilt": 1200,
+  "prior_assets_unchanged": 216,
+  "plan_identity_current_and_idempotent": true,
+  "wall_missing_is_unknown": true,
+  "notes_only_deletion_all_prefixes": 150
+}

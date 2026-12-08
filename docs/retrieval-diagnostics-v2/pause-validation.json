@@ -1,0 +1,124 @@
+{
+  "passed": true,
+  "actual_http_requests": 0,
+  "metering": "All costs/usages in pause-probes are OFFLINE MOCK VALUES, not real calls or bills",
+  "progress": {
+    "first": {
+      "scheduled_tasks": 15,
+      "observed_job_records": 1,
+      "terminal_tasks": 0,
+      "model_started_jobs": 0,
+      "completed": 0,
+      "paused_budget": 1,
+      "failed": 0,
+      "blocked": 0,
+      "pending": 0,
+      "not_started": 14,
+      "remaining_nonterminal": 15,
+      "status_counts": {
+        "paused_budget": 1
+      },
+      "not_started_ids": [
+        "2c9fda4811fefd17a6d0740ef1f629a685987781b08e3e6294dae1c26a74d91d",
+        "cc21a59b85beae80832584fd60c807cb632458859c1818fe29053537e6aac1a1",
+        "2b48041d8edc692d72ebcb24c9792bda559497d8ca5c647aa7f815b13deedca0",
+        "d430fa91b1bd7760e5fc5c2044eb2e4dcbc4bea9d23d9618c5f38b458ee8ebe5",
+        "3c322203542d0cd15d6f2656f02f8a24ed6ac321a3fd3ab0b728db6b1c664cd0",
+        "a98c2f5a01d0eee99210ff41eddc4ffe6f0cb5e434cf1bf4dc330a9caf029cb4",
+        "1bedc33d1043bcf5b04510e3582c51350ac2e1c148ccf2113dd6f58a28e90442",
+        "8fece2b2020b86ce0c326115fc333d8c3246d9bae2379edc2e98adb661d3dd84",
+        "ad7ca27027e4d0e2e50a5f73e0ffa4d14b6e8acf4c3293e390960610ac010ca5",
+        "63c9c7143b81b32daf06bf4d0a637546a85c3560933e9f650bc2dc5b4e57de32",
+        "2a4559e3b945f080207c2c24edd390c81052c7210d7d5f8076e78a2dd3fa7f67",
+        "10a4675bf261acf3c9403ddd4b9c812af71109277ad4b433c92ac9a222d945e4",
+        "a54c71f6ec4a99cf53923eee8469f75560639af1947d79243e6db0515afe3d7b",
+        "3217cc4b02103d9c74bf34bc674031fd7721e76ee84ca6e697afa01d76d6dee9"
+      ],
+      "schedule_scope": "explicit manifest schedule"
+    },
+    "partial": {
+      "scheduled_tasks": 15,
+      "observed_job_records": 2,
+      "terminal_tasks": 1,
+      "model_started_jobs": 1,
+      "completed": 1,
+      "paused_budget": 1,
+      "failed": 0,
+      "blocked": 0,
+      "pending": 0,
+      "not_started": 13,
+      "remaining_nonterminal": 14,
+      "status_counts": {
+        "complete": 1,
+        "paused_budget": 1
+      },
+      "not_started_ids": [
+        "cc21a59b85beae80832584fd60c807cb632458859c1818fe29053537e6aac1a1",
+        "2b48041d8edc692d72ebcb24c9792bda559497d8ca5c647aa7f815b13deedca0",
+        "d430fa91b1bd7760e5fc5c2044eb2e4dcbc4bea9d23d9618c5f38b458ee8ebe5",
+        "3c322203542d0cd15d6f2656f02f8a24ed6ac321a3fd3ab0b728db6b1c664cd0",
+        "a98c2f5a01d0eee99210ff41eddc4ffe6f0cb5e434cf1bf4dc330a9caf029cb4",
+        "1bedc33d1043bcf5b04510e3582c51350ac2e1c148ccf2113dd6f58a28e90442",
+        "8fece2b2020b86ce0c326115fc333d8c3246d9bae2379edc2e98adb661d3dd84",
+        "ad7ca27027e4d0e2e50a5f73e0ffa4d14b6e8acf4c3293e390960610ac010ca5",
+        "63c9c7143b81b32daf06bf4d0a637546a85c3560933e9f650bc2dc5b4e57de32",
+        "2a4559e3b945f080207c2c24edd390c81052c7210d7d5f8076e78a2dd3fa7f67",
+        "10a4675bf261acf3c9403ddd4b9c812af71109277ad4b433c92ac9a222d945e4",
+        "a54c71f6ec4a99cf53923eee8469f75560639af1947d79243e6db0515afe3d7b",
+        "3217cc4b02103d9c74bf34bc674031fd7721e76ee84ca6e697afa01d76d6dee9"
+      ],
+      "schedule_scope": "explicit manifest schedule"
+    },
+    "legacy": {
+      "scheduled_tasks": 15,
+      "observed_job_records": 2,
+      "terminal_tasks": 1,
+      "model_started_jobs": 1,
+      "completed": 1,
+      "paused_budget": 0,
+      "failed": 0,
+      "blocked": 0,
+      "pending": 1,
+      "not_started": 13,
+      "remaining_nonterminal": 14,
+      "status_counts": {
+        "complete": 1,
+        "pending": 1
+      },
+      "not_started_ids": [
+        "cc21a59b85beae80832584fd60c807cb632458859c1818fe29053537e6aac1a1",
+        "2b48041d8edc692d72ebcb24c9792bda559497d8ca5c647aa7f815b13deedca0",
+        "d430fa91b1bd7760e5fc5c2044eb2e4dcbc4bea9d23d9618c5f38b458ee8ebe5",
+        "3c322203542d0cd15d6f2656f02f8a24ed6ac321a3fd3ab0b728db6b1c664cd0",
+        "a98c2f5a01d0eee99210ff41eddc4ffe6f0cb5e434cf1bf4dc330a9caf029cb4",
+        "1bedc33d1043bcf5b04510e3582c51350ac2e1c148ccf2113dd6f58a28e90442",
+        "8fece2b2020b86ce0c326115fc333d8c3246d9bae2379edc2e98adb661d3dd84",
+        "ad7ca27027e4d0e2e50a5f73e0ffa4d14b6e8acf4c3293e390960610ac010ca5",
+        "63c9c7143b81b32daf06bf4d0a637546a85c3560933e9f650bc2dc5b4e57de32",
+        "2a4559e3b945f080207c2c24edd390c81052c7210d7d5f8076e78a2dd3fa7f67",
+        "10a4675bf261acf3c9403ddd4b9c812af71109277ad4b433c92ac9a222d945e4",
+        "a54c71f6ec4a99cf53923eee8469f75560639af1947d79243e6db0515afe3d7b",
+        "3217cc4b02103d9c74bf34bc674031fd7721e76ee84ca6e697afa01d76d6dee9"
+      ],
+      "schedule_scope": "explicit manifest schedule"
+    },
+    "resumed": {
+      "scheduled_tasks": 15,
+      "observed_job_records": 15,
+      "terminal_tasks": 15,
+      "model_started_jobs": 15,
+      "completed": 15,
+      "paused_budget": 0,
+      "failed": 0,
+      "blocked": 0,
+      "pending": 0,
+      "not_started": 0,
+      "remaining_nonterminal": 0,
+      "status_counts": {
+        "complete": 15
+      },
+      "not_started_ids": [],
+      "schedule_scope": "explicit manifest schedule"
+    }
+  }
+}
