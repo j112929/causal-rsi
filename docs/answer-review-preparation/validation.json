@@ -1,0 +1,15 @@
+{
+  "baseline_commit": "d485e95b67ade6d2d84d2f3e86f00616ae98a6ff",
+  "existing_tracked_files_unchanged": true,
+  "pytest": "119 passed in 57.01s",
+  "new_review_regressions": 5,
+  "ruff": "passed",
+  "mypy": "60 source files passed",
+  "paid_calls": 0,
+  "human_judgments_created": 0,
+  "frozen_v1_found": false,
+  "actual_review_packets": "NOT GENERATED: missing frozen audit source and rubric",
+  "execution_runner": "BLOCKED: cannot verify missing answer-confirmation-v1",
+  "clean_environment": "NOT RUN",
+  "protocol_changes": "none"
+}
